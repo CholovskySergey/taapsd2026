@@ -1,0 +1,210 @@
+{
+  "d008": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "Arabic calligraphy \"Ramadan Kareem\" with the transliteration \"RAMADAN KAREEM\" directly below it",
+      "dark brown calligraphy, dark purple banner, woman in a yellow hijab, man in an orange kufi, mosque with a red dome and two yellow minarets, light peach background",
+      "text at the top; banner spanning horizontally across the middle; woman on the left and man on the right towards the bottom; mosque between the two figures beneath the banner; crescent moons and stars hanging down from the banner"
+    ]
+  },
+  "d011": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Happy Weekend\" in a flowing script font",
+      "sunset sky from deep orange and red at the horizon to purple and dark blue above, white script text, white dotted diamond outline, golden stars and grid patterns",
+      "text centered inside a slightly rotated diamond; four-pointed stars in the top-left and bottom-right corners; grid patterns in the top-right and bottom-left corners; ocean and land silhouette with palm trees at the bottom"
+    ]
+  },
+  "d014": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"24\" with \"LUNAR\" and \"NEW YEAR\" stacked below it",
+      "dragon in red, gold and teal green, teal green \"24\", reddish-brown \"LUNAR\" and \"NEW YEAR\", golden lanterns with teal green tassels, golden cloud, light peach or beige background",
+      "dragon winding vertically on the left with its head towards the bottom center; text centrally aligned on the right with \"24\" on top; five lanterns in the top-right corner; cloud in the bottom-right corner"
+    ]
+  },
+  "d017": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Motocross Racing\", \"MOTOCROSS\", \"CHAMPIONSHIP\", \"12-23 APR 2022\", \"Info\" and \"@loremipsum\"",
+      "rider with a pink and black helmet, white \"Motocross Racing\" and \"MOTOCROSS\", black diagonal middle block, orange chevron arrows, orange bottom block, orange \"CHAMPIONSHIP\", white date on a black rectangle, white \"Info\" and \"@loremipsum\"",
+      "riders photograph at the top with \"Motocross Racing\" in the top-left; black diagonal block with \"MOTOCROSS\" in the middle and chevrons to its left; orange block at the bottom with \"CHAMPIONSHIP\" and the date in the bottom-left and \"Info\" and \"@loremipsum\" in the bottom-right"
+    ]
+  },
+  "d022": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"WHY BRAND COLOR PALETTE MATTERS?\" in both side columns, \"HUE\", \"SCHEME\" and \"Color is a customer's first brand perception. Choose a color reflecting audience emotions, desires, and your brand's value or promise.\"",
+      "woman in a dark green dress, reddish-brown desert, four color swatches of earthy tones from light beige to warm brown, light warm off-white or beige text cells",
+      "top row of three columns with the photograph in the wider center column and the title in the left and right columns; bottom row of three cells with \"HUE\" on the left, the explanatory text in the center and \"SCHEME\" on the right; a strip of four color swatches below the grid"
+    ]
+  },
+  "d026": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Liquid Brightening Concealer\", \"Color blends well, brightens, lasts all day.\", \"CLAIRE W.\", \"Happy User\" and \"5/5\"",
+      "light beige background, black product bottle, dark brown liquid streaks, brown-orange quotation mark, peach abstract shape, brown text, five orange-brown stars",
+      "photograph of the man in the left section and text in the right section; quotation mark in the top-left corner; product name at the top right, then a thin line, the quote, \"CLAIRE W.\" and \"Happy User\"; five stars and \"5/5\" at the bottom right",
+      "curved peach shape partially overlapping the man's arm and the background"
+    ]
+  },
+  "d027": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "title \"Media, Message\" and block titles \"Theme/Message\", \"Medium\", \"Materials\", \"Prep Sketches\", \"Final Art\" and \"Create Art\"",
+      "textured grey header banner, light beige or cream background, muted and warm illustration palette",
+      "header at the top with an ink bottle and brush on its left and a paint tube and brush on its right; six blocks below it in a 2x3 grid, each with a title, text and an illustration"
+    ]
+  },
+  "d028": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"LAS\", \"NOTIC.\", \"P. Wang\" and \"Consultor sénior TecnoX\"",
+      "woman with red hair, white background on the left, red squares and red arrow shapes, dark blue-purple right section with a light blue world map, white \"LAS\", white \"NOTIC.\" in a red box, white quote, red \"P. Wang\"",
+      "portrait in the left half and text in the right half; two red squares stacked in the top-left corner; red arrows at the bottom-left; \"LAS NOTIC.\" in the top-right with the quote below it and the attribution after the quote"
+    ]
+  },
+  "d038": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"WELLNESS\" and \"Maintaining mental health by avoiding negative self-talk is beneficial.\"",
+      "crumpled grey paper background, black text, black outline illustration, palette limited to black and shades of grey",
+      "\"WELLNESS\" centered at the top; the two-line phrase centered below it, slightly above the image center; illustration of the sitting person in the bottom-right quadrant"
+    ]
+  },
+  "d040": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"VUELVE\" twice, \"Eat\", \"Seek\", \"Gig\" and \"8 AL 11 AGOSTO\"",
+      "light grey top section, black text, bright yellow fork-and-spoon icon, bright yellow banner with black outlines, black date text, red bell peppers, zucchini, eggplant and white cheese on a dark grill",
+      "three horizontal sections: text at the top, yellow date banner in the middle, food photograph at the bottom; \"VUELVE\" above \"Eat\" on the left and above \"Gig\" on the right; \"Seek\" in the center; skewers arranged diagonally",
+      "fork-and-spoon icon partially overlapping the word \"Seek\""
+    ]
+  },
+  "d044": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"ANNUAL\", \"EXHIBITION\", \"21/07/25\", \"DELHI ART GROUP\", \"16:00-22:00\", \"VIAE LOREM 42, URBS DOL\", \"Immerse in vibrant abstract art. Explore incredible paintings by amazing artists.\", \"SCAN QR CODE\", \"MORE INFO:\", \"@LOREMIPSUM\" and \"LOREM@IPSUM.CO\"",
+      "black background, orange \"ANNUAL\", red \"EXHIBITION\", gray date, abstract painting with red, orange, yellow, blue and black strokes, white text below the artwork, white outlined box",
+      "title and date stacked centrally at the top; painting in the central area; \"DELHI ART GROUP\" below the painting; event details at the bottom; \"SCAN QR CODE\" box at the bottom right; \"MORE INFO:\" with the handle and email at the bottom left"
+    ]
+  },
+  "d045": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"55% off\", \"Great\", \"OFF\", \"Next-day delivery & free returns available.\" and \"LOREMIPSUM.CO\"",
+      "model with blue curly hair, neon green mesh top, denim jacket and purple corduroy pants, black badge with white text, dark gray background with two pink sections, white plus signs, white \"Great\" and \"OFF\"",
+      "model image on the left; pink sections at the top right and bottom left; \"Great\" written vertically on the right next to a vertical pink bar containing \"OFF\"; wavy line and delivery text below; \"LOREMIPSUM.CO\" at the bottom right",
+      "badge partially overlaying the bottom left of the model image; \"Great\" partially overlapping the pink bar"
+    ]
+  },
+  "d048": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"SHOW\" and \"AUTO SALES\"",
+      "solid black background, white tire illustration, white text, monochromatic design",
+      "logo centered horizontally and slightly above the vertical center; tire on the left; \"SHOW\" to the right of the tire; smaller \"AUTO SALES\" below and slightly to the right of \"SHOW\"",
+      "elongated star shape extending from behind the tire into the left side of the 'S'"
+    ]
+  },
+  "d051": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"FIGHT\" and \"CANCER!\" stacked on two lines, and \"loremipsumsite.co\"",
+      "light beige or off-white top-left section, solid pink bottom-right section, pink ribbon in a light grey circular border, pink uppercase text, white world map, white globe icon and white website text",
+      "diagonal split between the two sections; ribbon icon in the top-left with \"FIGHT\" / \"CANCER!\" below it; world map centered in the pink section; globe icon and website in the bottom-right corner"
+    ]
+  },
+  "d053": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"CHILI COOK-OFF\", \"FRATRES PRAES.\", \"10/27/18\", \"BRING HEAT!\", \"5-8 PM\", \"Hot Prizes for the best chili!\", \"1221 Wilson Avenue Richardson, Texas\", \"www.voluptasco.co | 753-148-29\", \"$5\" and \"ENTRY\"",
+      "solid vibrant yellow background, dark red or brown title, green \"FRATRES PRAES.\", red lightning bolts, red \"BRING HEAT!\", dark red, orange and green chili peppers, red starburst with white \"$5\" and \"ENTRY\"",
+      "\"FRATRES PRAES.\" above the title with lightning bolts on both sides; title in the upper-middle with \"CHILI\" larger than \"COOK-OFF\"; below it \"10/27/18\" on the left, \"BRING HEAT!\" in the center and \"5-8 PM\" on the right; centered details further down; peppers in the lower-left to center; starburst on the right",
+      "chili peppers overlapping each other; starburst partially overlapping the peppers"
+    ]
+  },
+  "d059": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Delicious cuisine.\", \"30% OFF\", \"ORDER\", \"53184276\" and \"@loremipsumsite\"",
+      "white background with brown accents, brown text and line, brown dot pattern, brown curved shape with a distressed white circle, brown-outlined oval button, brown starbursts",
+      "\"Delicious cuisine.\" in the top-left with a line under it; curved shape with \"30% OFF\" in the top-right; circular food photograph on the left; \"ORDER\" button in the mid-right with the phone number, handle and phone icon below it"
+    ]
+  },
+  "d062": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"VE\", \"RÍE\" and \"OTRA\"",
+      "solid light blue background, white squares, dark gray serif text",
+      "3x3 grid; photographs fill the whole top row and bottom row; \"VE\" in the middle-left, \"RÍE\" in the center and \"OTRA\" in the middle-right square"
+    ]
+  },
+  "d066": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"meet the TEAM!\" across three lines",
+      "warm light beige background, multi-colored cut-out paper letters, pink ribbon graphic, woman with red hair in the color portrait, golden star, solid teal-green circle",
+      "title in the upper-left quadrant with the pink ribbon to its left; framed portrait in the upper right with tape at the top; six circular photographs in a two-row, three-column grid below; teal circle in the bottom-left corner"
+    ]
+  },
+  "d067": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"URBAN STYLE 3\" twice, \"SALE\" around the globe icon, \"ALASKA\" on the jacket, \"MEGA SALE\", \"Social media can also be used to share facts, true stories & other important info.\" and \"SHOP\"",
+      "dark textured background, yellow \"URBAN STYLE 3\", yellow globe icon, dark green jacket with a brown bear, yellow \"MEGA SALE\", white body text and line, yellow button with white \"SHOP\", white circle outlines and stripes",
+      "\"URBAN STYLE 3\" in the top-left; globe icon in the top-right; framed product photograph on the left; \"MEGA SALE\" to the right of the photograph with the body text, line and \"SHOP\" button below it; four circle outlines in the bottom-right corner; stripes in the top-right above \"MEGA SALE\""
+    ]
+  },
+  "d068": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Summer Mems\" and \"Beach trip 2022\"",
+      "muted light blue and grey background, white photo borders, white text",
+      "five photographs across the upper and middle sections; \"Summer Mems\" in the bottom-right quadrant with smaller \"Beach trip 2022\" directly below it",
+      "Polaroid-style photographs overlapping each other in an informal arrangement"
+    ]
+  },
+  "d070": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Luxury House\", \"FOR SALE\", \"$3000000\", \"Amenity\", \"Elitis Co\", \"loremipsumsite.co\", \"+53184276\" and \"Viae Lorem 42, Urbs Dolor IP98\"",
+      "deep blue velvet seating, deep red block with gold script \"Luxury House\" and a gold crown, gold \"FOR SALE\" and price, beige \"Amenity\" block, deep red top-left banner with a gold house icon, gold website text, solid red bottom bar with gold icons and text",
+      "large living-room photograph in the central and upper-right area; red block on the right; beige block to the left of the photograph in the middle; red banner in the top-left; website in the top-right; three smaller photographs in a row in the bottom third; red contact bar at the very bottom",
+      "red block overlapping the main photograph on its right side"
+    ]
+  },
+  "d072": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"Love Affirmations\" and the six affirmations \"My friends like me as I am\", \"I love who I become\", \"I am smart\", \"I am lovely\", \"My feelings & thoughts matter\" and \"I like me, love me!\"",
+      "woman with long brown hair, plain light beige background, warm earthy palette of browns, soft pinks and muted oranges",
+      "title at the top center; woman in the center; six speech or thought bubbles arranged around her"
+    ]
+  },
+  "d076": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space", "Entity Layout - Three-Dimensional Space"],
+    "Testpoint Description": [
+      "\"YOUR QUOTE GOES HERE.\", \"Quotee Name\" and \"LOREMIPSUM.CO\"",
+      "off-white or light beige background, woman with red hair, man with graying hair, solid dark blue background behind them, white text box, dark gray quote text, lighter gray name, light beige or pink quotation marks and corner blocks",
+      "image block occupying most of the right side; text box extending to the left with the quote centered in it; quotation marks in the top-right corner; beige or pink blocks in the top-left and bottom-left corners; website in the bottom-right corner",
+      "white text box overlapping the bottom part of the woman's face"
+    ]
+  },
+  "d077": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"OFFICINA L.\", \"@loremipsum\", \"SUMMER MOOD ESSENTIALS BRANDS\", \"BOARD FOR\" and \"Book branding services to elevate your brand identity!\"",
+      "light gray background, black text, green leaves, woman in a blue top, blue spray bottle",
+      "\"OFFICINA L.\" in the top-left and \"@loremipsum\" in the top-right; left-aligned title block with \"BOARD FOR\" to its right; two images on the mid-left and one image to their right; two images at the bottom-right; call to action in a hand-drawn box at the bottom-left; hand-drawn arrows from the title towards the images"
+    ]
+  },
+  "d080": {
+    "Testpoints": ["Text Generation", "Attribute - Color", "Entity Layout - Two-Dimensional Space"],
+    "Testpoint Description": [
+      "\"STAY\", \"PRICES\", \"BASIC\", \"COMFY\", \"LUX\", \"$65\", \"$80\", \"120\", \"BOOK\" on each card and \"loremipsumsite.co\"",
+      "warm orange-yellow background, dark gray title, blue building for Basic, red building for Comfy, yellow building for Lux, orange \"BOOK\" buttons",
+      "\"STAY\" centered at the top with smaller \"PRICES\" below it between two short lines; three cards side by side; on each card the building at the top, then the name and price, and the \"BOOK\" button at the bottom; the middle card slightly taller; website at the bottom center"
+    ]
+  }
+}

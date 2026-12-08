@@ -1,0 +1,2102 @@
+[
+ {
+  "asset_id": 14,
+  "group": "d008",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000014.png",
+  "prompt": "User Intent: Create a warm and inviting social media graphic or greeting card to extend wishes for Ramadan Kareem, featuring traditional Islamic elements and a friendly, celebratory atmosphere.\n\nDescription: This image is a festive illustration designed as a Ramadan greeting card or social media post. At the top, prominent dark brown Arabic calligraphy spells out \"Ramadan Kareem,\" with the English transliteration \"RAMADAN KAREEM\" written in spaced-out, uppercase sans-serif letters directly below it. Below the text, a dark purple, ribbon-like banner spans horizontally across the middle of the composition. Flanking this banner and positioned towards the bottom are two stylized, smiling figures: a woman in a yellow hijab on the left, and a man in an orange kufi on the right, both depicted with their hands pressed together in a respectful greeting gesture. Between the two figures and beneath the banner, a central mosque illustration with a prominent red dome and two yellow minarets serves as the main architectural element. Delicate dotted lines extend downwards from the banner, adorned with hanging crescent moons and stars in shades of red, orange, and yellow. The entire composition rests on a soft, light peach-colored background, with a few scattered dark dots adding minimal visual texture.",
+  "files": {
+   "orig": "images/orig/14.png",
+   "448": "images/448/14.png",
+   "qj1024": "images/orig/14.png",
+   "ts": "images/orig/14.png"
+  },
+  "sha256": {
+   "orig": "fdf71f529c93a615db38008e0059448d5d74a258649ab6f87ff3edc83169c826",
+   "448": "fedd5c67ca985d9ee229de2531939bbbde8131c91137ff388264f176ca3ab3db",
+   "qj1024": "fdf71f529c93a615db38008e0059448d5d74a258649ab6f87ff3edc83169c826",
+   "ts": "fdf71f529c93a615db38008e0059448d5d74a258649ab6f87ff3edc83169c826"
+  }
+ },
+ {
+  "asset_id": 18,
+  "group": "d011",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000018.jpg",
+  "prompt": "User Intent: create a warm and inviting social media graphic to celebrate the weekend, featuring a scenic background, a handwritten-style greeting, and subtle decorative accents.\n\nDescription: The image features a vibrant sunset scene as its background, transitioning from deep orange and red hues at the horizon to purple and dark blue in the upper sky, with a dark silhouette of an ocean and distant land with palm trees at the bottom. Centrally positioned, the phrase \"Happy Weekend\" is displayed in a flowing, white script font. This text is enclosed within a slightly rotated diamond shape outlined with white dotted lines. Complementing the design, there are four golden geometric embellishments: two four-pointed stars, one in the top-left and another in the bottom-right corner, and two grid patterns, one in the top-right and one in the bottom-left corner.",
+  "files": {
+   "orig": "images/orig/18.jpg",
+   "448": "images/448/18.png",
+   "qj1024": "images/orig/18.jpg",
+   "ts": "images/orig/18.jpg"
+  },
+  "sha256": {
+   "orig": "ec7f91739e896ea7cab10e6218cfe3b2238aacafb342d5506ecf26f8e5642dd9",
+   "448": "3122797797671f6356e9076776a87c4d87ec6f76ed99809a52231e1d80af77ea",
+   "qj1024": "ec7f91739e896ea7cab10e6218cfe3b2238aacafb342d5506ecf26f8e5642dd9",
+   "ts": "ec7f91739e896ea7cab10e6218cfe3b2238aacafb342d5506ecf26f8e5642dd9"
+  }
+ },
+ {
+  "asset_id": 26,
+  "group": "d014",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000026.png",
+  "prompt": "User Intent: Create a festive and culturally thematic graphic for a social media post, greeting card, or event announcement, celebrating or promoting the Lunar New Year 2024, featuring a stylized dragon and traditional decorative elements with clear, bold text.\n\nDescription: The image displays a festive and culturally-themed graphic design. On the left side, a large, stylized dragon illustration in rich red, gold, and teal green colors winds vertically, its head positioned towards the bottom center. Its body is adorned with small crescent-shaped patterns. The right side features text centrally aligned, with a prominent \"24\" in teal green at the top, followed by \"LUNAR\" and \"NEW YEAR\" stacked below it in a reddish-brown color. The top right corner includes a string of five golden lanterns with teal green tassels. A subtle, stylized golden cloud shape decorates the bottom right corner. The background is a soft, light peach or beige color, providing a warm and inviting feel.",
+  "files": {
+   "orig": "images/orig/26.png",
+   "448": "images/448/26.png",
+   "qj1024": "images/orig/26.png",
+   "ts": "images/orig/26.png"
+  },
+  "sha256": {
+   "orig": "f60ce92b7af7e28264346a5476b5120b114558e438504fb77659e3367220599d",
+   "448": "291047ae680bcb6f35690f992df09cbc3d607bd4669dfd9dee7570573a1d577a",
+   "qj1024": "f60ce92b7af7e28264346a5476b5120b114558e438504fb77659e3367220599d",
+   "ts": "f60ce92b7af7e28264346a5476b5120b114558e438504fb77659e3367220599d"
+  }
+ },
+ {
+  "asset_id": 34,
+  "group": "d017",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000034.png",
+  "prompt": "User Intent: Create a dynamic and high-impact social media post or poster to announce a motocross championship event, featuring a strong visual of riders, bold branding for \"MOTOCROSS,\" clear event dates, and contact information.\n\nDescription: This image is a promotional graphic designed for a motocross event. The layout is divided into several dynamic sections using bold colors and angular shapes. The top portion features a blurred, action-shot photograph of two motocross riders, with one rider wearing a prominent pink and black helmet as the central focus. Overlaid on this image in the top-left is \"Motocross Racing\" in white text, and some white and orange linear graphic elements in the top-left and top-right. The middle section is a large black diagonal block that prominently displays the word \"MOTOCROSS\" in large, white, bold, outlined, and slightly italicized sans-serif font, accompanied by orange chevron arrows to its left. The bottom section consists of a large orange block with an angular white cutout on the right side. On this orange block, in the bottom-left corner, \"CHAMPIONSHIP\" is displayed in orange, bold, italicized sans-serif font, followed by \"12-23 APR 2022\" in white text on a black rectangular background. In the bottom-right, \"Info\" and \"@loremipsum\" are presented in white text. The dominant color palette is a high-contrast combination of orange, black, and white, with the photographic background adding elements of pink, blue, and green.",
+  "files": {
+   "orig": "images/orig/34.png",
+   "448": "images/448/34.png",
+   "qj1024": "images/qj1024/34.png",
+   "ts": "images/ts/34.png"
+  },
+  "sha256": {
+   "orig": "0374143162d770b095403454777705e2f444b716ccd325f0dc49846a5776237c",
+   "448": "b373aee6c63ded09c59343ba489305dd72691698434188b642f7ca9ba6f36deb",
+   "qj1024": "a452db35e120ceab1eb81fbe2f3db48bdcbd70897c5c9651e5bc4f6def94195f",
+   "ts": "696d6d450bc67797e9fe765e3eaa1f540e22c07c0f16bc814f54b26afa39b8eb"
+  }
+ },
+ {
+  "asset_id": 43,
+  "group": "d022",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000043.png",
+  "prompt": "User Intent: Create an informative graphic or presentation slide explaining the significance of brand color palettes, featuring a compelling visual example, concise explanatory text, and a sample color scheme.\n\nDescription: The image presents an informational graphic structured in a clean grid layout. The top section is divided into three columns: the left and right columns contain the repeating text \"WHY BRAND COLOR PALETTE MATTERS?\", while the central, wider column features a prominent photograph of a pregnant woman in a flowing dark green dress, walking barefoot through a vast, reddish-brown desert landscape with rock formations in the background. The bottom section of the graphic is horizontally divided into three cells. The bottom-left cell contains the text \"HUE\", and the bottom-right cell has \"SCHEME\". The central, wider cell in the bottom section displays explanatory text: \"Color is a customer's first brand perception. Choose a color reflecting audience emotions, desires, and your brand's value or promise.\" Below this grid, a continuous horizontal strip is divided into four distinct color swatches, showcasing a palette of earthy tones ranging from light beige to warm brown. The overall background color for the text cells is a light, warm off-white or beige.",
+  "files": {
+   "orig": "images/orig/43.png",
+   "448": "images/448/43.png",
+   "qj1024": "images/orig/43.png",
+   "ts": "images/orig/43.png"
+  },
+  "sha256": {
+   "orig": "506e093aa1203d2fb611aeaffcaade0aa6bd61e1c7fb973820da15576a6702f4",
+   "448": "c3573e7f56c37af5e748603db8e933b5bbf1689756ee0360041e38cfda94faca",
+   "qj1024": "506e093aa1203d2fb611aeaffcaade0aa6bd61e1c7fb973820da15576a6702f4",
+   "ts": "506e093aa1203d2fb611aeaffcaade0aa6bd61e1c7fb973820da15576a6702f4"
+  }
+ },
+ {
+  "asset_id": 53,
+  "group": "d026",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000053.png",
+  "prompt": "User Intent: Create a social media ad or promotional graphic for a beauty product, featuring a positive user testimonial and star rating, highlighting key product benefits, and showcasing a diverse model interacting with the product.\n\nDescription: The image is a social media graphic designed in a testimonial format, divided into two main vertical sections with rounded corners set against a light beige background. The left section features a close-up photograph of a smiling Asian man holding a black product bottle, with three streaks of dark brown liquid applied to his cheek. A large, brown-orange quotation mark icon is positioned in the top-left corner, and a large, curved, peach-colored abstract shape is in the bottom-left, partially overlapping the man's arm and the main background. The right section contains text elements: at the top, \"Liquid Brightening Concealer\" is written in a medium brown, followed by a thin horizontal line. Below this is the main testimonial quote \"Color blends well, brightens, lasts all day.\" in a bold, darker brown font. Further down, \"CLAIRE W.\" is displayed in a darker brown, with \"Happy User\" directly beneath it in a smaller, lighter font. At the very bottom right, five orange-brown star icons are fully filled, indicating a 5/5 rating, followed by the text \"5/5\".",
+  "files": {
+   "orig": "images/orig/53.png",
+   "448": "images/448/53.png",
+   "qj1024": "images/orig/53.png",
+   "ts": "images/orig/53.png"
+  },
+  "sha256": {
+   "orig": "aacdc6a0a79e2cd122f6aab556066da05f834a566dfe58697dc15cdb93e2ae2b",
+   "448": "74a4c19f2a99dd0d15b43d95912a8a5f0d6aeb03567d4519efa0108a324b4f50",
+   "qj1024": "aacdc6a0a79e2cd122f6aab556066da05f834a566dfe58697dc15cdb93e2ae2b",
+   "ts": "aacdc6a0a79e2cd122f6aab556066da05f834a566dfe58697dc15cdb93e2ae2b"
+  }
+ },
+ {
+  "asset_id": 55,
+  "group": "d027",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000055.png",
+  "prompt": "User Intent: Create an educational poster or infographic to outline the creative process for an art project, utilizing a clear, grid-based layout with distinct sections, engaging illustrations, and a friendly, approachable aesthetic.\n\nDescription: This image is an educational poster designed to guide users through brainstorming their next art project. The layout features a prominent header at the top with the title \"Media, Message\" on a textured grey banner, flanked by charming illustrations of art supplies (an ink bottle and brush on the left, a paint tube and brush on the right). Below the header, the main content is organized into a clean 2x3 grid of six rectangular blocks, each dedicated to a step in the art creation process. Each block has a bold title, descriptive text, and a unique, complementary illustration: \"Theme/Message\" (a thoughtful person), \"Medium\" (spilled paint and brush), \"Materials\" (a palette, knife, and ink), \"Prep Sketches\" (a sketchbook and pencil), \"Final Art\" (an easel with a sketch), and \"Create Art\" (an easel with a colorful painting). The overall background is a soft, light beige/cream, and the color palette for the illustrations is muted and warm, contributing to an inviting and approachable feel.",
+  "files": {
+   "orig": "images/orig/55.png",
+   "448": "images/448/55.png",
+   "qj1024": "images/orig/55.png",
+   "ts": "images/orig/55.png"
+  },
+  "sha256": {
+   "orig": "5c27434adfd260189a14a25d49598df1399e65c4681a6dcc4a7a648e675516e3",
+   "448": "c7feb63439e2fb5a2a09bb5027ac0c4e10d409f04fb0be8eb55bd67dd3f6a0dc",
+   "qj1024": "5c27434adfd260189a14a25d49598df1399e65c4681a6dcc4a7a648e675516e3",
+   "ts": "5c27434adfd260189a14a25d49598df1399e65c4681a6dcc4a7a648e675516e3"
+  }
+ },
+ {
+  "asset_id": 56,
+  "group": "d028",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000056.png",
+  "prompt": "User Intent: Create a professional social media post or informational graphic for a business or news platform, featuring an expert quote on a relevant topic, accompanied by a portrait of the quoted individual and branded elements.\n\nDescription: The image is a vertical graphic divided into two main sections. The left section, occupying approximately half of the width, features a headshot portrait of a smiling woman with red hair and glasses, looking directly at the viewer. This section has a white background around the woman, with two small red squares stacked in the top-left corner and two larger red arrow-like shapes pointing right at the bottom-left corner. The right section has a dark blue-purple background with a subtle, light blue world map watermark. In the top-right, the word \"LAS\" in white is followed by \"NOTIC.\" in white text set within a prominent red rectangular box. Below this is a multi-line quote in white sans-serif text, attributing the statement to \"P. Wang\" in larger red text, followed by \"Consultor sénior TecnoX\" in smaller white text.",
+  "files": {
+   "orig": "images/orig/56.png",
+   "448": "images/448/56.png",
+   "qj1024": "images/orig/56.png",
+   "ts": "images/orig/56.png"
+  },
+  "sha256": {
+   "orig": "4c8a1381a36c3629a5ac9888c952af054808cea08fc064650f13fb76c3c1a1d8",
+   "448": "9eecc4905326b78cedfcc5837603eba1108417f529603227561c7916f115a780",
+   "qj1024": "4c8a1381a36c3629a5ac9888c952af054808cea08fc064650f13fb76c3c1a1d8",
+   "ts": "4c8a1381a36c3629a5ac9888c952af054808cea08fc064650f13fb76c3c1a1d8"
+  }
+ },
+ {
+  "asset_id": 70,
+  "group": "d014",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000070.png",
+  "prompt": "User Intent: Create a festive and culturally thematic graphic for a social media post, greeting card, or event announcement, celebrating or promoting the Lunar New Year 2024, featuring a stylized dragon and traditional decorative elements with clear, bold text.\n\nDescription: The image displays a festive and culturally-themed graphic design. On the left side, a large, stylized dragon illustration in rich red, gold, and teal green colors winds vertically, its head positioned towards the bottom center. Its body is adorned with small crescent-shaped patterns. The right side features text centrally aligned, with a prominent \"24\" in teal green at the top, followed by \"LUNAR\" and \"NEW YEAR\" stacked below it in a reddish-brown color. The top right corner includes a string of five golden lanterns with teal green tassels. A subtle, stylized golden cloud shape decorates the bottom right corner. The background is a soft, light peach or beige color, providing a warm and inviting feel.",
+  "files": {
+   "orig": "images/orig/70.png",
+   "448": "images/448/70.png",
+   "qj1024": "images/orig/70.png",
+   "ts": "images/orig/70.png"
+  },
+  "sha256": {
+   "orig": "ac5f6bf7e286e9448f081488932570c6f315c489896b22983df861a5ac9175df",
+   "448": "13e56f3881a64223bead12e726312719991e1d971221fef95575223c353c9180",
+   "qj1024": "ac5f6bf7e286e9448f081488932570c6f315c489896b22983df861a5ac9175df",
+   "ts": "ac5f6bf7e286e9448f081488932570c6f315c489896b22983df861a5ac9175df"
+  }
+ },
+ {
+  "asset_id": 77,
+  "group": "d038",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000077.png",
+  "prompt": "User Intent: Create an informative social media post or an awareness graphic focused on mental health, specifically emphasizing the benefit of avoiding negative self-talk, using a calm and thoughtful visual style.\n\nDescription: The image features a minimalist design set against a textured, crumpled grey paper background. At the top, the word \"WELLNESS\" is prominently displayed in a large, bold, italicized black font, centrally aligned. Below this, slightly above the center of the image, is a smaller, two-line phrase in a simple black sans-serif font, also centrally aligned, stating: \"Maintaining mental health by avoiding negative self-talk is beneficial.\" In the bottom right quadrant of the image, there is a simple black outline illustration of a person sitting, leaning forward with one hand supporting their head, conveying a sense of contemplation or distress. The overall color palette is limited to black and various shades of grey, contributing to a somber yet focused mood.",
+  "files": {
+   "orig": "images/orig/77.png",
+   "448": "images/448/77.png",
+   "qj1024": "images/orig/77.png",
+   "ts": "images/orig/77.png"
+  },
+  "sha256": {
+   "orig": "ddad249450c21b1085b3200efd7c56d5208532883dff2dc4704471502696e6bd",
+   "448": "cf71208895b708ba840add3031dff27e0bab05a50b6d266376d0d12f1c78e636",
+   "qj1024": "ddad249450c21b1085b3200efd7c56d5208532883dff2dc4704471502696e6bd",
+   "ts": "ddad249450c21b1085b3200efd7c56d5208532883dff2dc4704471502696e6bd"
+  }
+ },
+ {
+  "asset_id": 80,
+  "group": "d040",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000080.png",
+  "prompt": "User Intent: Create a lively and informative promotional graphic for a food and entertainment event, clearly displaying the event's name and dates, and visually appealing to potential attendees through an appetizing food image, suitable for online platforms like social media.\n\nDescription: The image is a promotional graphic, horizontally divided into three main sections. The top section features text on a light grey background. \"VUELVE\" is displayed in a smaller, simple black sans-serif font, appearing twice: once above \"Eat\" on the left, and again above \"Gig\" on the right. Centrally located, the word \"Seek\" is presented in a bold, stylized black sans-serif font, slightly angled, with a bright yellow crossed fork and spoon icon partially overlapping it. The middle section is a prominent, bright yellow horizontal banner with thin black outlines above and below it. Inside this banner, the event dates \"8 AL 11 AGOSTO\" (August 8 to 11) are written in bold, black, uppercase sans-serif text. The bottom section is a close-up photograph of several metal skewers laden with grilled vegetables (red bell peppers, zucchini, eggplant) and cubes of white cheese, arranged diagonally on a dark grill surface.",
+  "files": {
+   "orig": "images/orig/80.png",
+   "448": "images/448/80.png",
+   "qj1024": "images/qj1024/80.png",
+   "ts": "images/ts/80.png"
+  },
+  "sha256": {
+   "orig": "8acbac59042edec03db56eb4bb7bfe36ba568254834cf1461d611a803d18576c",
+   "448": "991b344130210a97cec885c57135b0e399832bf5c5c232943aa7ef90124c4ae7",
+   "qj1024": "1a89a2c658d1bbc24cfb0faa2c9f6cc523552fbd143e5876b4d10608bf3d97aa",
+   "ts": "ded596fb796e11f5d230c09c780982b4e71fd22ca120b885a62e5f82eda3e4ce"
+  }
+ },
+ {
+  "asset_id": 92,
+  "group": "d044",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000092.jpg",
+  "prompt": "User Intent: Create a promotional poster for an annual art exhibition, featuring a prominent date and title, showcasing an abstract artwork, and providing clear event details, contact information, and a call to action for scanning a QR code.\n\nDescription: This image is a promotional poster for an annual art exhibition, set against a stark black background. The top section features large, bold, sans-serif text in all caps: \"ANNUAL\" in orange, \"EXHIBITION\" in red, and the date \"21/07/25\" in gray, stacked centrally. Below this, a vibrant abstract painting, rich with strokes of red, orange, yellow, blue, and black, occupies the majority of the central area. Beneath the artwork, \"DELHI ART GROUP\" is displayed in white, all-caps, sans-serif text. The bottom section provides event details: time \"16:00-22:00\", address \"VIAE LOREM 42, URBS DOL\", and a descriptive line \"Immerse in vibrant abstract art. Explore incredible paintings by amazing artists.\" All this text is in white, sans-serif. To the bottom right, a white outlined box contains the text \"SCAN QR CODE\", also in white sans-serif. The very bottom left features \"MORE INFO:\" followed by social media handle \"@LOREMIPSUM\" and email \"LOREM@IPSUM.CO\", all in white.",
+  "files": {
+   "orig": "images/orig/92.jpg",
+   "448": "images/448/92.png",
+   "qj1024": "images/orig/92.jpg",
+   "ts": "images/orig/92.jpg"
+  },
+  "sha256": {
+   "orig": "33d6ebd0c0c609b233eb592290cd81aa3f320908a17e1913a9f87214da62ebcc",
+   "448": "b8b33738fcc249c0f6fec36b8bce1c83cc637db4efe5b1d187fe553a8e753daa",
+   "qj1024": "33d6ebd0c0c609b233eb592290cd81aa3f320908a17e1913a9f87214da62ebcc",
+   "ts": "33d6ebd0c0c609b233eb592290cd81aa3f320908a17e1913a9f87214da62ebcc"
+  }
+ },
+ {
+  "asset_id": 93,
+  "group": "d045",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000093.png",
+  "prompt": "User Intent: Create a trendy and eye-catching social media advertisement for a fashion sale, showcasing a stylish product with a significant discount and highlighting convenient delivery and return options.\n\nDescription: The image is a vibrant and asymmetrical social media advertisement featuring a fashion model. On the left side, a cropped image shows a woman with blue curly hair, wearing sunglasses, a neon green mesh top, a denim jacket adorned with colorful patches, and purple corduroy pants, standing in front of a brick wall. A black circular badge with \"55% off\" in white text partially overlays the bottom left of the model's image. The background is divided into a dark gray section dominating the right and bottom, and two pink rectangular sections, one at the top right and another at the bottom left. White plus sign graphics are scattered across both pink areas. On the right, the word \"Great\" is written vertically in a white script font, partially overlapping a vertical pink bar that contains the word \"OFF\" in a bold, white, sans-serif font. Below this, a white wavy line icon is present, followed by the text \"Next-day delivery & free returns available.\" in white, sans-serif font. At the very bottom right, \"LOREMIPSUM.CO\" is written in smaller white text.",
+  "files": {
+   "orig": "images/orig/93.png",
+   "448": "images/448/93.png",
+   "qj1024": "images/qj1024/93.png",
+   "ts": "images/ts/93.png"
+  },
+  "sha256": {
+   "orig": "c3d2306352d040522c523ad1641a984647d8e5351c595b6148ae56f21ab1ac5c",
+   "448": "5f7969a8bb847a97f2c0ab6d0122272d091d3939f005d365b30a23ee86310a81",
+   "qj1024": "7edc06e2365c218ec714aa9d7daafb7e3dd136df1e68965ca06854b617ea4ed7",
+   "ts": "2295b86555b2923344f3a77d183a91bb4657921043a7bff8bd3daadaf2be3aaa"
+  }
+ },
+ {
+  "asset_id": 102,
+  "group": "d048",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000102.jpg",
+  "prompt": "User Intent: Create a dynamic and professional logo for an automotive sales business, featuring a car tire graphic integrated with bold, action-oriented typography, using a high-contrast monochromatic color scheme to convey a modern and sleek brand identity.\n\nDescription: This image displays a monochromatic logo for \"SHOW AUTO SALES\" set against a solid black background. The logo is centrally positioned horizontally and slightly above the vertical center. On the left, a detailed white illustration of a car tire with prominent tread patterns is depicted. To the right of the tire, the word \"SHOW\" is prominently displayed in a bold, italicized sans-serif font, also in white. A stylized, elongated star shape is integrated into the left side of the 'S' in \"SHOW\", extending from behind the tire, implying motion or a spotlight effect. Below and slightly to the right of \"SHOW,\" the words \"AUTO SALES\" are presented in a smaller, italicized sans-serif font, aligning with the dynamic feel of the main text. The overall design emphasizes speed and automotive themes through its visual elements and typography.",
+  "files": {
+   "orig": "images/orig/102.jpg",
+   "448": "images/448/102.png",
+   "qj1024": "images/orig/102.jpg",
+   "ts": "images/orig/102.jpg"
+  },
+  "sha256": {
+   "orig": "2a4ad872b783eef50de558155fe807ab0dfb6af34f91dbcdc66e637642195cb4",
+   "448": "c4346183b150bba8931bef0037795619e11891cd3acc3cf05f987638b40d7832",
+   "qj1024": "2a4ad872b783eef50de558155fe807ab0dfb6af34f91dbcdc66e637642195cb4",
+   "ts": "2a4ad872b783eef50de558155fe807ab0dfb6af34f91dbcdc66e637642195cb4"
+  }
+ },
+ {
+  "asset_id": 110,
+  "group": "d051",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000110.png",
+  "prompt": "User Intent: Create a social media graphic or poster for a global cancer awareness campaign, featuring the iconic pink ribbon, a clear call to action, and an indication of worldwide reach, while maintaining a clean, modern, and impactful aesthetic.\n\nDescription: The image features a clean, two-tone graphic design divided diagonally. The top-left section is a light beige/off-white, while the larger bottom-right section is a solid pink. In the top-left of the light section, there is a pink cancer awareness ribbon icon enclosed within a light grey, slightly scalloped circular border. Below this icon, in bold, uppercase, pink sans-serif typography, the phrase \"FIGHT CANCER!\" is stacked, with \"FIGHT\" on the first line and \"CANCER!\" on the second. The larger pink section is dominated by a white silhouette of a world map, centrally placed within its area. In the bottom-right corner of the pink section, there's a small white circular icon depicting a globe, followed by the white text \"loremipsumsite.co\".",
+  "files": {
+   "orig": "images/orig/110.png",
+   "448": "images/448/110.png",
+   "qj1024": "images/qj1024/110.png",
+   "ts": "images/ts/110.png"
+  },
+  "sha256": {
+   "orig": "c19dee578018443df694f15538a22a3570181a1be6e4e1dcf6bd63cc65ec8d39",
+   "448": "52bfdb0b6ad2944da30846bf5f664b136bd5e23c280a3f7ae32dcd5da036d635",
+   "qj1024": "e58475db4410127051ae0a69674620c2952ead72d7215c4824f06f88cee05f6f",
+   "ts": "df70da6d1a55038746934d5834b5dcbc967933c9e9e51ed54d8f7637c920eef2"
+  }
+ },
+ {
+  "asset_id": 120,
+  "group": "d008",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000120.png",
+  "prompt": "User Intent: Create a warm and inviting social media graphic or greeting card to extend wishes for Ramadan Kareem, featuring traditional Islamic elements and a friendly, celebratory atmosphere.\n\nDescription: This image is a festive illustration designed as a Ramadan greeting card or social media post. At the top, prominent dark brown Arabic calligraphy spells out \"Ramadan Kareem,\" with the English transliteration \"RAMADAN KAREEM\" written in spaced-out, uppercase sans-serif letters directly below it. Below the text, a dark purple, ribbon-like banner spans horizontally across the middle of the composition. Flanking this banner and positioned towards the bottom are two stylized, smiling figures: a woman in a yellow hijab on the left, and a man in an orange kufi on the right, both depicted with their hands pressed together in a respectful greeting gesture. Between the two figures and beneath the banner, a central mosque illustration with a prominent red dome and two yellow minarets serves as the main architectural element. Delicate dotted lines extend downwards from the banner, adorned with hanging crescent moons and stars in shades of red, orange, and yellow. The entire composition rests on a soft, light peach-colored background, with a few scattered dark dots adding minimal visual texture.",
+  "files": {
+   "orig": "images/orig/120.png",
+   "448": "images/448/120.png",
+   "qj1024": "images/orig/120.png",
+   "ts": "images/orig/120.png"
+  },
+  "sha256": {
+   "orig": "a28cebbcf75cdd95b62be45fcebc32cfaeb67806649bad729df831eb151eda35",
+   "448": "d261430cb94621b514da7c13df2365dfb614743318a23cd52c1d9b136502ac24",
+   "qj1024": "a28cebbcf75cdd95b62be45fcebc32cfaeb67806649bad729df831eb151eda35",
+   "ts": "a28cebbcf75cdd95b62be45fcebc32cfaeb67806649bad729df831eb151eda35"
+  }
+ },
+ {
+  "asset_id": 121,
+  "group": "d026",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000121.png",
+  "prompt": "User Intent: Create a social media ad or promotional graphic for a beauty product, featuring a positive user testimonial and star rating, highlighting key product benefits, and showcasing a diverse model interacting with the product.\n\nDescription: The image is a social media graphic designed in a testimonial format, divided into two main vertical sections with rounded corners set against a light beige background. The left section features a close-up photograph of a smiling Asian man holding a black product bottle, with three streaks of dark brown liquid applied to his cheek. A large, brown-orange quotation mark icon is positioned in the top-left corner, and a large, curved, peach-colored abstract shape is in the bottom-left, partially overlapping the man's arm and the main background. The right section contains text elements: at the top, \"Liquid Brightening Concealer\" is written in a medium brown, followed by a thin horizontal line. Below this is the main testimonial quote \"Color blends well, brightens, lasts all day.\" in a bold, darker brown font. Further down, \"CLAIRE W.\" is displayed in a darker brown, with \"Happy User\" directly beneath it in a smaller, lighter font. At the very bottom right, five orange-brown star icons are fully filled, indicating a 5/5 rating, followed by the text \"5/5\".",
+  "files": {
+   "orig": "images/orig/121.png",
+   "448": "images/448/121.png",
+   "qj1024": "images/qj1024/121.png",
+   "ts": "images/ts/121.png"
+  },
+  "sha256": {
+   "orig": "9ddbea4bd8fd12f280a2e978b2731718c217144062b60baaea43ed2578d64df1",
+   "448": "b6378001105d19e253cb2898d84c15a3c158fc4601c009987aaeafe21aa0a39c",
+   "qj1024": "c0662a1ae2affce83077e5b494979c5750c4a187ea95e01512181f1d477bf449",
+   "ts": "d9ffbb8232d628129b73a8226d58c8e9b832840555b243428515876756f05c67"
+  }
+ },
+ {
+  "asset_id": 128,
+  "group": "d053",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000128.png",
+  "prompt": "User Intent: Promote a chili cook-off event by providing all necessary details (date, time, location, prizes, entry fee, contact info) with an engaging, themed visual design that evokes a sense of fun and excitement.\n\nDescription: This image is a promotional flyer or poster for a \"Chili Cook-Off\" event. The background is a solid, vibrant yellow. The main title, \"CHILI COOK-OFF,\" is prominently displayed in the upper-mid section, rendered in a bold, decorative, Western-style, dark red/brown font. \"CHILI\" is larger than \"COOK-OFF.\" Above the main title, \"FRATRES PRAES.\" is written in smaller green uppercase text, flanked on both sides by small red lightning bolt icons. Below the main title, event details are presented: \"10/27/18\" is left-aligned, \"BRING HEAT!\" in red is centrally aligned, and \"5-8 PM\" is right-aligned. Further down, centrally aligned, are additional details in a smaller, darker serif font: \"Hot Prizes for the best chili!\", \"1221 Wilson Avenue Richardson, Texas\", and \"www.voluptasco.co | 753-148-29\". The lower-left to central part of the poster features an illustration of three stylized chili peppers in varying sizes and colors (dark red, orange, and green), overlapping each other. On the right side, partially overlapping the peppers, is a red jagged starburst shape containing \"$5\" in large white text and \"ENTRY\" in smaller white text below it.",
+  "files": {
+   "orig": "images/orig/128.png",
+   "448": "images/448/128.png",
+   "qj1024": "images/orig/128.png",
+   "ts": "images/orig/128.png"
+  },
+  "sha256": {
+   "orig": "18fce5fb675838d44926362c5e8f4add9cf380e8523bfd580a7c53311de59b1d",
+   "448": "f628fa6035de97b42ab3e9fe4fb3246af8e65441f3713374bf44986f03d6368f",
+   "qj1024": "18fce5fb675838d44926362c5e8f4add9cf380e8523bfd580a7c53311de59b1d",
+   "ts": "18fce5fb675838d44926362c5e8f4add9cf380e8523bfd580a7c53311de59b1d"
+  }
+ },
+ {
+  "asset_id": 135,
+  "group": "d051",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000135.png",
+  "prompt": "User Intent: Create a social media graphic or poster for a global cancer awareness campaign, featuring the iconic pink ribbon, a clear call to action, and an indication of worldwide reach, while maintaining a clean, modern, and impactful aesthetic.\n\nDescription: The image features a clean, two-tone graphic design divided diagonally. The top-left section is a light beige/off-white, while the larger bottom-right section is a solid pink. In the top-left of the light section, there is a pink cancer awareness ribbon icon enclosed within a light grey, slightly scalloped circular border. Below this icon, in bold, uppercase, pink sans-serif typography, the phrase \"FIGHT CANCER!\" is stacked, with \"FIGHT\" on the first line and \"CANCER!\" on the second. The larger pink section is dominated by a white silhouette of a world map, centrally placed within its area. In the bottom-right corner of the pink section, there's a small white circular icon depicting a globe, followed by the white text \"loremipsumsite.co\".",
+  "files": {
+   "orig": "images/orig/135.png",
+   "448": "images/448/135.png",
+   "qj1024": "images/orig/135.png",
+   "ts": "images/orig/135.png"
+  },
+  "sha256": {
+   "orig": "b06ad4544cbc0b8c6f81a66f5b2ea0ce6fc8431c2b7c882f5f338697a399de53",
+   "448": "0a2e6cefb97c41b8c7c0b9e7d58c86ecd019a5dbb4b89c82d98247bb1cc48468",
+   "qj1024": "b06ad4544cbc0b8c6f81a66f5b2ea0ce6fc8431c2b7c882f5f338697a399de53",
+   "ts": "b06ad4544cbc0b8c6f81a66f5b2ea0ce6fc8431c2b7c882f5f338697a399de53"
+  }
+ },
+ {
+  "asset_id": 162,
+  "group": "d027",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000162.jpg",
+  "prompt": "User Intent: Create an educational poster or infographic to outline the creative process for an art project, utilizing a clear, grid-based layout with distinct sections, engaging illustrations, and a friendly, approachable aesthetic.\n\nDescription: This image is an educational poster designed to guide users through brainstorming their next art project. The layout features a prominent header at the top with the title \"Media, Message\" on a textured grey banner, flanked by charming illustrations of art supplies (an ink bottle and brush on the left, a paint tube and brush on the right). Below the header, the main content is organized into a clean 2x3 grid of six rectangular blocks, each dedicated to a step in the art creation process. Each block has a bold title, descriptive text, and a unique, complementary illustration: \"Theme/Message\" (a thoughtful person), \"Medium\" (spilled paint and brush), \"Materials\" (a palette, knife, and ink), \"Prep Sketches\" (a sketchbook and pencil), \"Final Art\" (an easel with a sketch), and \"Create Art\" (an easel with a colorful painting). The overall background is a soft, light beige/cream, and the color palette for the illustrations is muted and warm, contributing to an inviting and approachable feel.",
+  "files": {
+   "orig": "images/orig/162.jpg",
+   "448": "images/448/162.png",
+   "qj1024": "images/orig/162.jpg",
+   "ts": "images/orig/162.jpg"
+  },
+  "sha256": {
+   "orig": "e6d157c4e0c065d89ee29d829fac8c0c33a8f38a89b816f3da205af60c8e5885",
+   "448": "91cf6e46f975dfc588dac4d0cd921cd7fce8c539d3217bd725eaa71f5acfc6e1",
+   "qj1024": "e6d157c4e0c065d89ee29d829fac8c0c33a8f38a89b816f3da205af60c8e5885",
+   "ts": "e6d157c4e0c065d89ee29d829fac8c0c33a8f38a89b816f3da205af60c8e5885"
+  }
+ },
+ {
+  "asset_id": 166,
+  "group": "d059",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000166.png",
+  "prompt": "User Intent: Create a promotional social media post for a food business, highlighting a special discount on delicious cuisine and encouraging users to order, featuring an appetizing food image and clear contact information.\n\nDescription: This image is a promotional graphic, likely for a food delivery service or restaurant, set against a predominantly white background with brown accents. In the top-left quadrant, the phrase \"Delicious cuisine.\" is displayed in a bold, brown sans-serif font, underlined by a thin brown line. A decorative pattern of small brown dots is visible in the top-middle and bottom-middle sections of the image. The top-right features a large, elongated, curved brown shape, within which a distressed white circle highlights \"30% OFF\" in a bold, rustic sans-serif font. A prominent circular image of a roasted ham or turkey, garnished with pineapple slices and herbs, surrounded by other side dishes, is centered on the left side of the layout. Towards the mid-right, a brown-outlined oval button contains the word \"ORDER\" in a bold brown font. Below this button, contact information \"53184276\" and a placeholder social media handle \"@loremipsumsite\" are listed, accompanied by an icon depicting a mobile phone with a food delivery tray on top. Small, brown four-point starburst shapes are used as decorative elements on the mid-left and mid-right sides.",
+  "files": {
+   "orig": "images/orig/166.png",
+   "448": "images/448/166.png",
+   "qj1024": "images/orig/166.png",
+   "ts": "images/orig/166.png"
+  },
+  "sha256": {
+   "orig": "b61c0c7b32b19622a5c47931c7243d1de1a8718a5aa040f09509c54a3eb592b9",
+   "448": "cf9cd9d22a9d6b3ba920ddc073dcf289a3edffd236d35d46951556c290d4d0f7",
+   "qj1024": "b61c0c7b32b19622a5c47931c7243d1de1a8718a5aa040f09509c54a3eb592b9",
+   "ts": "b61c0c7b32b19622a5c47931c7243d1de1a8718a5aa040f09509c54a3eb592b9"
+  }
+ },
+ {
+  "asset_id": 181,
+  "group": "d045",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000181.png",
+  "prompt": "User Intent: Create a trendy and eye-catching social media advertisement for a fashion sale, showcasing a stylish product with a significant discount and highlighting convenient delivery and return options.\n\nDescription: The image is a vibrant and asymmetrical social media advertisement featuring a fashion model. On the left side, a cropped image shows a woman with blue curly hair, wearing sunglasses, a neon green mesh top, a denim jacket adorned with colorful patches, and purple corduroy pants, standing in front of a brick wall. A black circular badge with \"55% off\" in white text partially overlays the bottom left of the model's image. The background is divided into a dark gray section dominating the right and bottom, and two pink rectangular sections, one at the top right and another at the bottom left. White plus sign graphics are scattered across both pink areas. On the right, the word \"Great\" is written vertically in a white script font, partially overlapping a vertical pink bar that contains the word \"OFF\" in a bold, white, sans-serif font. Below this, a white wavy line icon is present, followed by the text \"Next-day delivery & free returns available.\" in white, sans-serif font. At the very bottom right, \"LOREMIPSUM.CO\" is written in smaller white text.",
+  "files": {
+   "orig": "images/orig/181.png",
+   "448": "images/448/181.png",
+   "qj1024": "images/orig/181.png",
+   "ts": "images/orig/181.png"
+  },
+  "sha256": {
+   "orig": "f6dc58d0115e68147a5f233b71e0899d37b55d14fe8362dc72cdd1cf06d10ca8",
+   "448": "cc4058f67cc842d51c98ee1c595f402b252b8c064fd3d963f54f258ae3a5dc64",
+   "qj1024": "f6dc58d0115e68147a5f233b71e0899d37b55d14fe8362dc72cdd1cf06d10ca8",
+   "ts": "f6dc58d0115e68147a5f233b71e0899d37b55d14fe8362dc72cdd1cf06d10ca8"
+  }
+ },
+ {
+  "asset_id": 184,
+  "group": "d053",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000184.png",
+  "prompt": "User Intent: Promote a chili cook-off event by providing all necessary details (date, time, location, prizes, entry fee, contact info) with an engaging, themed visual design that evokes a sense of fun and excitement.\n\nDescription: This image is a promotional flyer or poster for a \"Chili Cook-Off\" event. The background is a solid, vibrant yellow. The main title, \"CHILI COOK-OFF,\" is prominently displayed in the upper-mid section, rendered in a bold, decorative, Western-style, dark red/brown font. \"CHILI\" is larger than \"COOK-OFF.\" Above the main title, \"FRATRES PRAES.\" is written in smaller green uppercase text, flanked on both sides by small red lightning bolt icons. Below the main title, event details are presented: \"10/27/18\" is left-aligned, \"BRING HEAT!\" in red is centrally aligned, and \"5-8 PM\" is right-aligned. Further down, centrally aligned, are additional details in a smaller, darker serif font: \"Hot Prizes for the best chili!\", \"1221 Wilson Avenue Richardson, Texas\", and \"www.voluptasco.co | 753-148-29\". The lower-left to central part of the poster features an illustration of three stylized chili peppers in varying sizes and colors (dark red, orange, and green), overlapping each other. On the right side, partially overlapping the peppers, is a red jagged starburst shape containing \"$5\" in large white text and \"ENTRY\" in smaller white text below it.",
+  "files": {
+   "orig": "images/orig/184.png",
+   "448": "images/448/184.png",
+   "qj1024": "images/orig/184.png",
+   "ts": "images/orig/184.png"
+  },
+  "sha256": {
+   "orig": "0e9583091ec92f3bc275fd54702a7ff1c34e7bff17f27b59051991c9b8ee7ad5",
+   "448": "99e49769ad2acec4e2d45228339123b85501b0c2d50f30cd66941c4556385c4f",
+   "qj1024": "0e9583091ec92f3bc275fd54702a7ff1c34e7bff17f27b59051991c9b8ee7ad5",
+   "ts": "0e9583091ec92f3bc275fd54702a7ff1c34e7bff17f27b59051991c9b8ee7ad5"
+  }
+ },
+ {
+  "asset_id": 189,
+  "group": "d062",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000189.png",
+  "prompt": "User Intent: Create a structured visual narrative or a thematic mood board for social media or a portfolio, showcasing a collection of travel or lifestyle images interspersed with short, evocative text prompts or calls to action.\n\nDescription: The image displays a 3x3 grid layout set against a solid light blue background. Each of the nine cells within the grid is a white square. Six of these squares contain distinct photographic images, occupying the entire top row (top-left, top-middle, top-right) and the entire bottom row (bottom-left, bottom-middle, bottom-right). The three central squares in the middle row contain dark gray serif text: \"VE\" in the middle-left, \"RÍE\" in the center, and \"OTRA\" in the middle-right. The photographs are diverse, featuring landscapes and travel scenes such as a lighthouse, a hand holding a phone displaying a city against a starry desert, palm trees in a desert, palm trees along a street, an aerial view of overwater bungalows, and a coastal view with waves.",
+  "files": {
+   "orig": "images/orig/189.png",
+   "448": "images/448/189.png",
+   "qj1024": "images/orig/189.png",
+   "ts": "images/orig/189.png"
+  },
+  "sha256": {
+   "orig": "ae6156826befa9c0d292b592c511d4a9a0bf5040bf9db47e6532138844dabee1",
+   "448": "b5d5cb4c442b8e520984618090bacdde06d771e024c3627113b3f27f7846db03",
+   "qj1024": "ae6156826befa9c0d292b592c511d4a9a0bf5040bf9db47e6532138844dabee1",
+   "ts": "ae6156826befa9c0d292b592c511d4a9a0bf5040bf9db47e6532138844dabee1"
+  }
+ },
+ {
+  "asset_id": 209,
+  "group": "d048",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000209.png",
+  "prompt": "User Intent: Create a dynamic and professional logo for an automotive sales business, featuring a car tire graphic integrated with bold, action-oriented typography, using a high-contrast monochromatic color scheme to convey a modern and sleek brand identity.\n\nDescription: This image displays a monochromatic logo for \"SHOW AUTO SALES\" set against a solid black background. The logo is centrally positioned horizontally and slightly above the vertical center. On the left, a detailed white illustration of a car tire with prominent tread patterns is depicted. To the right of the tire, the word \"SHOW\" is prominently displayed in a bold, italicized sans-serif font, also in white. A stylized, elongated star shape is integrated into the left side of the 'S' in \"SHOW\", extending from behind the tire, implying motion or a spotlight effect. Below and slightly to the right of \"SHOW,\" the words \"AUTO SALES\" are presented in a smaller, italicized sans-serif font, aligning with the dynamic feel of the main text. The overall design emphasizes speed and automotive themes through its visual elements and typography.",
+  "files": {
+   "orig": "images/orig/209.png",
+   "448": "images/448/209.png",
+   "qj1024": "images/orig/209.png",
+   "ts": "images/orig/209.png"
+  },
+  "sha256": {
+   "orig": "067af68e7fbd553245509fe3ce01fe4fad67ac3461bb4fa15ec6c982fa4c2503",
+   "448": "2776935bd85f686240d4276f7b8b997e5de26867690b436e054b875aaee6e715",
+   "qj1024": "067af68e7fbd553245509fe3ce01fe4fad67ac3461bb4fa15ec6c982fa4c2503",
+   "ts": "067af68e7fbd553245509fe3ce01fe4fad67ac3461bb4fa15ec6c982fa4c2503"
+  }
+ },
+ {
+  "asset_id": 212,
+  "group": "d040",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000212.png",
+  "prompt": "User Intent: Create a lively and informative promotional graphic for a food and entertainment event, clearly displaying the event's name and dates, and visually appealing to potential attendees through an appetizing food image, suitable for online platforms like social media.\n\nDescription: The image is a promotional graphic, horizontally divided into three main sections. The top section features text on a light grey background. \"VUELVE\" is displayed in a smaller, simple black sans-serif font, appearing twice: once above \"Eat\" on the left, and again above \"Gig\" on the right. Centrally located, the word \"Seek\" is presented in a bold, stylized black sans-serif font, slightly angled, with a bright yellow crossed fork and spoon icon partially overlapping it. The middle section is a prominent, bright yellow horizontal banner with thin black outlines above and below it. Inside this banner, the event dates \"8 AL 11 AGOSTO\" (August 8 to 11) are written in bold, black, uppercase sans-serif text. The bottom section is a close-up photograph of several metal skewers laden with grilled vegetables (red bell peppers, zucchini, eggplant) and cubes of white cheese, arranged diagonally on a dark grill surface.",
+  "files": {
+   "orig": "images/orig/212.png",
+   "448": "images/448/212.png",
+   "qj1024": "images/orig/212.png",
+   "ts": "images/orig/212.png"
+  },
+  "sha256": {
+   "orig": "4ebe6fbe5e6cec600ee2580b0185d5ce83bc459264cb7daafd2c8c2001853f7c",
+   "448": "e290e05c552b46778d0f9ab50bcbe0ece81abdb3b58c2209a1b0fac5fee23d89",
+   "qj1024": "4ebe6fbe5e6cec600ee2580b0185d5ce83bc459264cb7daafd2c8c2001853f7c",
+   "ts": "4ebe6fbe5e6cec600ee2580b0185d5ce83bc459264cb7daafd2c8c2001853f7c"
+  }
+ },
+ {
+  "asset_id": 222,
+  "group": "d038",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000222.png",
+  "prompt": "User Intent: Create an informative social media post or an awareness graphic focused on mental health, specifically emphasizing the benefit of avoiding negative self-talk, using a calm and thoughtful visual style.\n\nDescription: The image features a minimalist design set against a textured, crumpled grey paper background. At the top, the word \"WELLNESS\" is prominently displayed in a large, bold, italicized black font, centrally aligned. Below this, slightly above the center of the image, is a smaller, two-line phrase in a simple black sans-serif font, also centrally aligned, stating: \"Maintaining mental health by avoiding negative self-talk is beneficial.\" In the bottom right quadrant of the image, there is a simple black outline illustration of a person sitting, leaning forward with one hand supporting their head, conveying a sense of contemplation or distress. The overall color palette is limited to black and various shades of grey, contributing to a somber yet focused mood.",
+  "files": {
+   "orig": "images/orig/222.png",
+   "448": "images/448/222.png",
+   "qj1024": "images/orig/222.png",
+   "ts": "images/orig/222.png"
+  },
+  "sha256": {
+   "orig": "418e99e23f66256e5f15c25c44c28a765fc8a6db4e8349ad4d28d7854795e1c3",
+   "448": "6fc56b6ad3f3d300a1549cace8b2cfed3414297b3385a2fdf7e3eb74a9b4cd70",
+   "qj1024": "418e99e23f66256e5f15c25c44c28a765fc8a6db4e8349ad4d28d7854795e1c3",
+   "ts": "418e99e23f66256e5f15c25c44c28a765fc8a6db4e8349ad4d28d7854795e1c3"
+  }
+ },
+ {
+  "asset_id": 228,
+  "group": "d044",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000228.png",
+  "prompt": "User Intent: Create a promotional poster for an annual art exhibition, featuring a prominent date and title, showcasing an abstract artwork, and providing clear event details, contact information, and a call to action for scanning a QR code.\n\nDescription: This image is a promotional poster for an annual art exhibition, set against a stark black background. The top section features large, bold, sans-serif text in all caps: \"ANNUAL\" in orange, \"EXHIBITION\" in red, and the date \"21/07/25\" in gray, stacked centrally. Below this, a vibrant abstract painting, rich with strokes of red, orange, yellow, blue, and black, occupies the majority of the central area. Beneath the artwork, \"DELHI ART GROUP\" is displayed in white, all-caps, sans-serif text. The bottom section provides event details: time \"16:00-22:00\", address \"VIAE LOREM 42, URBS DOL\", and a descriptive line \"Immerse in vibrant abstract art. Explore incredible paintings by amazing artists.\" All this text is in white, sans-serif. To the bottom right, a white outlined box contains the text \"SCAN QR CODE\", also in white sans-serif. The very bottom left features \"MORE INFO:\" followed by social media handle \"@LOREMIPSUM\" and email \"LOREM@IPSUM.CO\", all in white.",
+  "files": {
+   "orig": "images/orig/228.png",
+   "448": "images/448/228.png",
+   "qj1024": "images/orig/228.png",
+   "ts": "images/orig/228.png"
+  },
+  "sha256": {
+   "orig": "4eda2cc034369f625bb9f66dcfa1f5c60c7f0b66fb56594bd04c371531150a8c",
+   "448": "89475bf76b2cd6249bab13bd2b19af3080b6138d2bc25df4dfdf7343e8538d38",
+   "qj1024": "4eda2cc034369f625bb9f66dcfa1f5c60c7f0b66fb56594bd04c371531150a8c",
+   "ts": "4eda2cc034369f625bb9f66dcfa1f5c60c7f0b66fb56594bd04c371531150a8c"
+  }
+ },
+ {
+  "asset_id": 229,
+  "group": "d066",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000229.png",
+  "prompt": "User Intent: Create a friendly and visually engaging team introduction graphic for a website, social media, or internal communication, showcasing diverse employees with a playful, handcrafted aesthetic to convey a creative and approachable company culture.\n\nDescription: The image presents a \"Meet the Team!\" layout set against a warm, light beige background, giving it a friendly and approachable feel. The title \"meet the TEAM!\" is prominently displayed in the upper left quadrant, crafted from vibrant, multi-colored, cut-out paper letters, arranged across three lines. A swirling pink ribbon-like graphic adds a playful accent to the left of the title. To the upper right, a color portrait of a smiling woman with red hair is featured within a rough, torn-paper frame, appearing to be adhered with a strip of newspaper-textured tape at the top. A golden star shape is partially visible along the right edge of the frame. Below these elements, six circular profile photos of diverse individuals are arranged in a clean two-row, three-column grid. Each portrait is also bordered by a distinctive torn-paper effect. This collection includes a mix of color and black-and-white photographs, depicting men and women with varied appearances and expressions. A small, solid teal-green circular shape is located in the bottom-left corner, adding a subtle pop of color.",
+  "files": {
+   "orig": "images/orig/229.png",
+   "448": "images/448/229.png",
+   "qj1024": "images/qj1024/229.png",
+   "ts": "images/ts/229.png"
+  },
+  "sha256": {
+   "orig": "b5f21388f1fc14dadaf216cfecaf54375973a4ebc7790563b46e3443acc724de",
+   "448": "38d204e50a01af2bdb8cf75b44886006247dd8252f9c2db5b737b7e11b8512a0",
+   "qj1024": "2e83b32f19185d89d65311dc73c4e2447874078b3c9db313671de5876d6baf17",
+   "ts": "607beb84e82b8e78add3c8a7748052d3746a7fbdebc168e30fc76e2c2aad234a"
+  }
+ },
+ {
+  "asset_id": 232,
+  "group": "d027",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000232.png",
+  "prompt": "User Intent: Create an educational poster or infographic to outline the creative process for an art project, utilizing a clear, grid-based layout with distinct sections, engaging illustrations, and a friendly, approachable aesthetic.\n\nDescription: This image is an educational poster designed to guide users through brainstorming their next art project. The layout features a prominent header at the top with the title \"Media, Message\" on a textured grey banner, flanked by charming illustrations of art supplies (an ink bottle and brush on the left, a paint tube and brush on the right). Below the header, the main content is organized into a clean 2x3 grid of six rectangular blocks, each dedicated to a step in the art creation process. Each block has a bold title, descriptive text, and a unique, complementary illustration: \"Theme/Message\" (a thoughtful person), \"Medium\" (spilled paint and brush), \"Materials\" (a palette, knife, and ink), \"Prep Sketches\" (a sketchbook and pencil), \"Final Art\" (an easel with a sketch), and \"Create Art\" (an easel with a colorful painting). The overall background is a soft, light beige/cream, and the color palette for the illustrations is muted and warm, contributing to an inviting and approachable feel.",
+  "files": {
+   "orig": "images/orig/232.png",
+   "448": "images/448/232.png",
+   "qj1024": "images/qj1024/232.png",
+   "ts": "images/ts/232.png"
+  },
+  "sha256": {
+   "orig": "c90913ab6f838b18f03c323e9b62d2a3d204b8a7096da961ae81a6d98b3639ce",
+   "448": "a3ffa4f33810e28e5cc15bb147679c5e2c8d9b1e5c695a699037c45bf78ff232",
+   "qj1024": "588a3508528d67432b67acb739895388b0a2cd3d435ddac722dcea208b0c4991",
+   "ts": "4d862770c1d1dc95f1c0bf8a5bb51cc3d1f978823032d8e2b5794763004c7ad5"
+  }
+ },
+ {
+  "asset_id": 235,
+  "group": "d017",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000235.png",
+  "prompt": "User Intent: Create a dynamic and high-impact social media post or poster to announce a motocross championship event, featuring a strong visual of riders, bold branding for \"MOTOCROSS,\" clear event dates, and contact information.\n\nDescription: This image is a promotional graphic designed for a motocross event. The layout is divided into several dynamic sections using bold colors and angular shapes. The top portion features a blurred, action-shot photograph of two motocross riders, with one rider wearing a prominent pink and black helmet as the central focus. Overlaid on this image in the top-left is \"Motocross Racing\" in white text, and some white and orange linear graphic elements in the top-left and top-right. The middle section is a large black diagonal block that prominently displays the word \"MOTOCROSS\" in large, white, bold, outlined, and slightly italicized sans-serif font, accompanied by orange chevron arrows to its left. The bottom section consists of a large orange block with an angular white cutout on the right side. On this orange block, in the bottom-left corner, \"CHAMPIONSHIP\" is displayed in orange, bold, italicized sans-serif font, followed by \"12-23 APR 2022\" in white text on a black rectangular background. In the bottom-right, \"Info\" and \"@loremipsum\" are presented in white text. The dominant color palette is a high-contrast combination of orange, black, and white, with the photographic background adding elements of pink, blue, and green.",
+  "files": {
+   "orig": "images/orig/235.png",
+   "448": "images/448/235.png",
+   "qj1024": "images/orig/235.png",
+   "ts": "images/orig/235.png"
+  },
+  "sha256": {
+   "orig": "7adf91b50a52a22a418bd5fb830ec2efcd89be347763f3a8bbf442cd690ea5e7",
+   "448": "4ea575ecd00513d90d8fac7221297b35416046042717350a5309b864d13cca24",
+   "qj1024": "7adf91b50a52a22a418bd5fb830ec2efcd89be347763f3a8bbf442cd690ea5e7",
+   "ts": "7adf91b50a52a22a418bd5fb830ec2efcd89be347763f3a8bbf442cd690ea5e7"
+  }
+ },
+ {
+  "asset_id": 241,
+  "group": "d028",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000241.png",
+  "prompt": "User Intent: Create a professional social media post or informational graphic for a business or news platform, featuring an expert quote on a relevant topic, accompanied by a portrait of the quoted individual and branded elements.\n\nDescription: The image is a vertical graphic divided into two main sections. The left section, occupying approximately half of the width, features a headshot portrait of a smiling woman with red hair and glasses, looking directly at the viewer. This section has a white background around the woman, with two small red squares stacked in the top-left corner and two larger red arrow-like shapes pointing right at the bottom-left corner. The right section has a dark blue-purple background with a subtle, light blue world map watermark. In the top-right, the word \"LAS\" in white is followed by \"NOTIC.\" in white text set within a prominent red rectangular box. Below this is a multi-line quote in white sans-serif text, attributing the statement to \"P. Wang\" in larger red text, followed by \"Consultor sénior TecnoX\" in smaller white text.",
+  "files": {
+   "orig": "images/orig/241.png",
+   "448": "images/448/241.png",
+   "qj1024": "images/orig/241.png",
+   "ts": "images/orig/241.png"
+  },
+  "sha256": {
+   "orig": "2a03040e213d7a713db32c33072c66d10ad85f2fb6ca446c2a118be73fcf4a65",
+   "448": "77e0e1428c7d44ed4328c6bc87e32eaf91e74d0ed76f9874b6d84fafd614ee30",
+   "qj1024": "2a03040e213d7a713db32c33072c66d10ad85f2fb6ca446c2a118be73fcf4a65",
+   "ts": "2a03040e213d7a713db32c33072c66d10ad85f2fb6ca446c2a118be73fcf4a65"
+  }
+ },
+ {
+  "asset_id": 247,
+  "group": "d067",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000247.png",
+  "prompt": "User Intent: Create a dynamic and visually appealing social media advertisement for an urban fashion sale, prominently featuring a product image, a clear \"MEGA SALE\" message, and a strong \"SHOP\" call to action to drive customer engagement and purchases.\n\nDescription: The image presents a striking promotional advertisement for \"URBAN STYLE 3\" apparel, set against a dark, textured background that resembles a distressed surface. The layout is dynamically asymmetrical, with a dominant product image on the left and a large promotional message on the right. In the top-left corner, the phrase \"URBAN STYLE 3\" is displayed twice in large, bold, italicized yellow sans-serif font. Directly opposite, in the top-right, a yellow circular icon featuring a globe surrounded by \"SALE\" text repeats. The central focus on the left is a white-framed image showcasing a man from the back, wearing a dark green letterman jacket with \"ALASKA\" emblazoned on the upper back and a large brown bear graphic below it. Snow-capped mountains are visible in the background, suggesting a winter or outdoor theme. To the right of this image, prominent yellow text reads \"MEGA SALE\" in a very large, bold sans-serif font. Below this, a smaller block of white text states, \"Social media can also be used to share facts, true stories & other important info.\" followed by a horizontal white line. Beneath this text, a bright yellow rectangular button with \"SHOP\" in bold white capital letters serves as a call to action. The bottom-right corner features a decorative element of four overlapping white circular outlines. A white diagonal striped pattern is also visible in the top-right section, above the \"MEGA SALE\" text, adding an edgy detail.",
+  "files": {
+   "orig": "images/orig/247.png",
+   "448": "images/448/247.png",
+   "qj1024": "images/qj1024/247.png",
+   "ts": "images/ts/247.png"
+  },
+  "sha256": {
+   "orig": "a699174d4b038ec8c56578cab9b08d3dcc7690bc440672e7bc03f0cc213b0ec1",
+   "448": "cfdac70c9156bf93787e74464ba148e135d90b68647a62b4d26760f49c861168",
+   "qj1024": "798df66989cc7815693d73c3728710cf9f3896a3122ca384a48507458fba367c",
+   "ts": "8a7761580cb3107625c6f4d319ba2c841da376f91b9299dcffe7cab73e4d376f"
+  }
+ },
+ {
+  "asset_id": 251,
+  "group": "d068",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000251.png",
+  "prompt": "User Intent: create a personal digital photo album or memory collage, showcasing multiple images from a summer beach trip with a nostalgic and casual aesthetic, including a title and date.\n\nDescription: The image features a digital collage of five Polaroid-style photographs set against a soft, muted light blue and grey background with a subtle, cloudy texture. The photos are arranged in an informal, overlapping manner across the upper and middle sections of the frame. From top-left to bottom-right, the photos include: a man sitting on sand next to rocks by the water; a person submerged in open water wearing a swim cap; a partial view of a person standing in shallow, rocky water; a close-up of bare feet with an ankle bracelet on dark sand and rocks; and a man sitting on the sand looking down, with waves crashing behind him. Each photo is framed with a white border, mimicking a traditional instant print. In the bottom right quadrant, white text reads \"Summer Mems\" in a larger, slightly decorative sans-serif font, with \"Beach trip 2022\" in a smaller, simpler sans-serif font directly below it.",
+  "files": {
+   "orig": "images/orig/251.png",
+   "448": "images/448/251.png",
+   "qj1024": "images/qj1024/251.png",
+   "ts": "images/ts/251.png"
+  },
+  "sha256": {
+   "orig": "4b18a5efc1dae5ac9f0ee0814d9ad3ccb7b541399a04af27750595705fdbe2e2",
+   "448": "0c2fb4e9c34ff11975881cf02312e18397a3b9dda4162e7ef2c6539f91f5babd",
+   "qj1024": "ee41f1f208a5135871e859ffb69c1ce29b942f4e78b71a97507bfc3effc49b6e",
+   "ts": "c1155bfd0e7e904e81418758b431d90d151394fab2edfb41143d3a9c9239794f"
+  }
+ },
+ {
+  "asset_id": 258,
+  "group": "d027",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000258.png",
+  "prompt": "User Intent: Create an educational poster or infographic to outline the creative process for an art project, utilizing a clear, grid-based layout with distinct sections, engaging illustrations, and a friendly, approachable aesthetic.\n\nDescription: This image is an educational poster designed to guide users through brainstorming their next art project. The layout features a prominent header at the top with the title \"Media, Message\" on a textured grey banner, flanked by charming illustrations of art supplies (an ink bottle and brush on the left, a paint tube and brush on the right). Below the header, the main content is organized into a clean 2x3 grid of six rectangular blocks, each dedicated to a step in the art creation process. Each block has a bold title, descriptive text, and a unique, complementary illustration: \"Theme/Message\" (a thoughtful person), \"Medium\" (spilled paint and brush), \"Materials\" (a palette, knife, and ink), \"Prep Sketches\" (a sketchbook and pencil), \"Final Art\" (an easel with a sketch), and \"Create Art\" (an easel with a colorful painting). The overall background is a soft, light beige/cream, and the color palette for the illustrations is muted and warm, contributing to an inviting and approachable feel.",
+  "files": {
+   "orig": "images/orig/258.png",
+   "448": "images/448/258.png",
+   "qj1024": "images/orig/258.png",
+   "ts": "images/orig/258.png"
+  },
+  "sha256": {
+   "orig": "dbd8c35930c34eb295ee6d9f6b79634315408219126d9483e1acf46ec07fbd05",
+   "448": "b41e6ccfc5567cef56a23a3c94a913c6aad5953b7007206c7b49d6077b127c05",
+   "qj1024": "dbd8c35930c34eb295ee6d9f6b79634315408219126d9483e1acf46ec07fbd05",
+   "ts": "dbd8c35930c34eb295ee6d9f6b79634315408219126d9483e1acf46ec07fbd05"
+  }
+ },
+ {
+  "asset_id": 259,
+  "group": "d070",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000259.png",
+  "prompt": "User Intent: Create a sophisticated promotional flyer or advertisement for a luxury house, showcasing key interior features, brand information, and critical sales details such as price and contact information.\n\nDescription: This is a vertical, multi-section promotional flyer or advertisement for a luxury real estate property. The layout is dominated by a large, high-quality photograph of a luxurious living room with high ceilings, tall windows, and deep blue velvet seating, occupying the central and upper-right portion of the design. Overlapping this main image on the right is a large, deep red rectangular block featuring the elegant gold script text \"Luxury House\" topped with a small gold crown icon, followed by \"FOR SALE\" in a smaller gold sans-serif font, and the price \"$3000000\" in a gold serif font. To the left of the main image, in the middle section, is a beige block containing the heading \"Amenity\" in a flowing script font, followed by placeholder body text in a serif font. The top-left corner features a deep red banner with a gold house icon and the text \"Elitis Co\", while the top-right has \"loremipsumsite.co\" in a gold serif font. The bottom third of the flyer showcases three smaller, horizontally arranged interior photographs (a grand entrance, a spiral staircase, and a modern hallway). The very bottom of the flyer is a solid red bar with gold icons and text for contact information: a phone icon with \"+53184276\" and a location pin icon with \"Viae Lorem 42, Urbs Dolor IP98\". The overall color palette is rich, combining deep reds, golds, beige, and the neutral tones from the photographic elements.",
+  "files": {
+   "orig": "images/orig/259.png",
+   "448": "images/448/259.png",
+   "qj1024": "images/qj1024/259.png",
+   "ts": "images/ts/259.png"
+  },
+  "sha256": {
+   "orig": "532bfadc1fb817f83c5dd62b7253d011450086fd62f89b0481dc0bc2aedf1960",
+   "448": "729c610202b34f8ee16c767b34d358d904914a27c2c0fb3f614fd61643728d1b",
+   "qj1024": "a87056109a0b0152e41c1cff40746c320a05a4ea2f5282641d8d8eeaac21b362",
+   "ts": "671157aef280b52762118657e066fc70599e2c93a37b056c668ed3a1de68af0a"
+  }
+ },
+ {
+  "asset_id": 269,
+  "group": "d072",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000269.jpg",
+  "prompt": "User Intent: Create an inspirational social media graphic or poster to promote positive self-talk and self-love, featuring a calming illustration and clear, concise affirmations.\n\nDescription: The image is a graphic featuring a stylized illustration of a woman surrounded by speech and thought bubbles containing positive affirmations. The title \"Love Affirmations\" is prominently displayed in a handwritten script font at the top-center of the image. The central figure is a woman with long, flowing brown hair, wearing headphones, with her eyes closed and a calm expression, suggesting meditation or introspection. Her hands are gently clasped over her chest. Six speech/thought bubbles in varying shapes and sizes are arranged around her, each containing a short affirmation. These affirmations include \"My friends like me as I am,\" \"I love who I become,\" \"I am smart,\" \"I am lovely,\" \"My feelings & thoughts matter,\" and \"I like me, love me!\". The background is a plain, light beige color. The color palette for the graphic elements consists of warm, earthy tones such as various shades of brown, soft pinks, and muted oranges, creating a cohesive and gentle visual.",
+  "files": {
+   "orig": "images/orig/269.jpg",
+   "448": "images/448/269.png",
+   "qj1024": "images/orig/269.jpg",
+   "ts": "images/orig/269.jpg"
+  },
+  "sha256": {
+   "orig": "0eecdc435ac303bc3e4cf24532747f05cf8f91763c9b3cb3dd7d78f6b653662e",
+   "448": "2faa726765fd7706b5a8cea8e9e474b282fc9149b8a4eaa5a0ba5ee3de10a8cd",
+   "qj1024": "0eecdc435ac303bc3e4cf24532747f05cf8f91763c9b3cb3dd7d78f6b653662e",
+   "ts": "0eecdc435ac303bc3e4cf24532747f05cf8f91763c9b3cb3dd7d78f6b653662e"
+  }
+ },
+ {
+  "asset_id": 279,
+  "group": "d022",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000279.jpg",
+  "prompt": "User Intent: Create an informative graphic or presentation slide explaining the significance of brand color palettes, featuring a compelling visual example, concise explanatory text, and a sample color scheme.\n\nDescription: The image presents an informational graphic structured in a clean grid layout. The top section is divided into three columns: the left and right columns contain the repeating text \"WHY BRAND COLOR PALETTE MATTERS?\", while the central, wider column features a prominent photograph of a pregnant woman in a flowing dark green dress, walking barefoot through a vast, reddish-brown desert landscape with rock formations in the background. The bottom section of the graphic is horizontally divided into three cells. The bottom-left cell contains the text \"HUE\", and the bottom-right cell has \"SCHEME\". The central, wider cell in the bottom section displays explanatory text: \"Color is a customer's first brand perception. Choose a color reflecting audience emotions, desires, and your brand's value or promise.\" Below this grid, a continuous horizontal strip is divided into four distinct color swatches, showcasing a palette of earthy tones ranging from light beige to warm brown. The overall background color for the text cells is a light, warm off-white or beige.",
+  "files": {
+   "orig": "images/orig/279.jpg",
+   "448": "images/448/279.png",
+   "qj1024": "images/orig/279.jpg",
+   "ts": "images/orig/279.jpg"
+  },
+  "sha256": {
+   "orig": "dc2aec22a9f6e00e19cf0371efff32ece4ac957a232412f8580f6b2a290ec19a",
+   "448": "7660b431764c72e4464967591789865cee5900a7108f53c8ac3e146a1dc13fcd",
+   "qj1024": "dc2aec22a9f6e00e19cf0371efff32ece4ac957a232412f8580f6b2a290ec19a",
+   "ts": "dc2aec22a9f6e00e19cf0371efff32ece4ac957a232412f8580f6b2a290ec19a"
+  }
+ },
+ {
+  "asset_id": 292,
+  "group": "d011",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000292.png",
+  "prompt": "User Intent: create a warm and inviting social media graphic to celebrate the weekend, featuring a scenic background, a handwritten-style greeting, and subtle decorative accents.\n\nDescription: The image features a vibrant sunset scene as its background, transitioning from deep orange and red hues at the horizon to purple and dark blue in the upper sky, with a dark silhouette of an ocean and distant land with palm trees at the bottom. Centrally positioned, the phrase \"Happy Weekend\" is displayed in a flowing, white script font. This text is enclosed within a slightly rotated diamond shape outlined with white dotted lines. Complementing the design, there are four golden geometric embellishments: two four-pointed stars, one in the top-left and another in the bottom-right corner, and two grid patterns, one in the top-right and one in the bottom-left corner.",
+  "files": {
+   "orig": "images/orig/292.png",
+   "448": "images/448/292.png",
+   "qj1024": "images/orig/292.png",
+   "ts": "images/orig/292.png"
+  },
+  "sha256": {
+   "orig": "3dffa3989581afc31cda35d6ad722335945763afe15945e10decff8d239be8af",
+   "448": "98f986a1d17a466a8b78a18b6fb9640dd107f5af6a4139616db58cfad422b411",
+   "qj1024": "3dffa3989581afc31cda35d6ad722335945763afe15945e10decff8d239be8af",
+   "ts": "3dffa3989581afc31cda35d6ad722335945763afe15945e10decff8d239be8af"
+  }
+ },
+ {
+  "asset_id": 294,
+  "group": "d072",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000294.png",
+  "prompt": "User Intent: Create an inspirational social media graphic or poster to promote positive self-talk and self-love, featuring a calming illustration and clear, concise affirmations.\n\nDescription: The image is a graphic featuring a stylized illustration of a woman surrounded by speech and thought bubbles containing positive affirmations. The title \"Love Affirmations\" is prominently displayed in a handwritten script font at the top-center of the image. The central figure is a woman with long, flowing brown hair, wearing headphones, with her eyes closed and a calm expression, suggesting meditation or introspection. Her hands are gently clasped over her chest. Six speech/thought bubbles in varying shapes and sizes are arranged around her, each containing a short affirmation. These affirmations include \"My friends like me as I am,\" \"I love who I become,\" \"I am smart,\" \"I am lovely,\" \"My feelings & thoughts matter,\" and \"I like me, love me!\". The background is a plain, light beige color. The color palette for the graphic elements consists of warm, earthy tones such as various shades of brown, soft pinks, and muted oranges, creating a cohesive and gentle visual.",
+  "files": {
+   "orig": "images/orig/294.png",
+   "448": "images/448/294.png",
+   "qj1024": "images/qj1024/294.png",
+   "ts": "images/ts/294.png"
+  },
+  "sha256": {
+   "orig": "c9460664dcd00f280a7468b7d77478d6bad677896867e2ccf4801b5f19055c1f",
+   "448": "83dc58cf467e9ab7156a7e9704ceaa5b31a34154454a8ad0cb71b8679e0b570f",
+   "qj1024": "81dc263e29847f268b3e4168c571a8779d04b81f1fe1448db499356509bf3814",
+   "ts": "328b70bbca0c7a6d18c24f5d333d595394a68c9cff058fbc40c64ba321fac5f4"
+  }
+ },
+ {
+  "asset_id": 298,
+  "group": "d053",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000298.jpg",
+  "prompt": "User Intent: Promote a chili cook-off event by providing all necessary details (date, time, location, prizes, entry fee, contact info) with an engaging, themed visual design that evokes a sense of fun and excitement.\n\nDescription: This image is a promotional flyer or poster for a \"Chili Cook-Off\" event. The background is a solid, vibrant yellow. The main title, \"CHILI COOK-OFF,\" is prominently displayed in the upper-mid section, rendered in a bold, decorative, Western-style, dark red/brown font. \"CHILI\" is larger than \"COOK-OFF.\" Above the main title, \"FRATRES PRAES.\" is written in smaller green uppercase text, flanked on both sides by small red lightning bolt icons. Below the main title, event details are presented: \"10/27/18\" is left-aligned, \"BRING HEAT!\" in red is centrally aligned, and \"5-8 PM\" is right-aligned. Further down, centrally aligned, are additional details in a smaller, darker serif font: \"Hot Prizes for the best chili!\", \"1221 Wilson Avenue Richardson, Texas\", and \"www.voluptasco.co | 753-148-29\". The lower-left to central part of the poster features an illustration of three stylized chili peppers in varying sizes and colors (dark red, orange, and green), overlapping each other. On the right side, partially overlapping the peppers, is a red jagged starburst shape containing \"$5\" in large white text and \"ENTRY\" in smaller white text below it.",
+  "files": {
+   "orig": "images/orig/298.jpg",
+   "448": "images/448/298.png",
+   "qj1024": "images/orig/298.jpg",
+   "ts": "images/orig/298.jpg"
+  },
+  "sha256": {
+   "orig": "fc0e0e80ad51860c8b41c99c5019963507c8e6ae412c01f7776d4593e2eac90e",
+   "448": "3c21329ecf1716bad9e92dec6a7705325d817e72e43222b615bf04de187c7ea7",
+   "qj1024": "fc0e0e80ad51860c8b41c99c5019963507c8e6ae412c01f7776d4593e2eac90e",
+   "ts": "fc0e0e80ad51860c8b41c99c5019963507c8e6ae412c01f7776d4593e2eac90e"
+  }
+ },
+ {
+  "asset_id": 320,
+  "group": "d011",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000320.png",
+  "prompt": "User Intent: create a warm and inviting social media graphic to celebrate the weekend, featuring a scenic background, a handwritten-style greeting, and subtle decorative accents.\n\nDescription: The image features a vibrant sunset scene as its background, transitioning from deep orange and red hues at the horizon to purple and dark blue in the upper sky, with a dark silhouette of an ocean and distant land with palm trees at the bottom. Centrally positioned, the phrase \"Happy Weekend\" is displayed in a flowing, white script font. This text is enclosed within a slightly rotated diamond shape outlined with white dotted lines. Complementing the design, there are four golden geometric embellishments: two four-pointed stars, one in the top-left and another in the bottom-right corner, and two grid patterns, one in the top-right and one in the bottom-left corner.",
+  "files": {
+   "orig": "images/orig/320.png",
+   "448": "images/448/320.png",
+   "qj1024": "images/qj1024/320.png",
+   "ts": "images/ts/320.png"
+  },
+  "sha256": {
+   "orig": "9e8b44d8052853edc4a02f0a2b289c003f86996cf66bce1613fdcc3a68adad6b",
+   "448": "06e4595c4812ef147fc500e702e6a96b83f9064c91f00b929c810f5a5ae5549c",
+   "qj1024": "e40bccdb807580cfdc7d68ec2b8a3e0b6ae88c8b0b84dd4e47026cfca30d8d13",
+   "ts": "cff6b4c1854744816a6afeb0670e21a30297d42111abbc89aed2d93d55777626"
+  }
+ },
+ {
+  "asset_id": 332,
+  "group": "d048",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000332.png",
+  "prompt": "User Intent: Create a dynamic and professional logo for an automotive sales business, featuring a car tire graphic integrated with bold, action-oriented typography, using a high-contrast monochromatic color scheme to convey a modern and sleek brand identity.\n\nDescription: This image displays a monochromatic logo for \"SHOW AUTO SALES\" set against a solid black background. The logo is centrally positioned horizontally and slightly above the vertical center. On the left, a detailed white illustration of a car tire with prominent tread patterns is depicted. To the right of the tire, the word \"SHOW\" is prominently displayed in a bold, italicized sans-serif font, also in white. A stylized, elongated star shape is integrated into the left side of the 'S' in \"SHOW\", extending from behind the tire, implying motion or a spotlight effect. Below and slightly to the right of \"SHOW,\" the words \"AUTO SALES\" are presented in a smaller, italicized sans-serif font, aligning with the dynamic feel of the main text. The overall design emphasizes speed and automotive themes through its visual elements and typography.",
+  "files": {
+   "orig": "images/orig/332.png",
+   "448": "images/448/332.png",
+   "qj1024": "images/qj1024/332.png",
+   "ts": "images/ts/332.png"
+  },
+  "sha256": {
+   "orig": "f7205580855d888ee62e51fc3bc94b0ec63ab94073fba03830b37427759bcb1f",
+   "448": "2249e220e91c4798e7b4c916c0bb4d80bf44351edf4cd29595b444600aad12a9",
+   "qj1024": "6c10acc793d623db8c35f69ed42105153300b4700773e5035e44570a18df37d1",
+   "ts": "96e00ba29b6c655757bd98cbbee494ca0a9951494df588e1dd22793c1ba93706"
+  }
+ },
+ {
+  "asset_id": 344,
+  "group": "d008",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000344.png",
+  "prompt": "User Intent: Create a warm and inviting social media graphic or greeting card to extend wishes for Ramadan Kareem, featuring traditional Islamic elements and a friendly, celebratory atmosphere.\n\nDescription: This image is a festive illustration designed as a Ramadan greeting card or social media post. At the top, prominent dark brown Arabic calligraphy spells out \"Ramadan Kareem,\" with the English transliteration \"RAMADAN KAREEM\" written in spaced-out, uppercase sans-serif letters directly below it. Below the text, a dark purple, ribbon-like banner spans horizontally across the middle of the composition. Flanking this banner and positioned towards the bottom are two stylized, smiling figures: a woman in a yellow hijab on the left, and a man in an orange kufi on the right, both depicted with their hands pressed together in a respectful greeting gesture. Between the two figures and beneath the banner, a central mosque illustration with a prominent red dome and two yellow minarets serves as the main architectural element. Delicate dotted lines extend downwards from the banner, adorned with hanging crescent moons and stars in shades of red, orange, and yellow. The entire composition rests on a soft, light peach-colored background, with a few scattered dark dots adding minimal visual texture.",
+  "files": {
+   "orig": "images/orig/344.png",
+   "448": "images/448/344.png",
+   "qj1024": "images/qj1024/344.png",
+   "ts": "images/ts/344.png"
+  },
+  "sha256": {
+   "orig": "4a154a92c3d2d96add7afd7654fd36fb02d293b6d842b56fd9f09027f9e7b524",
+   "448": "f0ae9a7b412577d9911dbfa64f354d7659a5674e790996ce7f1dc393c3acef5b",
+   "qj1024": "8b521fa381676678fbed34b7bc018c8861720bf0d35040c725fa00f0e8c2a920",
+   "ts": "681038fbe6ea5a3ae807bf4161767e2ffd4687cc6c095f5a0d2fa13987e9b790"
+  }
+ },
+ {
+  "asset_id": 353,
+  "group": "d076",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000353.jpg",
+  "prompt": "User Intent: Create a sophisticated and emotionally resonant quote or testimonial graphic for social media, marketing campaigns, or personal branding, designed to feature a compelling quote alongside an image that conveys a nuanced emotional or relational context.\n\nDescription: The image is a square-format graphic designed for a quote or testimonial, featuring a clean, modern layout with a muted color palette. The majority of the background is an off-white or very light beige. A large, irregular rectangular image block, depicting two people, occupies most of the right side and extends slightly into the top and bottom. The image shows a woman with red hair and a man with graying hair and glasses in profile, both looking in opposite directions, suggesting introspection or a disconnect. A hand, presumably the woman's, is shown holding the man's arm. The background behind the individuals is a solid dark blue. Overlapping the bottom part of the woman's face and extending to the left is a white rectangular text box. Inside this box, centered, are the words \"YOUR QUOTE GOES HERE.\" in large, dark gray, sans-serif, uppercase text, followed by \"Quotee Name\" in smaller, lighter gray text. In the top-right corner, two large, light beige/pink quotation marks serve as a decorative element. Subtle light beige/pink rectangular blocks are also present in the top-left and bottom-left corners, framing the composition. A website placeholder, \"LOREMIPSUM.CO,\" is discreetly placed in the bottom-right corner.",
+  "files": {
+   "orig": "images/orig/353.jpg",
+   "448": "images/448/353.png",
+   "qj1024": "images/orig/353.jpg",
+   "ts": "images/orig/353.jpg"
+  },
+  "sha256": {
+   "orig": "a5abe58454a9e1d7b4d6c738064d5d6eeee83748fccad48ec2866b167c6b90e2",
+   "448": "0ad9d67e083e111ff5c8ee0797521e95b16406b0df45363891e8853a0f1a929f",
+   "qj1024": "a5abe58454a9e1d7b4d6c738064d5d6eeee83748fccad48ec2866b167c6b90e2",
+   "ts": "a5abe58454a9e1d7b4d6c738064d5d6eeee83748fccad48ec2866b167c6b90e2"
+  }
+ },
+ {
+  "asset_id": 357,
+  "group": "d077",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000357.png",
+  "prompt": "User Intent: Create a digital mood board or promotional graphic to advertise branding services, specifically highlighting summer aesthetics, by showcasing a curated collection of inspirational images and including a clear call-to-action.\n\nDescription: This image is a digital mood board or promotional graphic for \"OFFICINA L.\" branding services, centered around \"SUMMER ESSENTIALS BRANDS.\" The layout features a clean, light gray background with black sans-serif typography. In the top-left corner, \"OFFICINA L.\" is positioned, with \"@loremipsum\" on the top-right. The main title \"SUMMER MOOD ESSENTIALS BRANDS\" is prominently displayed in a large, bold, left-aligned block, with \"BOARD FOR\" positioned to its right. A hand-drawn arrow points from the title area down towards a cluster of two images on the mid-left: a close-up of large green leaves and the back of a woman in a blue top. To the right of these, a single image shows a hand holding a blue spray bottle amidst green foliage, adorned with a digital paper clip icon at its top-right. Below the mid-left images, a body of text introduces the branding services, describing the discovery of summer aesthetics and the crafting of unique brand concepts. Another hand-drawn arrow directs the eye from the mid-right image down to a final cluster of two images at the bottom-right: a person looking at a starry sky and people kayaking on water with a scenic backdrop. A faint, torn paper overlay subtly enhances the bottom-right image cluster. Finally, a call-to-action is enclosed in a hand-drawn rectangular box at the bottom-left, stating: \"Book branding services to elevate your brand identity!\"",
+  "files": {
+   "orig": "images/orig/357.png",
+   "448": "images/448/357.png",
+   "qj1024": "images/orig/357.png",
+   "ts": "images/orig/357.png"
+  },
+  "sha256": {
+   "orig": "ad2187a3e5daf0463c87cbd7a5971e925f17c82e40791f29128be64d970dca90",
+   "448": "d3c561deebc3d4db92c0c5181f8b897455932c377bda9c1cea58387c20c307ab",
+   "qj1024": "ad2187a3e5daf0463c87cbd7a5971e925f17c82e40791f29128be64d970dca90",
+   "ts": "ad2187a3e5daf0463c87cbd7a5971e925f17c82e40791f29128be64d970dca90"
+  }
+ },
+ {
+  "asset_id": 358,
+  "group": "d076",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000358.png",
+  "prompt": "User Intent: Create a sophisticated and emotionally resonant quote or testimonial graphic for social media, marketing campaigns, or personal branding, designed to feature a compelling quote alongside an image that conveys a nuanced emotional or relational context.\n\nDescription: The image is a square-format graphic designed for a quote or testimonial, featuring a clean, modern layout with a muted color palette. The majority of the background is an off-white or very light beige. A large, irregular rectangular image block, depicting two people, occupies most of the right side and extends slightly into the top and bottom. The image shows a woman with red hair and a man with graying hair and glasses in profile, both looking in opposite directions, suggesting introspection or a disconnect. A hand, presumably the woman's, is shown holding the man's arm. The background behind the individuals is a solid dark blue. Overlapping the bottom part of the woman's face and extending to the left is a white rectangular text box. Inside this box, centered, are the words \"YOUR QUOTE GOES HERE.\" in large, dark gray, sans-serif, uppercase text, followed by \"Quotee Name\" in smaller, lighter gray text. In the top-right corner, two large, light beige/pink quotation marks serve as a decorative element. Subtle light beige/pink rectangular blocks are also present in the top-left and bottom-left corners, framing the composition. A website placeholder, \"LOREMIPSUM.CO,\" is discreetly placed in the bottom-right corner.",
+  "files": {
+   "orig": "images/orig/358.png",
+   "448": "images/448/358.png",
+   "qj1024": "images/orig/358.png",
+   "ts": "images/orig/358.png"
+  },
+  "sha256": {
+   "orig": "6f5dcd29a7887390d1e9c5e64c29e9f3c2ab76834e1ddfef0aede44c8a83299d",
+   "448": "f9e6ac29925ae99555e66bce8c0374bdab3207d0baa2a11ab3ca75f42f0b8867",
+   "qj1024": "6f5dcd29a7887390d1e9c5e64c29e9f3c2ab76834e1ddfef0aede44c8a83299d",
+   "ts": "6f5dcd29a7887390d1e9c5e64c29e9f3c2ab76834e1ddfef0aede44c8a83299d"
+  }
+ },
+ {
+  "asset_id": 362,
+  "group": "d017",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000362.png",
+  "prompt": "User Intent: Create a dynamic and high-impact social media post or poster to announce a motocross championship event, featuring a strong visual of riders, bold branding for \"MOTOCROSS,\" clear event dates, and contact information.\n\nDescription: This image is a promotional graphic designed for a motocross event. The layout is divided into several dynamic sections using bold colors and angular shapes. The top portion features a blurred, action-shot photograph of two motocross riders, with one rider wearing a prominent pink and black helmet as the central focus. Overlaid on this image in the top-left is \"Motocross Racing\" in white text, and some white and orange linear graphic elements in the top-left and top-right. The middle section is a large black diagonal block that prominently displays the word \"MOTOCROSS\" in large, white, bold, outlined, and slightly italicized sans-serif font, accompanied by orange chevron arrows to its left. The bottom section consists of a large orange block with an angular white cutout on the right side. On this orange block, in the bottom-left corner, \"CHAMPIONSHIP\" is displayed in orange, bold, italicized sans-serif font, followed by \"12-23 APR 2022\" in white text on a black rectangular background. In the bottom-right, \"Info\" and \"@loremipsum\" are presented in white text. The dominant color palette is a high-contrast combination of orange, black, and white, with the photographic background adding elements of pink, blue, and green.",
+  "files": {
+   "orig": "images/orig/362.png",
+   "448": "images/448/362.png",
+   "qj1024": "images/orig/362.png",
+   "ts": "images/orig/362.png"
+  },
+  "sha256": {
+   "orig": "4558a458f5cec85102c474a5b1efea0e07438024d7f20f2fbce42c99f69d6fd6",
+   "448": "1251e065dc8b66e7205d579d6a070d8d04895255c300cfacc043e24ca82cffe2",
+   "qj1024": "4558a458f5cec85102c474a5b1efea0e07438024d7f20f2fbce42c99f69d6fd6",
+   "ts": "4558a458f5cec85102c474a5b1efea0e07438024d7f20f2fbce42c99f69d6fd6"
+  }
+ },
+ {
+  "asset_id": 366,
+  "group": "d059",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000366.png",
+  "prompt": "User Intent: Create a promotional social media post for a food business, highlighting a special discount on delicious cuisine and encouraging users to order, featuring an appetizing food image and clear contact information.\n\nDescription: This image is a promotional graphic, likely for a food delivery service or restaurant, set against a predominantly white background with brown accents. In the top-left quadrant, the phrase \"Delicious cuisine.\" is displayed in a bold, brown sans-serif font, underlined by a thin brown line. A decorative pattern of small brown dots is visible in the top-middle and bottom-middle sections of the image. The top-right features a large, elongated, curved brown shape, within which a distressed white circle highlights \"30% OFF\" in a bold, rustic sans-serif font. A prominent circular image of a roasted ham or turkey, garnished with pineapple slices and herbs, surrounded by other side dishes, is centered on the left side of the layout. Towards the mid-right, a brown-outlined oval button contains the word \"ORDER\" in a bold brown font. Below this button, contact information \"53184276\" and a placeholder social media handle \"@loremipsumsite\" are listed, accompanied by an icon depicting a mobile phone with a food delivery tray on top. Small, brown four-point starburst shapes are used as decorative elements on the mid-left and mid-right sides.",
+  "files": {
+   "orig": "images/orig/366.png",
+   "448": "images/448/366.png",
+   "qj1024": "images/qj1024/366.png",
+   "ts": "images/ts/366.png"
+  },
+  "sha256": {
+   "orig": "6838ffdb1623c2f41fbab0900c70ae450c8a7eb5b35050387718971e3b18e619",
+   "448": "dfce4b09ba972264d4381eb2161299a247ea00446fbe2ca0955c698dd04e3b2c",
+   "qj1024": "d99964acec38b4151c096a71b91ff575ae2e82786f117e33b7725e3f0cd417d1",
+   "ts": "b34db5a48a1a9fe6a9c6651380d908ebedf21e935f2d5afa723d9ab38e84c701"
+  }
+ },
+ {
+  "asset_id": 368,
+  "group": "d068",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000368.jpg",
+  "prompt": "User Intent: create a personal digital photo album or memory collage, showcasing multiple images from a summer beach trip with a nostalgic and casual aesthetic, including a title and date.\n\nDescription: The image features a digital collage of five Polaroid-style photographs set against a soft, muted light blue and grey background with a subtle, cloudy texture. The photos are arranged in an informal, overlapping manner across the upper and middle sections of the frame. From top-left to bottom-right, the photos include: a man sitting on sand next to rocks by the water; a person submerged in open water wearing a swim cap; a partial view of a person standing in shallow, rocky water; a close-up of bare feet with an ankle bracelet on dark sand and rocks; and a man sitting on the sand looking down, with waves crashing behind him. Each photo is framed with a white border, mimicking a traditional instant print. In the bottom right quadrant, white text reads \"Summer Mems\" in a larger, slightly decorative sans-serif font, with \"Beach trip 2022\" in a smaller, simpler sans-serif font directly below it.",
+  "files": {
+   "orig": "images/orig/368.jpg",
+   "448": "images/448/368.png",
+   "qj1024": "images/orig/368.jpg",
+   "ts": "images/orig/368.jpg"
+  },
+  "sha256": {
+   "orig": "bd03fae47cb9052a246df13ffe5c8cacab2f8902d061199e0bda0c2dec6e8667",
+   "448": "87f9db730dce186a7d433dab5af6448eedb256e7db423fa60015745aac610c1c",
+   "qj1024": "bd03fae47cb9052a246df13ffe5c8cacab2f8902d061199e0bda0c2dec6e8667",
+   "ts": "bd03fae47cb9052a246df13ffe5c8cacab2f8902d061199e0bda0c2dec6e8667"
+  }
+ },
+ {
+  "asset_id": 378,
+  "group": "d022",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000378.png",
+  "prompt": "User Intent: Create an informative graphic or presentation slide explaining the significance of brand color palettes, featuring a compelling visual example, concise explanatory text, and a sample color scheme.\n\nDescription: The image presents an informational graphic structured in a clean grid layout. The top section is divided into three columns: the left and right columns contain the repeating text \"WHY BRAND COLOR PALETTE MATTERS?\", while the central, wider column features a prominent photograph of a pregnant woman in a flowing dark green dress, walking barefoot through a vast, reddish-brown desert landscape with rock formations in the background. The bottom section of the graphic is horizontally divided into three cells. The bottom-left cell contains the text \"HUE\", and the bottom-right cell has \"SCHEME\". The central, wider cell in the bottom section displays explanatory text: \"Color is a customer's first brand perception. Choose a color reflecting audience emotions, desires, and your brand's value or promise.\" Below this grid, a continuous horizontal strip is divided into four distinct color swatches, showcasing a palette of earthy tones ranging from light beige to warm brown. The overall background color for the text cells is a light, warm off-white or beige.",
+  "files": {
+   "orig": "images/orig/378.png",
+   "448": "images/448/378.png",
+   "qj1024": "images/qj1024/378.png",
+   "ts": "images/ts/378.png"
+  },
+  "sha256": {
+   "orig": "d1cb9a31f01e0c76767cefca3dfdf69299f3422601004db7715c2ab102510ae0",
+   "448": "d5b9ece4920ef9dd665b401ef0cb4fe904c37ead7d44ca0ce84ed8b2c30fa799",
+   "qj1024": "597239cb5dc1be093d4bbd9a24d0c53e9df2e0297a56b9904c573e38c6494842",
+   "ts": "6eb0e6eb09f0afb27b92a162816929db64cafa051fe567ee7b12a6e2354d01c9"
+  }
+ },
+ {
+  "asset_id": 381,
+  "group": "d038",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000381.jpg",
+  "prompt": "User Intent: Create an informative social media post or an awareness graphic focused on mental health, specifically emphasizing the benefit of avoiding negative self-talk, using a calm and thoughtful visual style.\n\nDescription: The image features a minimalist design set against a textured, crumpled grey paper background. At the top, the word \"WELLNESS\" is prominently displayed in a large, bold, italicized black font, centrally aligned. Below this, slightly above the center of the image, is a smaller, two-line phrase in a simple black sans-serif font, also centrally aligned, stating: \"Maintaining mental health by avoiding negative self-talk is beneficial.\" In the bottom right quadrant of the image, there is a simple black outline illustration of a person sitting, leaning forward with one hand supporting their head, conveying a sense of contemplation or distress. The overall color palette is limited to black and various shades of grey, contributing to a somber yet focused mood.",
+  "files": {
+   "orig": "images/orig/381.jpg",
+   "448": "images/448/381.png",
+   "qj1024": "images/orig/381.jpg",
+   "ts": "images/orig/381.jpg"
+  },
+  "sha256": {
+   "orig": "711f060c42f4534b2ef52bed9810f98c5d82eb655be6de9e5ddec744e6ab5f1b",
+   "448": "eca79982413120737a397d5b5a3385c4d0ae756ebd7b8e917b24193d96825320",
+   "qj1024": "711f060c42f4534b2ef52bed9810f98c5d82eb655be6de9e5ddec744e6ab5f1b",
+   "ts": "711f060c42f4534b2ef52bed9810f98c5d82eb655be6de9e5ddec744e6ab5f1b"
+  }
+ },
+ {
+  "asset_id": 383,
+  "group": "d059",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000383.jpg",
+  "prompt": "User Intent: Create a promotional social media post for a food business, highlighting a special discount on delicious cuisine and encouraging users to order, featuring an appetizing food image and clear contact information.\n\nDescription: This image is a promotional graphic, likely for a food delivery service or restaurant, set against a predominantly white background with brown accents. In the top-left quadrant, the phrase \"Delicious cuisine.\" is displayed in a bold, brown sans-serif font, underlined by a thin brown line. A decorative pattern of small brown dots is visible in the top-middle and bottom-middle sections of the image. The top-right features a large, elongated, curved brown shape, within which a distressed white circle highlights \"30% OFF\" in a bold, rustic sans-serif font. A prominent circular image of a roasted ham or turkey, garnished with pineapple slices and herbs, surrounded by other side dishes, is centered on the left side of the layout. Towards the mid-right, a brown-outlined oval button contains the word \"ORDER\" in a bold brown font. Below this button, contact information \"53184276\" and a placeholder social media handle \"@loremipsumsite\" are listed, accompanied by an icon depicting a mobile phone with a food delivery tray on top. Small, brown four-point starburst shapes are used as decorative elements on the mid-left and mid-right sides.",
+  "files": {
+   "orig": "images/orig/383.jpg",
+   "448": "images/448/383.png",
+   "qj1024": "images/orig/383.jpg",
+   "ts": "images/orig/383.jpg"
+  },
+  "sha256": {
+   "orig": "3cab1fadfa8f222201c57749d99d0d599d9a14908c2d559b4079397105d62893",
+   "448": "b4662aebe9be650b9faafde7be5a28c60bfbd906d4bf9b53ef6491216c92cb1c",
+   "qj1024": "3cab1fadfa8f222201c57749d99d0d599d9a14908c2d559b4079397105d62893",
+   "ts": "3cab1fadfa8f222201c57749d99d0d599d9a14908c2d559b4079397105d62893"
+  }
+ },
+ {
+  "asset_id": 396,
+  "group": "d022",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000396.png",
+  "prompt": "User Intent: Create an informative graphic or presentation slide explaining the significance of brand color palettes, featuring a compelling visual example, concise explanatory text, and a sample color scheme.\n\nDescription: The image presents an informational graphic structured in a clean grid layout. The top section is divided into three columns: the left and right columns contain the repeating text \"WHY BRAND COLOR PALETTE MATTERS?\", while the central, wider column features a prominent photograph of a pregnant woman in a flowing dark green dress, walking barefoot through a vast, reddish-brown desert landscape with rock formations in the background. The bottom section of the graphic is horizontally divided into three cells. The bottom-left cell contains the text \"HUE\", and the bottom-right cell has \"SCHEME\". The central, wider cell in the bottom section displays explanatory text: \"Color is a customer's first brand perception. Choose a color reflecting audience emotions, desires, and your brand's value or promise.\" Below this grid, a continuous horizontal strip is divided into four distinct color swatches, showcasing a palette of earthy tones ranging from light beige to warm brown. The overall background color for the text cells is a light, warm off-white or beige.",
+  "files": {
+   "orig": "images/orig/396.png",
+   "448": "images/448/396.png",
+   "qj1024": "images/orig/396.png",
+   "ts": "images/orig/396.png"
+  },
+  "sha256": {
+   "orig": "69a23e43a6c3e8a6b9b8c189aeb0cd2dd8d2cc7d31f95274c6b0bd61ee8286a9",
+   "448": "69c0db18997277655c4b76eadaf0a468cc907f9f650b078ab5e28c27ae54b674",
+   "qj1024": "69a23e43a6c3e8a6b9b8c189aeb0cd2dd8d2cc7d31f95274c6b0bd61ee8286a9",
+   "ts": "69a23e43a6c3e8a6b9b8c189aeb0cd2dd8d2cc7d31f95274c6b0bd61ee8286a9"
+  }
+ },
+ {
+  "asset_id": 401,
+  "group": "d011",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000401.png",
+  "prompt": "User Intent: create a warm and inviting social media graphic to celebrate the weekend, featuring a scenic background, a handwritten-style greeting, and subtle decorative accents.\n\nDescription: The image features a vibrant sunset scene as its background, transitioning from deep orange and red hues at the horizon to purple and dark blue in the upper sky, with a dark silhouette of an ocean and distant land with palm trees at the bottom. Centrally positioned, the phrase \"Happy Weekend\" is displayed in a flowing, white script font. This text is enclosed within a slightly rotated diamond shape outlined with white dotted lines. Complementing the design, there are four golden geometric embellishments: two four-pointed stars, one in the top-left and another in the bottom-right corner, and two grid patterns, one in the top-right and one in the bottom-left corner.",
+  "files": {
+   "orig": "images/orig/401.png",
+   "448": "images/448/401.png",
+   "qj1024": "images/orig/401.png",
+   "ts": "images/orig/401.png"
+  },
+  "sha256": {
+   "orig": "6930d217ff53f59e9af095cf7932af1fbaa0c0357e18be8afa7909962d73c9c3",
+   "448": "2a6e9eb2b181ee6021c6363dc575b988a19ea8fe2e210cdde4261e8110052957",
+   "qj1024": "6930d217ff53f59e9af095cf7932af1fbaa0c0357e18be8afa7909962d73c9c3",
+   "ts": "6930d217ff53f59e9af095cf7932af1fbaa0c0357e18be8afa7909962d73c9c3"
+  }
+ },
+ {
+  "asset_id": 405,
+  "group": "d038",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000405.png",
+  "prompt": "User Intent: Create an informative social media post or an awareness graphic focused on mental health, specifically emphasizing the benefit of avoiding negative self-talk, using a calm and thoughtful visual style.\n\nDescription: The image features a minimalist design set against a textured, crumpled grey paper background. At the top, the word \"WELLNESS\" is prominently displayed in a large, bold, italicized black font, centrally aligned. Below this, slightly above the center of the image, is a smaller, two-line phrase in a simple black sans-serif font, also centrally aligned, stating: \"Maintaining mental health by avoiding negative self-talk is beneficial.\" In the bottom right quadrant of the image, there is a simple black outline illustration of a person sitting, leaning forward with one hand supporting their head, conveying a sense of contemplation or distress. The overall color palette is limited to black and various shades of grey, contributing to a somber yet focused mood.",
+  "files": {
+   "orig": "images/orig/405.png",
+   "448": "images/448/405.png",
+   "qj1024": "images/qj1024/405.png",
+   "ts": "images/ts/405.png"
+  },
+  "sha256": {
+   "orig": "f2d6596f00cd9122aa3add5843244285b73e96a8626c166b9c6748e0eff4e743",
+   "448": "696d95e839ee495196dd1fd6a7cc0bd8505350b7bc32b169fef64dbed8fb2698",
+   "qj1024": "e14c228faacf14c762fd4507f164cd26e8b5b36e67296c5dc7e6ca30db4ca584",
+   "ts": "d568c1c0699aab232c6f890795c15834208028e1a0e76cee381b108026fd99f8"
+  }
+ },
+ {
+  "asset_id": 417,
+  "group": "d070",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000417.png",
+  "prompt": "User Intent: Create a sophisticated promotional flyer or advertisement for a luxury house, showcasing key interior features, brand information, and critical sales details such as price and contact information.\n\nDescription: This is a vertical, multi-section promotional flyer or advertisement for a luxury real estate property. The layout is dominated by a large, high-quality photograph of a luxurious living room with high ceilings, tall windows, and deep blue velvet seating, occupying the central and upper-right portion of the design. Overlapping this main image on the right is a large, deep red rectangular block featuring the elegant gold script text \"Luxury House\" topped with a small gold crown icon, followed by \"FOR SALE\" in a smaller gold sans-serif font, and the price \"$3000000\" in a gold serif font. To the left of the main image, in the middle section, is a beige block containing the heading \"Amenity\" in a flowing script font, followed by placeholder body text in a serif font. The top-left corner features a deep red banner with a gold house icon and the text \"Elitis Co\", while the top-right has \"loremipsumsite.co\" in a gold serif font. The bottom third of the flyer showcases three smaller, horizontally arranged interior photographs (a grand entrance, a spiral staircase, and a modern hallway). The very bottom of the flyer is a solid red bar with gold icons and text for contact information: a phone icon with \"+53184276\" and a location pin icon with \"Viae Lorem 42, Urbs Dolor IP98\". The overall color palette is rich, combining deep reds, golds, beige, and the neutral tones from the photographic elements.",
+  "files": {
+   "orig": "images/orig/417.png",
+   "448": "images/448/417.png",
+   "qj1024": "images/orig/417.png",
+   "ts": "images/orig/417.png"
+  },
+  "sha256": {
+   "orig": "a7eb9161ff1a3fd61f0b2cd0aedef090938be2bb04ef8a6644f78f1ea451c598",
+   "448": "4c9435ae09d28be1c2637eee16e07c9732f663dbee16661fd92acc890723c813",
+   "qj1024": "a7eb9161ff1a3fd61f0b2cd0aedef090938be2bb04ef8a6644f78f1ea451c598",
+   "ts": "a7eb9161ff1a3fd61f0b2cd0aedef090938be2bb04ef8a6644f78f1ea451c598"
+  }
+ },
+ {
+  "asset_id": 421,
+  "group": "d067",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000421.png",
+  "prompt": "User Intent: Create a dynamic and visually appealing social media advertisement for an urban fashion sale, prominently featuring a product image, a clear \"MEGA SALE\" message, and a strong \"SHOP\" call to action to drive customer engagement and purchases.\n\nDescription: The image presents a striking promotional advertisement for \"URBAN STYLE 3\" apparel, set against a dark, textured background that resembles a distressed surface. The layout is dynamically asymmetrical, with a dominant product image on the left and a large promotional message on the right. In the top-left corner, the phrase \"URBAN STYLE 3\" is displayed twice in large, bold, italicized yellow sans-serif font. Directly opposite, in the top-right, a yellow circular icon featuring a globe surrounded by \"SALE\" text repeats. The central focus on the left is a white-framed image showcasing a man from the back, wearing a dark green letterman jacket with \"ALASKA\" emblazoned on the upper back and a large brown bear graphic below it. Snow-capped mountains are visible in the background, suggesting a winter or outdoor theme. To the right of this image, prominent yellow text reads \"MEGA SALE\" in a very large, bold sans-serif font. Below this, a smaller block of white text states, \"Social media can also be used to share facts, true stories & other important info.\" followed by a horizontal white line. Beneath this text, a bright yellow rectangular button with \"SHOP\" in bold white capital letters serves as a call to action. The bottom-right corner features a decorative element of four overlapping white circular outlines. A white diagonal striped pattern is also visible in the top-right section, above the \"MEGA SALE\" text, adding an edgy detail.",
+  "files": {
+   "orig": "images/orig/421.png",
+   "448": "images/448/421.png",
+   "qj1024": "images/orig/421.png",
+   "ts": "images/orig/421.png"
+  },
+  "sha256": {
+   "orig": "8c14555ec51b502aa420bb4067c56612407d1e7a2cdf062bf2f8d5948ef13448",
+   "448": "93bedddb9447c2fb4c17031b047ab4fbc38a1042126b465fdde800ae78ea8c64",
+   "qj1024": "8c14555ec51b502aa420bb4067c56612407d1e7a2cdf062bf2f8d5948ef13448",
+   "ts": "8c14555ec51b502aa420bb4067c56612407d1e7a2cdf062bf2f8d5948ef13448"
+  }
+ },
+ {
+  "asset_id": 424,
+  "group": "d045",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000424.jpg",
+  "prompt": "User Intent: Create a trendy and eye-catching social media advertisement for a fashion sale, showcasing a stylish product with a significant discount and highlighting convenient delivery and return options.\n\nDescription: The image is a vibrant and asymmetrical social media advertisement featuring a fashion model. On the left side, a cropped image shows a woman with blue curly hair, wearing sunglasses, a neon green mesh top, a denim jacket adorned with colorful patches, and purple corduroy pants, standing in front of a brick wall. A black circular badge with \"55% off\" in white text partially overlays the bottom left of the model's image. The background is divided into a dark gray section dominating the right and bottom, and two pink rectangular sections, one at the top right and another at the bottom left. White plus sign graphics are scattered across both pink areas. On the right, the word \"Great\" is written vertically in a white script font, partially overlapping a vertical pink bar that contains the word \"OFF\" in a bold, white, sans-serif font. Below this, a white wavy line icon is present, followed by the text \"Next-day delivery & free returns available.\" in white, sans-serif font. At the very bottom right, \"LOREMIPSUM.CO\" is written in smaller white text.",
+  "files": {
+   "orig": "images/orig/424.jpg",
+   "448": "images/448/424.png",
+   "qj1024": "images/orig/424.jpg",
+   "ts": "images/orig/424.jpg"
+  },
+  "sha256": {
+   "orig": "9a0e98484e6ba6653c9cb49f4d7f60c95fa1ef2b1489d0c4d04a2d30b17ec9b9",
+   "448": "cd166a80cd311e4219062054af05e39b1ed117ddd986e7f8cff52dec6519c6b8",
+   "qj1024": "9a0e98484e6ba6653c9cb49f4d7f60c95fa1ef2b1489d0c4d04a2d30b17ec9b9",
+   "ts": "9a0e98484e6ba6653c9cb49f4d7f60c95fa1ef2b1489d0c4d04a2d30b17ec9b9"
+  }
+ },
+ {
+  "asset_id": 430,
+  "group": "d044",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000430.png",
+  "prompt": "User Intent: Create a promotional poster for an annual art exhibition, featuring a prominent date and title, showcasing an abstract artwork, and providing clear event details, contact information, and a call to action for scanning a QR code.\n\nDescription: This image is a promotional poster for an annual art exhibition, set against a stark black background. The top section features large, bold, sans-serif text in all caps: \"ANNUAL\" in orange, \"EXHIBITION\" in red, and the date \"21/07/25\" in gray, stacked centrally. Below this, a vibrant abstract painting, rich with strokes of red, orange, yellow, blue, and black, occupies the majority of the central area. Beneath the artwork, \"DELHI ART GROUP\" is displayed in white, all-caps, sans-serif text. The bottom section provides event details: time \"16:00-22:00\", address \"VIAE LOREM 42, URBS DOL\", and a descriptive line \"Immerse in vibrant abstract art. Explore incredible paintings by amazing artists.\" All this text is in white, sans-serif. To the bottom right, a white outlined box contains the text \"SCAN QR CODE\", also in white sans-serif. The very bottom left features \"MORE INFO:\" followed by social media handle \"@LOREMIPSUM\" and email \"LOREM@IPSUM.CO\", all in white.",
+  "files": {
+   "orig": "images/orig/430.png",
+   "448": "images/448/430.png",
+   "qj1024": "images/orig/430.png",
+   "ts": "images/orig/430.png"
+  },
+  "sha256": {
+   "orig": "f19baaae92e1f67fb7c618645c991bd521a57807372e9efff3490dcf4a1bd9e3",
+   "448": "e98120474c6ef6641cc1e66343b0bcb93d53d848dffcae7a71e00f7755725c05",
+   "qj1024": "f19baaae92e1f67fb7c618645c991bd521a57807372e9efff3490dcf4a1bd9e3",
+   "ts": "f19baaae92e1f67fb7c618645c991bd521a57807372e9efff3490dcf4a1bd9e3"
+  }
+ },
+ {
+  "asset_id": 432,
+  "group": "d067",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000432.jpg",
+  "prompt": "User Intent: Create a dynamic and visually appealing social media advertisement for an urban fashion sale, prominently featuring a product image, a clear \"MEGA SALE\" message, and a strong \"SHOP\" call to action to drive customer engagement and purchases.\n\nDescription: The image presents a striking promotional advertisement for \"URBAN STYLE 3\" apparel, set against a dark, textured background that resembles a distressed surface. The layout is dynamically asymmetrical, with a dominant product image on the left and a large promotional message on the right. In the top-left corner, the phrase \"URBAN STYLE 3\" is displayed twice in large, bold, italicized yellow sans-serif font. Directly opposite, in the top-right, a yellow circular icon featuring a globe surrounded by \"SALE\" text repeats. The central focus on the left is a white-framed image showcasing a man from the back, wearing a dark green letterman jacket with \"ALASKA\" emblazoned on the upper back and a large brown bear graphic below it. Snow-capped mountains are visible in the background, suggesting a winter or outdoor theme. To the right of this image, prominent yellow text reads \"MEGA SALE\" in a very large, bold sans-serif font. Below this, a smaller block of white text states, \"Social media can also be used to share facts, true stories & other important info.\" followed by a horizontal white line. Beneath this text, a bright yellow rectangular button with \"SHOP\" in bold white capital letters serves as a call to action. The bottom-right corner features a decorative element of four overlapping white circular outlines. A white diagonal striped pattern is also visible in the top-right section, above the \"MEGA SALE\" text, adding an edgy detail.",
+  "files": {
+   "orig": "images/orig/432.jpg",
+   "448": "images/448/432.png",
+   "qj1024": "images/orig/432.jpg",
+   "ts": "images/orig/432.jpg"
+  },
+  "sha256": {
+   "orig": "a19ed86b79ffe3091b78d68f1f65ed9885dd29b2ad3443adefabe50aefb58c86",
+   "448": "2c29a14ed9c1183e5a12f5eb0a5424b8c8fdeef25edf04c4ace6301883b07a85",
+   "qj1024": "a19ed86b79ffe3091b78d68f1f65ed9885dd29b2ad3443adefabe50aefb58c86",
+   "ts": "a19ed86b79ffe3091b78d68f1f65ed9885dd29b2ad3443adefabe50aefb58c86"
+  }
+ },
+ {
+  "asset_id": 437,
+  "group": "d026",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000437.jpg",
+  "prompt": "User Intent: Create a social media ad or promotional graphic for a beauty product, featuring a positive user testimonial and star rating, highlighting key product benefits, and showcasing a diverse model interacting with the product.\n\nDescription: The image is a social media graphic designed in a testimonial format, divided into two main vertical sections with rounded corners set against a light beige background. The left section features a close-up photograph of a smiling Asian man holding a black product bottle, with three streaks of dark brown liquid applied to his cheek. A large, brown-orange quotation mark icon is positioned in the top-left corner, and a large, curved, peach-colored abstract shape is in the bottom-left, partially overlapping the man's arm and the main background. The right section contains text elements: at the top, \"Liquid Brightening Concealer\" is written in a medium brown, followed by a thin horizontal line. Below this is the main testimonial quote \"Color blends well, brightens, lasts all day.\" in a bold, darker brown font. Further down, \"CLAIRE W.\" is displayed in a darker brown, with \"Happy User\" directly beneath it in a smaller, lighter font. At the very bottom right, five orange-brown star icons are fully filled, indicating a 5/5 rating, followed by the text \"5/5\".",
+  "files": {
+   "orig": "images/orig/437.jpg",
+   "448": "images/448/437.png",
+   "qj1024": "images/orig/437.jpg",
+   "ts": "images/orig/437.jpg"
+  },
+  "sha256": {
+   "orig": "123e9a7bcd6e06d54ca99fb4cabcdf878db695f28c2e42289b0a39621fae09f8",
+   "448": "158bf614158b011b8cf76efc684ee91d7d11dc65faada2ed3fbcfeb817d03a20",
+   "qj1024": "123e9a7bcd6e06d54ca99fb4cabcdf878db695f28c2e42289b0a39621fae09f8",
+   "ts": "123e9a7bcd6e06d54ca99fb4cabcdf878db695f28c2e42289b0a39621fae09f8"
+  }
+ },
+ {
+  "asset_id": 438,
+  "group": "d077",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000438.png",
+  "prompt": "User Intent: Create a digital mood board or promotional graphic to advertise branding services, specifically highlighting summer aesthetics, by showcasing a curated collection of inspirational images and including a clear call-to-action.\n\nDescription: This image is a digital mood board or promotional graphic for \"OFFICINA L.\" branding services, centered around \"SUMMER ESSENTIALS BRANDS.\" The layout features a clean, light gray background with black sans-serif typography. In the top-left corner, \"OFFICINA L.\" is positioned, with \"@loremipsum\" on the top-right. The main title \"SUMMER MOOD ESSENTIALS BRANDS\" is prominently displayed in a large, bold, left-aligned block, with \"BOARD FOR\" positioned to its right. A hand-drawn arrow points from the title area down towards a cluster of two images on the mid-left: a close-up of large green leaves and the back of a woman in a blue top. To the right of these, a single image shows a hand holding a blue spray bottle amidst green foliage, adorned with a digital paper clip icon at its top-right. Below the mid-left images, a body of text introduces the branding services, describing the discovery of summer aesthetics and the crafting of unique brand concepts. Another hand-drawn arrow directs the eye from the mid-right image down to a final cluster of two images at the bottom-right: a person looking at a starry sky and people kayaking on water with a scenic backdrop. A faint, torn paper overlay subtly enhances the bottom-right image cluster. Finally, a call-to-action is enclosed in a hand-drawn rectangular box at the bottom-left, stating: \"Book branding services to elevate your brand identity!\"",
+  "files": {
+   "orig": "images/orig/438.png",
+   "448": "images/448/438.png",
+   "qj1024": "images/orig/438.png",
+   "ts": "images/orig/438.png"
+  },
+  "sha256": {
+   "orig": "c50c1ac6c0f80b80ccb3a865d97480b120c2400733b83033c429c8f11fb71abc",
+   "448": "080c753138eb9dcda8091b813a1e2bc2229a4bd44fc06ac9d99d2e6e8f519f00",
+   "qj1024": "c50c1ac6c0f80b80ccb3a865d97480b120c2400733b83033c429c8f11fb71abc",
+   "ts": "c50c1ac6c0f80b80ccb3a865d97480b120c2400733b83033c429c8f11fb71abc"
+  }
+ },
+ {
+  "asset_id": 447,
+  "group": "d008",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000447.jpg",
+  "prompt": "User Intent: Create a warm and inviting social media graphic or greeting card to extend wishes for Ramadan Kareem, featuring traditional Islamic elements and a friendly, celebratory atmosphere.\n\nDescription: This image is a festive illustration designed as a Ramadan greeting card or social media post. At the top, prominent dark brown Arabic calligraphy spells out \"Ramadan Kareem,\" with the English transliteration \"RAMADAN KAREEM\" written in spaced-out, uppercase sans-serif letters directly below it. Below the text, a dark purple, ribbon-like banner spans horizontally across the middle of the composition. Flanking this banner and positioned towards the bottom are two stylized, smiling figures: a woman in a yellow hijab on the left, and a man in an orange kufi on the right, both depicted with their hands pressed together in a respectful greeting gesture. Between the two figures and beneath the banner, a central mosque illustration with a prominent red dome and two yellow minarets serves as the main architectural element. Delicate dotted lines extend downwards from the banner, adorned with hanging crescent moons and stars in shades of red, orange, and yellow. The entire composition rests on a soft, light peach-colored background, with a few scattered dark dots adding minimal visual texture.",
+  "files": {
+   "orig": "images/orig/447.jpg",
+   "448": "images/448/447.png",
+   "qj1024": "images/orig/447.jpg",
+   "ts": "images/orig/447.jpg"
+  },
+  "sha256": {
+   "orig": "c7cd89b7c1ede85d5d3f75e9c7fe77005c8887770e0ac213ebbb4db3046039d2",
+   "448": "0ebf77fa78fe83660adcd97f94e340dfc521d5755e095d1b47195d6ca41e8c0c",
+   "qj1024": "c7cd89b7c1ede85d5d3f75e9c7fe77005c8887770e0ac213ebbb4db3046039d2",
+   "ts": "c7cd89b7c1ede85d5d3f75e9c7fe77005c8887770e0ac213ebbb4db3046039d2"
+  }
+ },
+ {
+  "asset_id": 452,
+  "group": "d080",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000452.jpg",
+  "prompt": "User Intent: Create a clear and visually appealing pricing comparison table for different accommodation tiers, suitable for a website's booking section or a promotional advertisement, highlighting various options with distinct pricing and an obvious call to action for users to book.\n\nDescription: The image displays a clean and modern pricing table designed for accommodation options. The dominant background is a warm, solid orange-yellow color. At the top, the large, bold, dark gray text \"STAY\" is centrally placed, followed by \"PRICES\" in a smaller font, flanked by two short horizontal lines. Below this title section, three vertical, rounded-rectangle cards are arranged horizontally. Each card represents a different accommodation type: \"BASIC,\" \"COMFY,\" and \"LUX.\" Each card features a unique flat-design illustration of a building (blue for Basic, red for Comfy, yellow for Lux) at the top. Below the building icon, the accommodation type name is listed, followed by its price (e.g., \"$65\", \"$80\", \"120\"). At the bottom of each card is an orange rectangular \"BOOK\" button. The central \"COMFY\" card is slightly taller than the other two, visually emphasizing it. At the very bottom center of the image, the website address \"loremipsumsite.co\" is present in a lighter, smaller font.",
+  "files": {
+   "orig": "images/orig/452.jpg",
+   "448": "images/448/452.png",
+   "qj1024": "images/orig/452.jpg",
+   "ts": "images/orig/452.jpg"
+  },
+  "sha256": {
+   "orig": "47fa09d454610637eb92c9d1d93bab78a99c72267cf93f83d12eb0611d99b686",
+   "448": "16d5aadf1e97b767315fb3cb3be08c2221385a797a3ef89a786a29e56ba93417",
+   "qj1024": "47fa09d454610637eb92c9d1d93bab78a99c72267cf93f83d12eb0611d99b686",
+   "ts": "47fa09d454610637eb92c9d1d93bab78a99c72267cf93f83d12eb0611d99b686"
+  }
+ },
+ {
+  "asset_id": 453,
+  "group": "d080",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000453.png",
+  "prompt": "User Intent: Create a clear and visually appealing pricing comparison table for different accommodation tiers, suitable for a website's booking section or a promotional advertisement, highlighting various options with distinct pricing and an obvious call to action for users to book.\n\nDescription: The image displays a clean and modern pricing table designed for accommodation options. The dominant background is a warm, solid orange-yellow color. At the top, the large, bold, dark gray text \"STAY\" is centrally placed, followed by \"PRICES\" in a smaller font, flanked by two short horizontal lines. Below this title section, three vertical, rounded-rectangle cards are arranged horizontally. Each card represents a different accommodation type: \"BASIC,\" \"COMFY,\" and \"LUX.\" Each card features a unique flat-design illustration of a building (blue for Basic, red for Comfy, yellow for Lux) at the top. Below the building icon, the accommodation type name is listed, followed by its price (e.g., \"$65\", \"$80\", \"120\"). At the bottom of each card is an orange rectangular \"BOOK\" button. The central \"COMFY\" card is slightly taller than the other two, visually emphasizing it. At the very bottom center of the image, the website address \"loremipsumsite.co\" is present in a lighter, smaller font.",
+  "files": {
+   "orig": "images/orig/453.png",
+   "448": "images/448/453.png",
+   "qj1024": "images/orig/453.png",
+   "ts": "images/orig/453.png"
+  },
+  "sha256": {
+   "orig": "2a2b301368bc7c1b2459fb999190f4ddaf5f232510a2ceae4bd8e640557d3a0d",
+   "448": "291b0eaae9da6750bbe6743d7124c1ea7fc7e710f9227c137e34fffa9cc3abb8",
+   "qj1024": "2a2b301368bc7c1b2459fb999190f4ddaf5f232510a2ceae4bd8e640557d3a0d",
+   "ts": "2a2b301368bc7c1b2459fb999190f4ddaf5f232510a2ceae4bd8e640557d3a0d"
+  }
+ },
+ {
+  "asset_id": 455,
+  "group": "d068",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000455.png",
+  "prompt": "User Intent: create a personal digital photo album or memory collage, showcasing multiple images from a summer beach trip with a nostalgic and casual aesthetic, including a title and date.\n\nDescription: The image features a digital collage of five Polaroid-style photographs set against a soft, muted light blue and grey background with a subtle, cloudy texture. The photos are arranged in an informal, overlapping manner across the upper and middle sections of the frame. From top-left to bottom-right, the photos include: a man sitting on sand next to rocks by the water; a person submerged in open water wearing a swim cap; a partial view of a person standing in shallow, rocky water; a close-up of bare feet with an ankle bracelet on dark sand and rocks; and a man sitting on the sand looking down, with waves crashing behind him. Each photo is framed with a white border, mimicking a traditional instant print. In the bottom right quadrant, white text reads \"Summer Mems\" in a larger, slightly decorative sans-serif font, with \"Beach trip 2022\" in a smaller, simpler sans-serif font directly below it.",
+  "files": {
+   "orig": "images/orig/455.png",
+   "448": "images/448/455.png",
+   "qj1024": "images/orig/455.png",
+   "ts": "images/orig/455.png"
+  },
+  "sha256": {
+   "orig": "dd71feb223f4bb72c9ccfa9e1503d569051a712d8e9b2ad000de7aedc284f2ac",
+   "448": "0d340ba69398d5eecc5fc84efb8638315849c01c09de684d5cb19c7669756492",
+   "qj1024": "dd71feb223f4bb72c9ccfa9e1503d569051a712d8e9b2ad000de7aedc284f2ac",
+   "ts": "dd71feb223f4bb72c9ccfa9e1503d569051a712d8e9b2ad000de7aedc284f2ac"
+  }
+ },
+ {
+  "asset_id": 462,
+  "group": "d045",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000462.png",
+  "prompt": "User Intent: Create a trendy and eye-catching social media advertisement for a fashion sale, showcasing a stylish product with a significant discount and highlighting convenient delivery and return options.\n\nDescription: The image is a vibrant and asymmetrical social media advertisement featuring a fashion model. On the left side, a cropped image shows a woman with blue curly hair, wearing sunglasses, a neon green mesh top, a denim jacket adorned with colorful patches, and purple corduroy pants, standing in front of a brick wall. A black circular badge with \"55% off\" in white text partially overlays the bottom left of the model's image. The background is divided into a dark gray section dominating the right and bottom, and two pink rectangular sections, one at the top right and another at the bottom left. White plus sign graphics are scattered across both pink areas. On the right, the word \"Great\" is written vertically in a white script font, partially overlapping a vertical pink bar that contains the word \"OFF\" in a bold, white, sans-serif font. Below this, a white wavy line icon is present, followed by the text \"Next-day delivery & free returns available.\" in white, sans-serif font. At the very bottom right, \"LOREMIPSUM.CO\" is written in smaller white text.",
+  "files": {
+   "orig": "images/orig/462.png",
+   "448": "images/448/462.png",
+   "qj1024": "images/orig/462.png",
+   "ts": "images/orig/462.png"
+  },
+  "sha256": {
+   "orig": "77713dc0aeebce6a9bdf5e13338ca6b175dcdf5ca710a2c94d624940a69d55db",
+   "448": "411a2bd74974d23c6d52f2082e24507f42690f131578869c20a6e3dd0ad4f16d",
+   "qj1024": "77713dc0aeebce6a9bdf5e13338ca6b175dcdf5ca710a2c94d624940a69d55db",
+   "ts": "77713dc0aeebce6a9bdf5e13338ca6b175dcdf5ca710a2c94d624940a69d55db"
+  }
+ },
+ {
+  "asset_id": 468,
+  "group": "d014",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000468.png",
+  "prompt": "User Intent: Create a festive and culturally thematic graphic for a social media post, greeting card, or event announcement, celebrating or promoting the Lunar New Year 2024, featuring a stylized dragon and traditional decorative elements with clear, bold text.\n\nDescription: The image displays a festive and culturally-themed graphic design. On the left side, a large, stylized dragon illustration in rich red, gold, and teal green colors winds vertically, its head positioned towards the bottom center. Its body is adorned with small crescent-shaped patterns. The right side features text centrally aligned, with a prominent \"24\" in teal green at the top, followed by \"LUNAR\" and \"NEW YEAR\" stacked below it in a reddish-brown color. The top right corner includes a string of five golden lanterns with teal green tassels. A subtle, stylized golden cloud shape decorates the bottom right corner. The background is a soft, light peach or beige color, providing a warm and inviting feel.",
+  "files": {
+   "orig": "images/orig/468.png",
+   "448": "images/448/468.png",
+   "qj1024": "images/qj1024/468.png",
+   "ts": "images/ts/468.png"
+  },
+  "sha256": {
+   "orig": "c9d37360bb70b40aac19804b2dbd39a7297746d8699346925e793dca04a98690",
+   "448": "7536b349be5a3dd61e0cb7d94e34ae50cc55b6320d3f8cc55e0fcb1461c32b39",
+   "qj1024": "b5507a0203d1170b58e67c3d1c9a97c0bd971d577c4f64bfe6a5e612e01f5763",
+   "ts": "261cee02297e661e7e514dd26cc1a490c0627fdd9bf4bb154e061748f1d61ece"
+  }
+ },
+ {
+  "asset_id": 470,
+  "group": "d077",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000470.jpg",
+  "prompt": "User Intent: Create a digital mood board or promotional graphic to advertise branding services, specifically highlighting summer aesthetics, by showcasing a curated collection of inspirational images and including a clear call-to-action.\n\nDescription: This image is a digital mood board or promotional graphic for \"OFFICINA L.\" branding services, centered around \"SUMMER ESSENTIALS BRANDS.\" The layout features a clean, light gray background with black sans-serif typography. In the top-left corner, \"OFFICINA L.\" is positioned, with \"@loremipsum\" on the top-right. The main title \"SUMMER MOOD ESSENTIALS BRANDS\" is prominently displayed in a large, bold, left-aligned block, with \"BOARD FOR\" positioned to its right. A hand-drawn arrow points from the title area down towards a cluster of two images on the mid-left: a close-up of large green leaves and the back of a woman in a blue top. To the right of these, a single image shows a hand holding a blue spray bottle amidst green foliage, adorned with a digital paper clip icon at its top-right. Below the mid-left images, a body of text introduces the branding services, describing the discovery of summer aesthetics and the crafting of unique brand concepts. Another hand-drawn arrow directs the eye from the mid-right image down to a final cluster of two images at the bottom-right: a person looking at a starry sky and people kayaking on water with a scenic backdrop. A faint, torn paper overlay subtly enhances the bottom-right image cluster. Finally, a call-to-action is enclosed in a hand-drawn rectangular box at the bottom-left, stating: \"Book branding services to elevate your brand identity!\"",
+  "files": {
+   "orig": "images/orig/470.jpg",
+   "448": "images/448/470.png",
+   "qj1024": "images/orig/470.jpg",
+   "ts": "images/orig/470.jpg"
+  },
+  "sha256": {
+   "orig": "aaa894b9186a6a5f44458e4dbf28baf1d5e7a1cfa93ae86e5bd8906d427ec1a5",
+   "448": "0c46b35821fd537c318095f93fab09ee764f83cce9c655939237e9d940b1f036",
+   "qj1024": "aaa894b9186a6a5f44458e4dbf28baf1d5e7a1cfa93ae86e5bd8906d427ec1a5",
+   "ts": "aaa894b9186a6a5f44458e4dbf28baf1d5e7a1cfa93ae86e5bd8906d427ec1a5"
+  }
+ },
+ {
+  "asset_id": 476,
+  "group": "d028",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000476.jpg",
+  "prompt": "User Intent: Create a professional social media post or informational graphic for a business or news platform, featuring an expert quote on a relevant topic, accompanied by a portrait of the quoted individual and branded elements.\n\nDescription: The image is a vertical graphic divided into two main sections. The left section, occupying approximately half of the width, features a headshot portrait of a smiling woman with red hair and glasses, looking directly at the viewer. This section has a white background around the woman, with two small red squares stacked in the top-left corner and two larger red arrow-like shapes pointing right at the bottom-left corner. The right section has a dark blue-purple background with a subtle, light blue world map watermark. In the top-right, the word \"LAS\" in white is followed by \"NOTIC.\" in white text set within a prominent red rectangular box. Below this is a multi-line quote in white sans-serif text, attributing the statement to \"P. Wang\" in larger red text, followed by \"Consultor sénior TecnoX\" in smaller white text.",
+  "files": {
+   "orig": "images/orig/476.jpg",
+   "448": "images/448/476.png",
+   "qj1024": "images/orig/476.jpg",
+   "ts": "images/orig/476.jpg"
+  },
+  "sha256": {
+   "orig": "6f4402ea5aba96689b43715fcc433585596a26434e41b6de02e26e3d20444715",
+   "448": "fd5b24c2d73a03b9036ebd69c38e00361834085e22c6a20e9f7a272e19acbdab",
+   "qj1024": "6f4402ea5aba96689b43715fcc433585596a26434e41b6de02e26e3d20444715",
+   "ts": "6f4402ea5aba96689b43715fcc433585596a26434e41b6de02e26e3d20444715"
+  }
+ },
+ {
+  "asset_id": 480,
+  "group": "d077",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000480.png",
+  "prompt": "User Intent: Create a digital mood board or promotional graphic to advertise branding services, specifically highlighting summer aesthetics, by showcasing a curated collection of inspirational images and including a clear call-to-action.\n\nDescription: This image is a digital mood board or promotional graphic for \"OFFICINA L.\" branding services, centered around \"SUMMER ESSENTIALS BRANDS.\" The layout features a clean, light gray background with black sans-serif typography. In the top-left corner, \"OFFICINA L.\" is positioned, with \"@loremipsum\" on the top-right. The main title \"SUMMER MOOD ESSENTIALS BRANDS\" is prominently displayed in a large, bold, left-aligned block, with \"BOARD FOR\" positioned to its right. A hand-drawn arrow points from the title area down towards a cluster of two images on the mid-left: a close-up of large green leaves and the back of a woman in a blue top. To the right of these, a single image shows a hand holding a blue spray bottle amidst green foliage, adorned with a digital paper clip icon at its top-right. Below the mid-left images, a body of text introduces the branding services, describing the discovery of summer aesthetics and the crafting of unique brand concepts. Another hand-drawn arrow directs the eye from the mid-right image down to a final cluster of two images at the bottom-right: a person looking at a starry sky and people kayaking on water with a scenic backdrop. A faint, torn paper overlay subtly enhances the bottom-right image cluster. Finally, a call-to-action is enclosed in a hand-drawn rectangular box at the bottom-left, stating: \"Book branding services to elevate your brand identity!\"",
+  "files": {
+   "orig": "images/orig/480.png",
+   "448": "images/448/480.png",
+   "qj1024": "images/qj1024/480.png",
+   "ts": "images/ts/480.png"
+  },
+  "sha256": {
+   "orig": "76dec165209e43f722cff96cc6d855651191ede2fcbff332270d6cfa53ac4ce2",
+   "448": "b5a2683360eaaf6e5e74a718f3aeb233ff1c97a0506a2fb675700bc54862a501",
+   "qj1024": "fe53daa71d8cf01be679641532296b241d4600ab97800d32b561bcc78c410a58",
+   "ts": "b9e3f86b9810766c3a596d7bc63276eb25fa030c9fd27c27824d2eabad14e55f"
+  }
+ },
+ {
+  "asset_id": 484,
+  "group": "d062",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000484.png",
+  "prompt": "User Intent: Create a structured visual narrative or a thematic mood board for social media or a portfolio, showcasing a collection of travel or lifestyle images interspersed with short, evocative text prompts or calls to action.\n\nDescription: The image displays a 3x3 grid layout set against a solid light blue background. Each of the nine cells within the grid is a white square. Six of these squares contain distinct photographic images, occupying the entire top row (top-left, top-middle, top-right) and the entire bottom row (bottom-left, bottom-middle, bottom-right). The three central squares in the middle row contain dark gray serif text: \"VE\" in the middle-left, \"RÍE\" in the center, and \"OTRA\" in the middle-right. The photographs are diverse, featuring landscapes and travel scenes such as a lighthouse, a hand holding a phone displaying a city against a starry desert, palm trees in a desert, palm trees along a street, an aerial view of overwater bungalows, and a coastal view with waves.",
+  "files": {
+   "orig": "images/orig/484.png",
+   "448": "images/448/484.png",
+   "qj1024": "images/orig/484.png",
+   "ts": "images/orig/484.png"
+  },
+  "sha256": {
+   "orig": "5e5363bc4297ea121207f19c8c960fa8b0409a68bdd0f4c03b5ba90096729770",
+   "448": "3a727ec53492e7bc5f507d2c42580a51f2e3847dd6ada93186c453bb069f7822",
+   "qj1024": "5e5363bc4297ea121207f19c8c960fa8b0409a68bdd0f4c03b5ba90096729770",
+   "ts": "5e5363bc4297ea121207f19c8c960fa8b0409a68bdd0f4c03b5ba90096729770"
+  }
+ },
+ {
+  "asset_id": 499,
+  "group": "d028",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000499.png",
+  "prompt": "User Intent: Create a professional social media post or informational graphic for a business or news platform, featuring an expert quote on a relevant topic, accompanied by a portrait of the quoted individual and branded elements.\n\nDescription: The image is a vertical graphic divided into two main sections. The left section, occupying approximately half of the width, features a headshot portrait of a smiling woman with red hair and glasses, looking directly at the viewer. This section has a white background around the woman, with two small red squares stacked in the top-left corner and two larger red arrow-like shapes pointing right at the bottom-left corner. The right section has a dark blue-purple background with a subtle, light blue world map watermark. In the top-right, the word \"LAS\" in white is followed by \"NOTIC.\" in white text set within a prominent red rectangular box. Below this is a multi-line quote in white sans-serif text, attributing the statement to \"P. Wang\" in larger red text, followed by \"Consultor sénior TecnoX\" in smaller white text.",
+  "files": {
+   "orig": "images/orig/499.png",
+   "448": "images/448/499.png",
+   "qj1024": "images/qj1024/499.png",
+   "ts": "images/ts/499.png"
+  },
+  "sha256": {
+   "orig": "9089bc31f8a1c2eafd614f63748a2eed6bb6d971e76a263955de95f19f41c6dc",
+   "448": "af5b524893a765bf15151635e28862de692bc1004224574f1b732f070e454c39",
+   "qj1024": "6aa26e49b37b23b77e646e04d6619a4ffa033eaa599dd29ab55b5753d45b4c55",
+   "ts": "be9875ef7e921085bb18680fbfc20372124b6782a21b691c946edeb5129704a8"
+  }
+ },
+ {
+  "asset_id": 512,
+  "group": "d067",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000512.png",
+  "prompt": "User Intent: Create a dynamic and visually appealing social media advertisement for an urban fashion sale, prominently featuring a product image, a clear \"MEGA SALE\" message, and a strong \"SHOP\" call to action to drive customer engagement and purchases.\n\nDescription: The image presents a striking promotional advertisement for \"URBAN STYLE 3\" apparel, set against a dark, textured background that resembles a distressed surface. The layout is dynamically asymmetrical, with a dominant product image on the left and a large promotional message on the right. In the top-left corner, the phrase \"URBAN STYLE 3\" is displayed twice in large, bold, italicized yellow sans-serif font. Directly opposite, in the top-right, a yellow circular icon featuring a globe surrounded by \"SALE\" text repeats. The central focus on the left is a white-framed image showcasing a man from the back, wearing a dark green letterman jacket with \"ALASKA\" emblazoned on the upper back and a large brown bear graphic below it. Snow-capped mountains are visible in the background, suggesting a winter or outdoor theme. To the right of this image, prominent yellow text reads \"MEGA SALE\" in a very large, bold sans-serif font. Below this, a smaller block of white text states, \"Social media can also be used to share facts, true stories & other important info.\" followed by a horizontal white line. Beneath this text, a bright yellow rectangular button with \"SHOP\" in bold white capital letters serves as a call to action. The bottom-right corner features a decorative element of four overlapping white circular outlines. A white diagonal striped pattern is also visible in the top-right section, above the \"MEGA SALE\" text, adding an edgy detail.",
+  "files": {
+   "orig": "images/orig/512.png",
+   "448": "images/448/512.png",
+   "qj1024": "images/orig/512.png",
+   "ts": "images/orig/512.png"
+  },
+  "sha256": {
+   "orig": "6e547eeb6b1154af00d5a69d6f69b95b30c05dc161051529a0debf072eb82189",
+   "448": "8a3a1e58d7007526adcb51b340b7308b46a8c2e7ead09c8787acc8303e1bd1c2",
+   "qj1024": "6e547eeb6b1154af00d5a69d6f69b95b30c05dc161051529a0debf072eb82189",
+   "ts": "6e547eeb6b1154af00d5a69d6f69b95b30c05dc161051529a0debf072eb82189"
+  }
+ },
+ {
+  "asset_id": 514,
+  "group": "d026",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000514.png",
+  "prompt": "User Intent: Create a social media ad or promotional graphic for a beauty product, featuring a positive user testimonial and star rating, highlighting key product benefits, and showcasing a diverse model interacting with the product.\n\nDescription: The image is a social media graphic designed in a testimonial format, divided into two main vertical sections with rounded corners set against a light beige background. The left section features a close-up photograph of a smiling Asian man holding a black product bottle, with three streaks of dark brown liquid applied to his cheek. A large, brown-orange quotation mark icon is positioned in the top-left corner, and a large, curved, peach-colored abstract shape is in the bottom-left, partially overlapping the man's arm and the main background. The right section contains text elements: at the top, \"Liquid Brightening Concealer\" is written in a medium brown, followed by a thin horizontal line. Below this is the main testimonial quote \"Color blends well, brightens, lasts all day.\" in a bold, darker brown font. Further down, \"CLAIRE W.\" is displayed in a darker brown, with \"Happy User\" directly beneath it in a smaller, lighter font. At the very bottom right, five orange-brown star icons are fully filled, indicating a 5/5 rating, followed by the text \"5/5\".",
+  "files": {
+   "orig": "images/orig/514.png",
+   "448": "images/448/514.png",
+   "qj1024": "images/orig/514.png",
+   "ts": "images/orig/514.png"
+  },
+  "sha256": {
+   "orig": "25f4b6fcf66a212e263d9bee8b6e7d7eaca8c8a951bb07994a7d21a34d040b85",
+   "448": "74f98236a48c8b4ed0354bd773f1ff8bc333a3419b6c1e74bf291e558f21b002",
+   "qj1024": "25f4b6fcf66a212e263d9bee8b6e7d7eaca8c8a951bb07994a7d21a34d040b85",
+   "ts": "25f4b6fcf66a212e263d9bee8b6e7d7eaca8c8a951bb07994a7d21a34d040b85"
+  }
+ },
+ {
+  "asset_id": 515,
+  "group": "d040",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000515.png",
+  "prompt": "User Intent: Create a lively and informative promotional graphic for a food and entertainment event, clearly displaying the event's name and dates, and visually appealing to potential attendees through an appetizing food image, suitable for online platforms like social media.\n\nDescription: The image is a promotional graphic, horizontally divided into three main sections. The top section features text on a light grey background. \"VUELVE\" is displayed in a smaller, simple black sans-serif font, appearing twice: once above \"Eat\" on the left, and again above \"Gig\" on the right. Centrally located, the word \"Seek\" is presented in a bold, stylized black sans-serif font, slightly angled, with a bright yellow crossed fork and spoon icon partially overlapping it. The middle section is a prominent, bright yellow horizontal banner with thin black outlines above and below it. Inside this banner, the event dates \"8 AL 11 AGOSTO\" (August 8 to 11) are written in bold, black, uppercase sans-serif text. The bottom section is a close-up photograph of several metal skewers laden with grilled vegetables (red bell peppers, zucchini, eggplant) and cubes of white cheese, arranged diagonally on a dark grill surface.",
+  "files": {
+   "orig": "images/orig/515.png",
+   "448": "images/448/515.png",
+   "qj1024": "images/orig/515.png",
+   "ts": "images/orig/515.png"
+  },
+  "sha256": {
+   "orig": "97971a2f47fd3eee39e02b36a3d3459fceab8c1155ed2f06dc3ead1cde5fa36e",
+   "448": "b2f226ad2f95432cb5ffdcfe34c16bfc9a088e7843bddcaf3cf69a30281ce258",
+   "qj1024": "97971a2f47fd3eee39e02b36a3d3459fceab8c1155ed2f06dc3ead1cde5fa36e",
+   "ts": "97971a2f47fd3eee39e02b36a3d3459fceab8c1155ed2f06dc3ead1cde5fa36e"
+  }
+ },
+ {
+  "asset_id": 517,
+  "group": "d014",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000517.jpg",
+  "prompt": "User Intent: Create a festive and culturally thematic graphic for a social media post, greeting card, or event announcement, celebrating or promoting the Lunar New Year 2024, featuring a stylized dragon and traditional decorative elements with clear, bold text.\n\nDescription: The image displays a festive and culturally-themed graphic design. On the left side, a large, stylized dragon illustration in rich red, gold, and teal green colors winds vertically, its head positioned towards the bottom center. Its body is adorned with small crescent-shaped patterns. The right side features text centrally aligned, with a prominent \"24\" in teal green at the top, followed by \"LUNAR\" and \"NEW YEAR\" stacked below it in a reddish-brown color. The top right corner includes a string of five golden lanterns with teal green tassels. A subtle, stylized golden cloud shape decorates the bottom right corner. The background is a soft, light peach or beige color, providing a warm and inviting feel.",
+  "files": {
+   "orig": "images/orig/517.jpg",
+   "448": "images/448/517.png",
+   "qj1024": "images/orig/517.jpg",
+   "ts": "images/orig/517.jpg"
+  },
+  "sha256": {
+   "orig": "6817208b9589ba0bcffcb80f9abb1c066b6f019c87f7457892aad45114a3a025",
+   "448": "509cb4f88dcb51b00d3e04b05e2e529c6650d8072b74279345b968700507fa49",
+   "qj1024": "6817208b9589ba0bcffcb80f9abb1c066b6f019c87f7457892aad45114a3a025",
+   "ts": "6817208b9589ba0bcffcb80f9abb1c066b6f019c87f7457892aad45114a3a025"
+  }
+ },
+ {
+  "asset_id": 520,
+  "group": "d072",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000520.png",
+  "prompt": "User Intent: Create an inspirational social media graphic or poster to promote positive self-talk and self-love, featuring a calming illustration and clear, concise affirmations.\n\nDescription: The image is a graphic featuring a stylized illustration of a woman surrounded by speech and thought bubbles containing positive affirmations. The title \"Love Affirmations\" is prominently displayed in a handwritten script font at the top-center of the image. The central figure is a woman with long, flowing brown hair, wearing headphones, with her eyes closed and a calm expression, suggesting meditation or introspection. Her hands are gently clasped over her chest. Six speech/thought bubbles in varying shapes and sizes are arranged around her, each containing a short affirmation. These affirmations include \"My friends like me as I am,\" \"I love who I become,\" \"I am smart,\" \"I am lovely,\" \"My feelings & thoughts matter,\" and \"I like me, love me!\". The background is a plain, light beige color. The color palette for the graphic elements consists of warm, earthy tones such as various shades of brown, soft pinks, and muted oranges, creating a cohesive and gentle visual.",
+  "files": {
+   "orig": "images/orig/520.png",
+   "448": "images/448/520.png",
+   "qj1024": "images/orig/520.png",
+   "ts": "images/orig/520.png"
+  },
+  "sha256": {
+   "orig": "4f43f7689586d8eba81f17e3d3a21d5329152750663fef25f10e60219c2616d4",
+   "448": "087c982a3e7791ccd346162570559ad3b30573c6be49c5dcdd3b5b6f6669cf9c",
+   "qj1024": "4f43f7689586d8eba81f17e3d3a21d5329152750663fef25f10e60219c2616d4",
+   "ts": "4f43f7689586d8eba81f17e3d3a21d5329152750663fef25f10e60219c2616d4"
+  }
+ },
+ {
+  "asset_id": 527,
+  "group": "d070",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000527.png",
+  "prompt": "User Intent: Create a sophisticated promotional flyer or advertisement for a luxury house, showcasing key interior features, brand information, and critical sales details such as price and contact information.\n\nDescription: This is a vertical, multi-section promotional flyer or advertisement for a luxury real estate property. The layout is dominated by a large, high-quality photograph of a luxurious living room with high ceilings, tall windows, and deep blue velvet seating, occupying the central and upper-right portion of the design. Overlapping this main image on the right is a large, deep red rectangular block featuring the elegant gold script text \"Luxury House\" topped with a small gold crown icon, followed by \"FOR SALE\" in a smaller gold sans-serif font, and the price \"$3000000\" in a gold serif font. To the left of the main image, in the middle section, is a beige block containing the heading \"Amenity\" in a flowing script font, followed by placeholder body text in a serif font. The top-left corner features a deep red banner with a gold house icon and the text \"Elitis Co\", while the top-right has \"loremipsumsite.co\" in a gold serif font. The bottom third of the flyer showcases three smaller, horizontally arranged interior photographs (a grand entrance, a spiral staircase, and a modern hallway). The very bottom of the flyer is a solid red bar with gold icons and text for contact information: a phone icon with \"+53184276\" and a location pin icon with \"Viae Lorem 42, Urbs Dolor IP98\". The overall color palette is rich, combining deep reds, golds, beige, and the neutral tones from the photographic elements.",
+  "files": {
+   "orig": "images/orig/527.png",
+   "448": "images/448/527.png",
+   "qj1024": "images/orig/527.png",
+   "ts": "images/orig/527.png"
+  },
+  "sha256": {
+   "orig": "4f1a20aae54558c43106dbc017fa2d1203492de67a581317030ab47a88b24787",
+   "448": "0d61ac7da0a12c757e43c29ae5a083330753414b7690d0d2b08837d22e407535",
+   "qj1024": "4f1a20aae54558c43106dbc017fa2d1203492de67a581317030ab47a88b24787",
+   "ts": "4f1a20aae54558c43106dbc017fa2d1203492de67a581317030ab47a88b24787"
+  }
+ },
+ {
+  "asset_id": 528,
+  "group": "d048",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000528.png",
+  "prompt": "User Intent: Create a dynamic and professional logo for an automotive sales business, featuring a car tire graphic integrated with bold, action-oriented typography, using a high-contrast monochromatic color scheme to convey a modern and sleek brand identity.\n\nDescription: This image displays a monochromatic logo for \"SHOW AUTO SALES\" set against a solid black background. The logo is centrally positioned horizontally and slightly above the vertical center. On the left, a detailed white illustration of a car tire with prominent tread patterns is depicted. To the right of the tire, the word \"SHOW\" is prominently displayed in a bold, italicized sans-serif font, also in white. A stylized, elongated star shape is integrated into the left side of the 'S' in \"SHOW\", extending from behind the tire, implying motion or a spotlight effect. Below and slightly to the right of \"SHOW,\" the words \"AUTO SALES\" are presented in a smaller, italicized sans-serif font, aligning with the dynamic feel of the main text. The overall design emphasizes speed and automotive themes through its visual elements and typography.",
+  "files": {
+   "orig": "images/orig/528.png",
+   "448": "images/448/528.png",
+   "qj1024": "images/orig/528.png",
+   "ts": "images/orig/528.png"
+  },
+  "sha256": {
+   "orig": "b403d93247e8b22eea2b86a293a5dd7a6072d721852eb3c99ee8fce34824b423",
+   "448": "c2a1a77f8c6077ea1fa865c8427696f5c0f302e760c0da23b9931e4815feb21a",
+   "qj1024": "b403d93247e8b22eea2b86a293a5dd7a6072d721852eb3c99ee8fce34824b423",
+   "ts": "b403d93247e8b22eea2b86a293a5dd7a6072d721852eb3c99ee8fce34824b423"
+  }
+ },
+ {
+  "asset_id": 530,
+  "group": "d040",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000530.jpg",
+  "prompt": "User Intent: Create a lively and informative promotional graphic for a food and entertainment event, clearly displaying the event's name and dates, and visually appealing to potential attendees through an appetizing food image, suitable for online platforms like social media.\n\nDescription: The image is a promotional graphic, horizontally divided into three main sections. The top section features text on a light grey background. \"VUELVE\" is displayed in a smaller, simple black sans-serif font, appearing twice: once above \"Eat\" on the left, and again above \"Gig\" on the right. Centrally located, the word \"Seek\" is presented in a bold, stylized black sans-serif font, slightly angled, with a bright yellow crossed fork and spoon icon partially overlapping it. The middle section is a prominent, bright yellow horizontal banner with thin black outlines above and below it. Inside this banner, the event dates \"8 AL 11 AGOSTO\" (August 8 to 11) are written in bold, black, uppercase sans-serif text. The bottom section is a close-up photograph of several metal skewers laden with grilled vegetables (red bell peppers, zucchini, eggplant) and cubes of white cheese, arranged diagonally on a dark grill surface.",
+  "files": {
+   "orig": "images/orig/530.jpg",
+   "448": "images/448/530.png",
+   "qj1024": "images/orig/530.jpg",
+   "ts": "images/orig/530.jpg"
+  },
+  "sha256": {
+   "orig": "e0860c8c00f4bdeacc74b15b6e3cad21533188e4b8ec3a2fb7c35952eceacd1c",
+   "448": "18cfce3227cd0e9f92cab40e9daedb6fe697ad1fc1c36df5bda0610fed67efef",
+   "qj1024": "e0860c8c00f4bdeacc74b15b6e3cad21533188e4b8ec3a2fb7c35952eceacd1c",
+   "ts": "e0860c8c00f4bdeacc74b15b6e3cad21533188e4b8ec3a2fb7c35952eceacd1c"
+  }
+ },
+ {
+  "asset_id": 535,
+  "group": "d051",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000535.png",
+  "prompt": "User Intent: Create a social media graphic or poster for a global cancer awareness campaign, featuring the iconic pink ribbon, a clear call to action, and an indication of worldwide reach, while maintaining a clean, modern, and impactful aesthetic.\n\nDescription: The image features a clean, two-tone graphic design divided diagonally. The top-left section is a light beige/off-white, while the larger bottom-right section is a solid pink. In the top-left of the light section, there is a pink cancer awareness ribbon icon enclosed within a light grey, slightly scalloped circular border. Below this icon, in bold, uppercase, pink sans-serif typography, the phrase \"FIGHT CANCER!\" is stacked, with \"FIGHT\" on the first line and \"CANCER!\" on the second. The larger pink section is dominated by a white silhouette of a world map, centrally placed within its area. In the bottom-right corner of the pink section, there's a small white circular icon depicting a globe, followed by the white text \"loremipsumsite.co\".",
+  "files": {
+   "orig": "images/orig/535.png",
+   "448": "images/448/535.png",
+   "qj1024": "images/orig/535.png",
+   "ts": "images/orig/535.png"
+  },
+  "sha256": {
+   "orig": "1028e2f45542ffc25f34a3471601568a9b7d27a818d1e5aaf327529eb8d7adc2",
+   "448": "532ef79793fdc627986d2ba468a3bf656252aca0e8628f036e875978cefda8d2",
+   "qj1024": "1028e2f45542ffc25f34a3471601568a9b7d27a818d1e5aaf327529eb8d7adc2",
+   "ts": "1028e2f45542ffc25f34a3471601568a9b7d27a818d1e5aaf327529eb8d7adc2"
+  }
+ },
+ {
+  "asset_id": 540,
+  "group": "d051",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000540.jpg",
+  "prompt": "User Intent: Create a social media graphic or poster for a global cancer awareness campaign, featuring the iconic pink ribbon, a clear call to action, and an indication of worldwide reach, while maintaining a clean, modern, and impactful aesthetic.\n\nDescription: The image features a clean, two-tone graphic design divided diagonally. The top-left section is a light beige/off-white, while the larger bottom-right section is a solid pink. In the top-left of the light section, there is a pink cancer awareness ribbon icon enclosed within a light grey, slightly scalloped circular border. Below this icon, in bold, uppercase, pink sans-serif typography, the phrase \"FIGHT CANCER!\" is stacked, with \"FIGHT\" on the first line and \"CANCER!\" on the second. The larger pink section is dominated by a white silhouette of a world map, centrally placed within its area. In the bottom-right corner of the pink section, there's a small white circular icon depicting a globe, followed by the white text \"loremipsumsite.co\".",
+  "files": {
+   "orig": "images/orig/540.jpg",
+   "448": "images/448/540.png",
+   "qj1024": "images/orig/540.jpg",
+   "ts": "images/orig/540.jpg"
+  },
+  "sha256": {
+   "orig": "94386565742104702864fab5a187aa18bb522275a99da2b7bfc825eef9c5b864",
+   "448": "51d2972cd02f0a4cc284f7bef7f3fa8673e99e03af225f94f60f8bbe76afcb86",
+   "qj1024": "94386565742104702864fab5a187aa18bb522275a99da2b7bfc825eef9c5b864",
+   "ts": "94386565742104702864fab5a187aa18bb522275a99da2b7bfc825eef9c5b864"
+  }
+ },
+ {
+  "asset_id": 543,
+  "group": "d066",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000543.png",
+  "prompt": "User Intent: Create a friendly and visually engaging team introduction graphic for a website, social media, or internal communication, showcasing diverse employees with a playful, handcrafted aesthetic to convey a creative and approachable company culture.\n\nDescription: The image presents a \"Meet the Team!\" layout set against a warm, light beige background, giving it a friendly and approachable feel. The title \"meet the TEAM!\" is prominently displayed in the upper left quadrant, crafted from vibrant, multi-colored, cut-out paper letters, arranged across three lines. A swirling pink ribbon-like graphic adds a playful accent to the left of the title. To the upper right, a color portrait of a smiling woman with red hair is featured within a rough, torn-paper frame, appearing to be adhered with a strip of newspaper-textured tape at the top. A golden star shape is partially visible along the right edge of the frame. Below these elements, six circular profile photos of diverse individuals are arranged in a clean two-row, three-column grid. Each portrait is also bordered by a distinctive torn-paper effect. This collection includes a mix of color and black-and-white photographs, depicting men and women with varied appearances and expressions. A small, solid teal-green circular shape is located in the bottom-left corner, adding a subtle pop of color.",
+  "files": {
+   "orig": "images/orig/543.png",
+   "448": "images/448/543.png",
+   "qj1024": "images/orig/543.png",
+   "ts": "images/orig/543.png"
+  },
+  "sha256": {
+   "orig": "4775e43e70441e9dc797a0d081607d89f91aff2d0398ebcccba02788abb09b03",
+   "448": "415029a4714d411d34ab69de4fc54b0662b00ddd63f5308de85a54967187c309",
+   "qj1024": "4775e43e70441e9dc797a0d081607d89f91aff2d0398ebcccba02788abb09b03",
+   "ts": "4775e43e70441e9dc797a0d081607d89f91aff2d0398ebcccba02788abb09b03"
+  }
+ },
+ {
+  "asset_id": 546,
+  "group": "d066",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000546.png",
+  "prompt": "User Intent: Create a friendly and visually engaging team introduction graphic for a website, social media, or internal communication, showcasing diverse employees with a playful, handcrafted aesthetic to convey a creative and approachable company culture.\n\nDescription: The image presents a \"Meet the Team!\" layout set against a warm, light beige background, giving it a friendly and approachable feel. The title \"meet the TEAM!\" is prominently displayed in the upper left quadrant, crafted from vibrant, multi-colored, cut-out paper letters, arranged across three lines. A swirling pink ribbon-like graphic adds a playful accent to the left of the title. To the upper right, a color portrait of a smiling woman with red hair is featured within a rough, torn-paper frame, appearing to be adhered with a strip of newspaper-textured tape at the top. A golden star shape is partially visible along the right edge of the frame. Below these elements, six circular profile photos of diverse individuals are arranged in a clean two-row, three-column grid. Each portrait is also bordered by a distinctive torn-paper effect. This collection includes a mix of color and black-and-white photographs, depicting men and women with varied appearances and expressions. A small, solid teal-green circular shape is located in the bottom-left corner, adding a subtle pop of color.",
+  "files": {
+   "orig": "images/orig/546.png",
+   "448": "images/448/546.png",
+   "qj1024": "images/orig/546.png",
+   "ts": "images/orig/546.png"
+  },
+  "sha256": {
+   "orig": "8a55833df3a5c7db7a1a820613d6ac7fe0099d857e63ec3d661542c426332131",
+   "448": "05ea428f6da945309f4f24cb7d8a5d678ce84b954000b4c11df1a7eb593fa053",
+   "qj1024": "8a55833df3a5c7db7a1a820613d6ac7fe0099d857e63ec3d661542c426332131",
+   "ts": "8a55833df3a5c7db7a1a820613d6ac7fe0099d857e63ec3d661542c426332131"
+  }
+ },
+ {
+  "asset_id": 552,
+  "group": "d044",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000552.png",
+  "prompt": "User Intent: Create a promotional poster for an annual art exhibition, featuring a prominent date and title, showcasing an abstract artwork, and providing clear event details, contact information, and a call to action for scanning a QR code.\n\nDescription: This image is a promotional poster for an annual art exhibition, set against a stark black background. The top section features large, bold, sans-serif text in all caps: \"ANNUAL\" in orange, \"EXHIBITION\" in red, and the date \"21/07/25\" in gray, stacked centrally. Below this, a vibrant abstract painting, rich with strokes of red, orange, yellow, blue, and black, occupies the majority of the central area. Beneath the artwork, \"DELHI ART GROUP\" is displayed in white, all-caps, sans-serif text. The bottom section provides event details: time \"16:00-22:00\", address \"VIAE LOREM 42, URBS DOL\", and a descriptive line \"Immerse in vibrant abstract art. Explore incredible paintings by amazing artists.\" All this text is in white, sans-serif. To the bottom right, a white outlined box contains the text \"SCAN QR CODE\", also in white sans-serif. The very bottom left features \"MORE INFO:\" followed by social media handle \"@LOREMIPSUM\" and email \"LOREM@IPSUM.CO\", all in white.",
+  "files": {
+   "orig": "images/orig/552.png",
+   "448": "images/448/552.png",
+   "qj1024": "images/qj1024/552.png",
+   "ts": "images/ts/552.png"
+  },
+  "sha256": {
+   "orig": "61076d74b894eb9f64ea61f96a50d6bbc9ccb7e14f64374c4f89cfe204c88e80",
+   "448": "c1d1debc27bff7b7e070614add2b6dc8651e71e553f3e675f19a7dc625257c41",
+   "qj1024": "fecea67e077fcb9966dde7ab6baebed89d4ee8f390b84b9d796b861192b25fb8",
+   "ts": "a2d23972ed4032eab9a7724830a2fcd7639e5c082ad919370754b2e23b249e1e"
+  }
+ },
+ {
+  "asset_id": 572,
+  "group": "d059",
+  "model": "Nano Banana 2",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000572.png",
+  "prompt": "User Intent: Create a promotional social media post for a food business, highlighting a special discount on delicious cuisine and encouraging users to order, featuring an appetizing food image and clear contact information.\n\nDescription: This image is a promotional graphic, likely for a food delivery service or restaurant, set against a predominantly white background with brown accents. In the top-left quadrant, the phrase \"Delicious cuisine.\" is displayed in a bold, brown sans-serif font, underlined by a thin brown line. A decorative pattern of small brown dots is visible in the top-middle and bottom-middle sections of the image. The top-right features a large, elongated, curved brown shape, within which a distressed white circle highlights \"30% OFF\" in a bold, rustic sans-serif font. A prominent circular image of a roasted ham or turkey, garnished with pineapple slices and herbs, surrounded by other side dishes, is centered on the left side of the layout. Towards the mid-right, a brown-outlined oval button contains the word \"ORDER\" in a bold brown font. Below this button, contact information \"53184276\" and a placeholder social media handle \"@loremipsumsite\" are listed, accompanied by an icon depicting a mobile phone with a food delivery tray on top. Small, brown four-point starburst shapes are used as decorative elements on the mid-left and mid-right sides.",
+  "files": {
+   "orig": "images/orig/572.png",
+   "448": "images/448/572.png",
+   "qj1024": "images/orig/572.png",
+   "ts": "images/orig/572.png"
+  },
+  "sha256": {
+   "orig": "ac83e0cfe7354539c1f51aaa61406d4fe22ee34037abc4f22337e39dc3c11566",
+   "448": "0f5c0ae37f0ceaae9260b8db0634f809b5bf3375b04f76fbeffd748e920fef16",
+   "qj1024": "ac83e0cfe7354539c1f51aaa61406d4fe22ee34037abc4f22337e39dc3c11566",
+   "ts": "ac83e0cfe7354539c1f51aaa61406d4fe22ee34037abc4f22337e39dc3c11566"
+  }
+ },
+ {
+  "asset_id": 574,
+  "group": "d017",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000574.jpg",
+  "prompt": "User Intent: Create a dynamic and high-impact social media post or poster to announce a motocross championship event, featuring a strong visual of riders, bold branding for \"MOTOCROSS,\" clear event dates, and contact information.\n\nDescription: This image is a promotional graphic designed for a motocross event. The layout is divided into several dynamic sections using bold colors and angular shapes. The top portion features a blurred, action-shot photograph of two motocross riders, with one rider wearing a prominent pink and black helmet as the central focus. Overlaid on this image in the top-left is \"Motocross Racing\" in white text, and some white and orange linear graphic elements in the top-left and top-right. The middle section is a large black diagonal block that prominently displays the word \"MOTOCROSS\" in large, white, bold, outlined, and slightly italicized sans-serif font, accompanied by orange chevron arrows to its left. The bottom section consists of a large orange block with an angular white cutout on the right side. On this orange block, in the bottom-left corner, \"CHAMPIONSHIP\" is displayed in orange, bold, italicized sans-serif font, followed by \"12-23 APR 2022\" in white text on a black rectangular background. In the bottom-right, \"Info\" and \"@loremipsum\" are presented in white text. The dominant color palette is a high-contrast combination of orange, black, and white, with the photographic background adding elements of pink, blue, and green.",
+  "files": {
+   "orig": "images/orig/574.jpg",
+   "448": "images/448/574.png",
+   "qj1024": "images/orig/574.jpg",
+   "ts": "images/orig/574.jpg"
+  },
+  "sha256": {
+   "orig": "8e07173d51733ef2d73c07243e7584aeb65ad71b596c881340cad00b8c6838e3",
+   "448": "2118af329973d6c41a57aa0b07412b69c0cf2a71f2896707aac08d323ca91fc8",
+   "qj1024": "8e07173d51733ef2d73c07243e7584aeb65ad71b596c881340cad00b8c6838e3",
+   "ts": "8e07173d51733ef2d73c07243e7584aeb65ad71b596c881340cad00b8c6838e3"
+  }
+ },
+ {
+  "asset_id": 576,
+  "group": "d053",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000576.png",
+  "prompt": "User Intent: Promote a chili cook-off event by providing all necessary details (date, time, location, prizes, entry fee, contact info) with an engaging, themed visual design that evokes a sense of fun and excitement.\n\nDescription: This image is a promotional flyer or poster for a \"Chili Cook-Off\" event. The background is a solid, vibrant yellow. The main title, \"CHILI COOK-OFF,\" is prominently displayed in the upper-mid section, rendered in a bold, decorative, Western-style, dark red/brown font. \"CHILI\" is larger than \"COOK-OFF.\" Above the main title, \"FRATRES PRAES.\" is written in smaller green uppercase text, flanked on both sides by small red lightning bolt icons. Below the main title, event details are presented: \"10/27/18\" is left-aligned, \"BRING HEAT!\" in red is centrally aligned, and \"5-8 PM\" is right-aligned. Further down, centrally aligned, are additional details in a smaller, darker serif font: \"Hot Prizes for the best chili!\", \"1221 Wilson Avenue Richardson, Texas\", and \"www.voluptasco.co | 753-148-29\". The lower-left to central part of the poster features an illustration of three stylized chili peppers in varying sizes and colors (dark red, orange, and green), overlapping each other. On the right side, partially overlapping the peppers, is a red jagged starburst shape containing \"$5\" in large white text and \"ENTRY\" in smaller white text below it.",
+  "files": {
+   "orig": "images/orig/576.png",
+   "448": "images/448/576.png",
+   "qj1024": "images/qj1024/576.png",
+   "ts": "images/ts/576.png"
+  },
+  "sha256": {
+   "orig": "1f62e8e162e5f27973adaed156fa7d1df86ed06dcc34c077a896ed9bca94019e",
+   "448": "471884b8ba1ae10988607dd0e85b12d2b77aa1e9080d0583bc791711575acb4a",
+   "qj1024": "0d22cc75ec156d0ea11057b78a38a31aadfaf77b732a0e6a9443724f2cf2516f",
+   "ts": "e0adf582cd756b47c188e40623c008e5c83db4c3c5a36affc6ff4b586621ee40"
+  }
+ },
+ {
+  "asset_id": 582,
+  "group": "d080",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000582.png",
+  "prompt": "User Intent: Create a clear and visually appealing pricing comparison table for different accommodation tiers, suitable for a website's booking section or a promotional advertisement, highlighting various options with distinct pricing and an obvious call to action for users to book.\n\nDescription: The image displays a clean and modern pricing table designed for accommodation options. The dominant background is a warm, solid orange-yellow color. At the top, the large, bold, dark gray text \"STAY\" is centrally placed, followed by \"PRICES\" in a smaller font, flanked by two short horizontal lines. Below this title section, three vertical, rounded-rectangle cards are arranged horizontally. Each card represents a different accommodation type: \"BASIC,\" \"COMFY,\" and \"LUX.\" Each card features a unique flat-design illustration of a building (blue for Basic, red for Comfy, yellow for Lux) at the top. Below the building icon, the accommodation type name is listed, followed by its price (e.g., \"$65\", \"$80\", \"120\"). At the bottom of each card is an orange rectangular \"BOOK\" button. The central \"COMFY\" card is slightly taller than the other two, visually emphasizing it. At the very bottom center of the image, the website address \"loremipsumsite.co\" is present in a lighter, smaller font.",
+  "files": {
+   "orig": "images/orig/582.png",
+   "448": "images/448/582.png",
+   "qj1024": "images/orig/582.png",
+   "ts": "images/orig/582.png"
+  },
+  "sha256": {
+   "orig": "9509eda396b95ae138db386da3d71c83b7e2f6f912a5267eedcc14d5acb9bd42",
+   "448": "3474acd96963d9b6343b7afc011f1189a9a30c923275429f1910cebf5bf6f6ef",
+   "qj1024": "9509eda396b95ae138db386da3d71c83b7e2f6f912a5267eedcc14d5acb9bd42",
+   "ts": "9509eda396b95ae138db386da3d71c83b7e2f6f912a5267eedcc14d5acb9bd42"
+  }
+ },
+ {
+  "asset_id": 598,
+  "group": "d062",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000598.jpg",
+  "prompt": "User Intent: Create a structured visual narrative or a thematic mood board for social media or a portfolio, showcasing a collection of travel or lifestyle images interspersed with short, evocative text prompts or calls to action.\n\nDescription: The image displays a 3x3 grid layout set against a solid light blue background. Each of the nine cells within the grid is a white square. Six of these squares contain distinct photographic images, occupying the entire top row (top-left, top-middle, top-right) and the entire bottom row (bottom-left, bottom-middle, bottom-right). The three central squares in the middle row contain dark gray serif text: \"VE\" in the middle-left, \"RÍE\" in the center, and \"OTRA\" in the middle-right. The photographs are diverse, featuring landscapes and travel scenes such as a lighthouse, a hand holding a phone displaying a city against a starry desert, palm trees in a desert, palm trees along a street, an aerial view of overwater bungalows, and a coastal view with waves.",
+  "files": {
+   "orig": "images/orig/598.jpg",
+   "448": "images/448/598.png",
+   "qj1024": "images/orig/598.jpg",
+   "ts": "images/orig/598.jpg"
+  },
+  "sha256": {
+   "orig": "eb0e01d465e2396cb169162544c692e22ae57b318218a776998586eeda064d64",
+   "448": "cf3fb297f783c8e7baf776f92845a6ead81358a8f755e4fd74248ef872af6045",
+   "qj1024": "eb0e01d465e2396cb169162544c692e22ae57b318218a776998586eeda064d64",
+   "ts": "eb0e01d465e2396cb169162544c692e22ae57b318218a776998586eeda064d64"
+  }
+ },
+ {
+  "asset_id": 605,
+  "group": "d072",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000605.png",
+  "prompt": "User Intent: Create an inspirational social media graphic or poster to promote positive self-talk and self-love, featuring a calming illustration and clear, concise affirmations.\n\nDescription: The image is a graphic featuring a stylized illustration of a woman surrounded by speech and thought bubbles containing positive affirmations. The title \"Love Affirmations\" is prominently displayed in a handwritten script font at the top-center of the image. The central figure is a woman with long, flowing brown hair, wearing headphones, with her eyes closed and a calm expression, suggesting meditation or introspection. Her hands are gently clasped over her chest. Six speech/thought bubbles in varying shapes and sizes are arranged around her, each containing a short affirmation. These affirmations include \"My friends like me as I am,\" \"I love who I become,\" \"I am smart,\" \"I am lovely,\" \"My feelings & thoughts matter,\" and \"I like me, love me!\". The background is a plain, light beige color. The color palette for the graphic elements consists of warm, earthy tones such as various shades of brown, soft pinks, and muted oranges, creating a cohesive and gentle visual.",
+  "files": {
+   "orig": "images/orig/605.png",
+   "448": "images/448/605.png",
+   "qj1024": "images/orig/605.png",
+   "ts": "images/orig/605.png"
+  },
+  "sha256": {
+   "orig": "d11dc2cd77f7bc65b8c234c598e68053643242daa08e67130c34860aa6e929da",
+   "448": "eeb26bdb4eecd4e6d0aa9742fd8e50b01eade3056292eb8e3280a65d78964538",
+   "qj1024": "d11dc2cd77f7bc65b8c234c598e68053643242daa08e67130c34860aa6e929da",
+   "ts": "d11dc2cd77f7bc65b8c234c598e68053643242daa08e67130c34860aa6e929da"
+  }
+ },
+ {
+  "asset_id": 613,
+  "group": "d080",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000613.png",
+  "prompt": "User Intent: Create a clear and visually appealing pricing comparison table for different accommodation tiers, suitable for a website's booking section or a promotional advertisement, highlighting various options with distinct pricing and an obvious call to action for users to book.\n\nDescription: The image displays a clean and modern pricing table designed for accommodation options. The dominant background is a warm, solid orange-yellow color. At the top, the large, bold, dark gray text \"STAY\" is centrally placed, followed by \"PRICES\" in a smaller font, flanked by two short horizontal lines. Below this title section, three vertical, rounded-rectangle cards are arranged horizontally. Each card represents a different accommodation type: \"BASIC,\" \"COMFY,\" and \"LUX.\" Each card features a unique flat-design illustration of a building (blue for Basic, red for Comfy, yellow for Lux) at the top. Below the building icon, the accommodation type name is listed, followed by its price (e.g., \"$65\", \"$80\", \"120\"). At the bottom of each card is an orange rectangular \"BOOK\" button. The central \"COMFY\" card is slightly taller than the other two, visually emphasizing it. At the very bottom center of the image, the website address \"loremipsumsite.co\" is present in a lighter, smaller font.",
+  "files": {
+   "orig": "images/orig/613.png",
+   "448": "images/448/613.png",
+   "qj1024": "images/qj1024/613.png",
+   "ts": "images/ts/613.png"
+  },
+  "sha256": {
+   "orig": "54ceb52da93e2bacb9383b290bca9b94b031d1b61ea3b867de8deb3bf6814f6e",
+   "448": "af968677010524929bfd41c3e3403aed943e14a731fede7db8c1b9438adcf5a7",
+   "qj1024": "d30344def00903dab7bb64179326a742ce88d2f7a1127f8ee93032733b411ec5",
+   "ts": "b0fdfc217a444abba890d98a9fdfee5ef05a1c263f7bf74fd28c05cb8c05074b"
+  }
+ },
+ {
+  "asset_id": 614,
+  "group": "d070",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000614.jpg",
+  "prompt": "User Intent: Create a sophisticated promotional flyer or advertisement for a luxury house, showcasing key interior features, brand information, and critical sales details such as price and contact information.\n\nDescription: This is a vertical, multi-section promotional flyer or advertisement for a luxury real estate property. The layout is dominated by a large, high-quality photograph of a luxurious living room with high ceilings, tall windows, and deep blue velvet seating, occupying the central and upper-right portion of the design. Overlapping this main image on the right is a large, deep red rectangular block featuring the elegant gold script text \"Luxury House\" topped with a small gold crown icon, followed by \"FOR SALE\" in a smaller gold sans-serif font, and the price \"$3000000\" in a gold serif font. To the left of the main image, in the middle section, is a beige block containing the heading \"Amenity\" in a flowing script font, followed by placeholder body text in a serif font. The top-left corner features a deep red banner with a gold house icon and the text \"Elitis Co\", while the top-right has \"loremipsumsite.co\" in a gold serif font. The bottom third of the flyer showcases three smaller, horizontally arranged interior photographs (a grand entrance, a spiral staircase, and a modern hallway). The very bottom of the flyer is a solid red bar with gold icons and text for contact information: a phone icon with \"+53184276\" and a location pin icon with \"Viae Lorem 42, Urbs Dolor IP98\". The overall color palette is rich, combining deep reds, golds, beige, and the neutral tones from the photographic elements.",
+  "files": {
+   "orig": "images/orig/614.jpg",
+   "448": "images/448/614.png",
+   "qj1024": "images/orig/614.jpg",
+   "ts": "images/orig/614.jpg"
+  },
+  "sha256": {
+   "orig": "d8205a9f6c0169843378fd19ee60c3d01482275fe311ad90cfbd8dbba0d796b9",
+   "448": "98f90f3599d5a570ab9a99788ac87127f60962e51a73f537ce3436bf5dc3dea2",
+   "qj1024": "d8205a9f6c0169843378fd19ee60c3d01482275fe311ad90cfbd8dbba0d796b9",
+   "ts": "d8205a9f6c0169843378fd19ee60c3d01482275fe311ad90cfbd8dbba0d796b9"
+  }
+ },
+ {
+  "asset_id": 616,
+  "group": "d076",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000616.png",
+  "prompt": "User Intent: Create a sophisticated and emotionally resonant quote or testimonial graphic for social media, marketing campaigns, or personal branding, designed to feature a compelling quote alongside an image that conveys a nuanced emotional or relational context.\n\nDescription: The image is a square-format graphic designed for a quote or testimonial, featuring a clean, modern layout with a muted color palette. The majority of the background is an off-white or very light beige. A large, irregular rectangular image block, depicting two people, occupies most of the right side and extends slightly into the top and bottom. The image shows a woman with red hair and a man with graying hair and glasses in profile, both looking in opposite directions, suggesting introspection or a disconnect. A hand, presumably the woman's, is shown holding the man's arm. The background behind the individuals is a solid dark blue. Overlapping the bottom part of the woman's face and extending to the left is a white rectangular text box. Inside this box, centered, are the words \"YOUR QUOTE GOES HERE.\" in large, dark gray, sans-serif, uppercase text, followed by \"Quotee Name\" in smaller, lighter gray text. In the top-right corner, two large, light beige/pink quotation marks serve as a decorative element. Subtle light beige/pink rectangular blocks are also present in the top-left and bottom-left corners, framing the composition. A website placeholder, \"LOREMIPSUM.CO,\" is discreetly placed in the bottom-right corner.",
+  "files": {
+   "orig": "images/orig/616.png",
+   "448": "images/448/616.png",
+   "qj1024": "images/qj1024/616.png",
+   "ts": "images/ts/616.png"
+  },
+  "sha256": {
+   "orig": "bd5466023021b4ec46fee39f1b2967fdfb2f79c47f8481401486b6113a2f4b97",
+   "448": "6b180d94f6cf7e0f6cd464510b06ce4dbf910e479adb0c581dd7a56cf9158b13",
+   "qj1024": "b952acb6d16b6baf26d60abab079ee190781991191024ce8702a27fae9bed89f",
+   "ts": "64b85d27128c7dc419755bcb2ba17b3cfb60feff52be4070b41325eb3ac309aa"
+  }
+ },
+ {
+  "asset_id": 617,
+  "group": "d076",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000617.png",
+  "prompt": "User Intent: Create a sophisticated and emotionally resonant quote or testimonial graphic for social media, marketing campaigns, or personal branding, designed to feature a compelling quote alongside an image that conveys a nuanced emotional or relational context.\n\nDescription: The image is a square-format graphic designed for a quote or testimonial, featuring a clean, modern layout with a muted color palette. The majority of the background is an off-white or very light beige. A large, irregular rectangular image block, depicting two people, occupies most of the right side and extends slightly into the top and bottom. The image shows a woman with red hair and a man with graying hair and glasses in profile, both looking in opposite directions, suggesting introspection or a disconnect. A hand, presumably the woman's, is shown holding the man's arm. The background behind the individuals is a solid dark blue. Overlapping the bottom part of the woman's face and extending to the left is a white rectangular text box. Inside this box, centered, are the words \"YOUR QUOTE GOES HERE.\" in large, dark gray, sans-serif, uppercase text, followed by \"Quotee Name\" in smaller, lighter gray text. In the top-right corner, two large, light beige/pink quotation marks serve as a decorative element. Subtle light beige/pink rectangular blocks are also present in the top-left and bottom-left corners, framing the composition. A website placeholder, \"LOREMIPSUM.CO,\" is discreetly placed in the bottom-right corner.",
+  "files": {
+   "orig": "images/orig/617.png",
+   "448": "images/448/617.png",
+   "qj1024": "images/orig/617.png",
+   "ts": "images/orig/617.png"
+  },
+  "sha256": {
+   "orig": "02ea898688bfff51341552d6451c56db16e53975029f1a13fd8f64a7f9a9715f",
+   "448": "3ddd0f8561b408d581b1d1c2895fff5a2cdfaadd1e92dadbe66f56775f046638",
+   "qj1024": "02ea898688bfff51341552d6451c56db16e53975029f1a13fd8f64a7f9a9715f",
+   "ts": "02ea898688bfff51341552d6451c56db16e53975029f1a13fd8f64a7f9a9715f"
+  }
+ },
+ {
+  "asset_id": 628,
+  "group": "d068",
+  "model": "GPT Image 1.5",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000628.png",
+  "prompt": "User Intent: create a personal digital photo album or memory collage, showcasing multiple images from a summer beach trip with a nostalgic and casual aesthetic, including a title and date.\n\nDescription: The image features a digital collage of five Polaroid-style photographs set against a soft, muted light blue and grey background with a subtle, cloudy texture. The photos are arranged in an informal, overlapping manner across the upper and middle sections of the frame. From top-left to bottom-right, the photos include: a man sitting on sand next to rocks by the water; a person submerged in open water wearing a swim cap; a partial view of a person standing in shallow, rocky water; a close-up of bare feet with an ankle bracelet on dark sand and rocks; and a man sitting on the sand looking down, with waves crashing behind him. Each photo is framed with a white border, mimicking a traditional instant print. In the bottom right quadrant, white text reads \"Summer Mems\" in a larger, slightly decorative sans-serif font, with \"Beach trip 2022\" in a smaller, simpler sans-serif font directly below it.",
+  "files": {
+   "orig": "images/orig/628.png",
+   "448": "images/448/628.png",
+   "qj1024": "images/orig/628.png",
+   "ts": "images/orig/628.png"
+  },
+  "sha256": {
+   "orig": "555c0c75d3d6742d29e727ce5cf8d161402415c5489df210f863d66ff8f7d044",
+   "448": "d3567d6019d62f1fbdbdd5c7b49b8cc5120d90077e711b8db37b845a1867ad32",
+   "qj1024": "555c0c75d3d6742d29e727ce5cf8d161402415c5489df210f863d66ff8f7d044",
+   "ts": "555c0c75d3d6742d29e727ce5cf8d161402415c5489df210f863d66ff8f7d044"
+  }
+ },
+ {
+  "asset_id": 638,
+  "group": "d066",
+  "model": "FLUX.2 [max]",
+  "w": 1024,
+  "h": 1024,
+  "taste_path": "images/0000638.jpg",
+  "prompt": "User Intent: Create a friendly and visually engaging team introduction graphic for a website, social media, or internal communication, showcasing diverse employees with a playful, handcrafted aesthetic to convey a creative and approachable company culture.\n\nDescription: The image presents a \"Meet the Team!\" layout set against a warm, light beige background, giving it a friendly and approachable feel. The title \"meet the TEAM!\" is prominently displayed in the upper left quadrant, crafted from vibrant, multi-colored, cut-out paper letters, arranged across three lines. A swirling pink ribbon-like graphic adds a playful accent to the left of the title. To the upper right, a color portrait of a smiling woman with red hair is featured within a rough, torn-paper frame, appearing to be adhered with a strip of newspaper-textured tape at the top. A golden star shape is partially visible along the right edge of the frame. Below these elements, six circular profile photos of diverse individuals are arranged in a clean two-row, three-column grid. Each portrait is also bordered by a distinctive torn-paper effect. This collection includes a mix of color and black-and-white photographs, depicting men and women with varied appearances and expressions. A small, solid teal-green circular shape is located in the bottom-left corner, adding a subtle pop of color.",
+  "files": {
+   "orig": "images/orig/638.jpg",
+   "448": "images/448/638.png",
+   "qj1024": "images/orig/638.jpg",
+   "ts": "images/orig/638.jpg"
+  },
+  "sha256": {
+   "orig": "58da881e8d503494de08cbe41192d8f2eb05a8e62892ab017236b666f566a757",
+   "448": "64716ef5bf91543a1df0317bd13fbf8b280e726e8fe482ec1ebe70a79307bf94",
+   "qj1024": "58da881e8d503494de08cbe41192d8f2eb05a8e62892ab017236b666f566a757",
+   "ts": "58da881e8d503494de08cbe41192d8f2eb05a8e62892ab017236b666f566a757"
+  }
+ },
+ {
+  "asset_id": 643,
+  "group": "d062",
+  "model": "Seedream 5.0 Lite",
+  "w": 3072,
+  "h": 3072,
+  "taste_path": "images/0000643.png",
+  "prompt": "User Intent: Create a structured visual narrative or a thematic mood board for social media or a portfolio, showcasing a collection of travel or lifestyle images interspersed with short, evocative text prompts or calls to action.\n\nDescription: The image displays a 3x3 grid layout set against a solid light blue background. Each of the nine cells within the grid is a white square. Six of these squares contain distinct photographic images, occupying the entire top row (top-left, top-middle, top-right) and the entire bottom row (bottom-left, bottom-middle, bottom-right). The three central squares in the middle row contain dark gray serif text: \"VE\" in the middle-left, \"RÍE\" in the center, and \"OTRA\" in the middle-right. The photographs are diverse, featuring landscapes and travel scenes such as a lighthouse, a hand holding a phone displaying a city against a starry desert, palm trees in a desert, palm trees along a street, an aerial view of overwater bungalows, and a coastal view with waves.",
+  "files": {
+   "orig": "images/orig/643.png",
+   "448": "images/448/643.png",
+   "qj1024": "images/qj1024/643.png",
+   "ts": "images/ts/643.png"
+  },
+  "sha256": {
+   "orig": "dd888865a960e7c0fc22f35eb2eada67231ed13f5377de5b4ad0324f905d51a5",
+   "448": "b9b416e9deb993762c5a2eb3d53d5e344afcb874a0f9de5804c3bfa299d7a201",
+   "qj1024": "f0097e840521a6f0e340d57aae1b1a1e0c60e268180e3c1f4003b0d1b630fc4d",
+   "ts": "b92b0758a93e18aba9d6e6f5781e69ac4dde59e59fb486a2e26ff722d2b864e9"
+  }
+ }
+]
