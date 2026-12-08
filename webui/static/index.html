@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TASTE Image Picker</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="bar-row">
+    <h1>TASTE Image Picker</h1>
+    <div id="counter" class="counter">0 / 100</div>
+    <div id="save-status" class="muted">loading…</div>
+    <div class="spacer"></div>
+    <button id="clear" class="btn">Clear selection</button>
+  </div>
+  <div id="summary" class="summary muted"></div>
+  <div class="bar-row filters">
+    <div class="seg" id="track">
+      <button data-track="descriptions" class="on">Descriptions</button>
+      <button data-track="aesthetics">Aesthetics</button>
+    </div>
+    <div id="types" class="chips"></div>
+    <input id="search" type="search" placeholder="Search prompts…">
+    <select id="view">
+      <option value="all">All images</option>
+      <option value="selected">Selected only</option>
+      <option value="unselected">Unselected only</option>
+    </select>
+    <select id="sort">
+      <option value="order">Dataset order</option>
+      <option value="agree-target">Designer agreement: typography + color + spatial</option>
+      <option value="agree-all">Designer agreement: all criteria</option>
+    </select>
+  </div>
+  <div id="notice" class="notice" hidden>This track has no color- or spatial-accuracy rankings — only typography matches your three criteria.</div>
+  <div class="legend muted">
+    Rank = mean of 5 designers' ranks among the prompt's 4 images (1 best · 4 worst). W = Kendall's agreement of the 5 designers (0 none · 1 full).
+    Click an image to select it · <span class="kbd">⤢</span> opens it full size.
+  </div>
+</header>
+
+<main id="groups"></main>
+<p id="empty" class="muted center" hidden>No prompts match these filters.</p>
+
+<div id="lightbox" class="lightbox" hidden>
+  <div class="lb-image"><img id="lb-img" alt=""></div>
+  <aside class="lb-side">
+    <button id="lb-close" class="btn lb-close" aria-label="Close">✕</button>
+    <div id="lb-info"></div>
+  </aside>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.key
+# TASTE images (fetch_taste.py) and the resized judge inputs (experiment/build_inputs.py)
+data/
+experiment/inputs/images/
