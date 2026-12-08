@@ -1,0 +1,6 @@
+qjudger server ready after 340 s
+{"judge": "qjudger", "size": "orig", "runs": [0], "sampled": false, "requests": 64, "ok": 64, "parse_ok": 64, "errors": 0, "wall_s": 87.17, "wall_s_per_run": 87.17, "concurrency": 128, "prompt_tokens": 116148, "completion_tokens": 32100, "mean_latency_s": 48.941, "server_flags": "spec=0", "started": "2026-11-07T17:09:19.010+00:00", "finished": "2026-11-07T17:10:46.177+00:00"}
+qjudger server ready after 240 s
+{"judge": "qjudger", "size": "orig", "runs": [0], "sampled": false, "requests": 64, "ok": 64, "parse_ok": 64, "errors": 0, "wall_s": 122.57, "wall_s_per_run": 122.57, "concurrency": 128, "prompt_tokens": 116148, "completion_tokens": 32096, "mean_latency_s": 71.653, "server_flags": "spec=1", "started": "2026-11-07T17:14:41.915+00:00", "finished": "2026-11-07T17:16:44.487+00:00"}
+no spec: 87.17 s, 32100 out tokens | ngram spec: 122.57 s
+identical raw text 8/64, identical parsed marks 39/64

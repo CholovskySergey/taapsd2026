@@ -1,0 +1,25 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+
+[notice] A new release of pip is available: 25.2 -> 26.3
+[notice] To update, run: python3 -m pip install --upgrade pip
+Using CPython 3.12.11 interpreter at: /usr/local/bin/python
+Creating virtual environment at: /root/ij/.venv
+Activate with: source /root/ij/.venv/bin/activate
+vllm 0.33.0 torch 2.14.0+cu130 cuda True
+/root/ij/.venv/lib/python3.12/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/root/ij/experiment/pod/fetch_orig.py", line 23, in <module>
+    if hashlib.sha256((inputs / rel).read_bytes()).hexdigest() != it["sha256"][key]:
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../inputs/images/ts/34.png'
+downloaded Qwen/Qwen-Image-Bench
+downloaded autotrust/JEV-27B-VL
+downloaded CodeGoat24/UniGenBench-EvalModel-qwen3vl-32b-v1
