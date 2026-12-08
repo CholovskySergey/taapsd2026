@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the thesis below."
+title: "TAAPSD 2026: repeatability of automatic image judges"
+type: software
+license: MIT
+repository-code: "https://github.com/CholovskySergey/taapsd2026"
+authors:
+  - family-names: Cholovskyi
+    given-names: Serhii
+    orcid: "https://orcid.org/0009-0003-3343-6986"
+    affiliation: "National University of Kyiv-Mohyla Academy"
+preferred-citation:
+  type: conference-paper
+  title: "Порівняльний аналіз сучасних моделей оцінки якості зображень"
+  authors:
+    - family-names: Cholovskyi
+      given-names: Serhii
+      orcid: "https://orcid.org/0009-0003-3343-6986"
+      affiliation: "National University of Kyiv-Mohyla Academy"
+  conference:
+    name: "17th International Scientific Conference «Теоретичні та прикладні аспекти побудови програмних систем» (TAAPSD 2026)"
+    city: Kyiv
+    country: UA
+    date-start: 2026-11-25
+    date-end: 2026-11-26
+    website: "https://taapsd.ukma.edu.ua"
+  languages:
+    - uk
+  year: 2026

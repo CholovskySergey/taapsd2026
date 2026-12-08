@@ -1,10 +1,23 @@
 # TAAPSD 2026: repeatability of automatic image judges
 
-Code, image IDs and evaluation results for the thesis «Порівняльний аналіз сучасних моделей оцінки якості зображень» (S. Cholovskyi; TAAPSD 2026, National University of Kyiv-Mohyla Academy).
+Code, image IDs and evaluation results for the thesis «Порівняльний аналіз сучасних моделей оцінки якості зображень» (S. Cholovskyi), TAAPSD 2026.
 
 ## Summary
 
 <!-- To be written by the authors. -->
+
+## Conference
+
+| | |
+|---|---|
+| Conference | 17th International Scientific Conference «Теоретичні та прикладні аспекти побудови програмних систем» (TAAPSD 2026) |
+| Dates and place | 25–26 November 2026, National University of Kyiv-Mohyla Academy, Kyiv |
+| Website | https://taapsd.ukma.edu.ua |
+| Thesis | С. Чоловський (S. Cholovskyi), «Порівняльний аналіз сучасних моделей оцінки якості зображень», 2 pages, Ukrainian with an English abstract: [paper/TAAPSD2026_Cholovskyi_thesis.pdf](paper/TAAPSD2026_Cholovskyi_thesis.pdf) |
+| Proceedings | electronic collection of the theses, to be published on the conference website by the end of 2026 |
+| Citation | [CITATION.cff](CITATION.cff) |
+
+The PDF is a rendering of the submitted .docx with the phone number removed from the contact line; nothing else is changed.
 
 ## What was run
 
@@ -33,6 +46,7 @@ The vLLM judges ran on one A100 SXM 80 GB (RunPod; vLLM 0.33.0, torch 2.14.0+cu1
 
 | Path | Content |
 |---|---|
+| `paper/` | the thesis as submitted to TAAPSD 2026 (PDF) |
 | `fetch_taste.py` | downloads TASTE at the pinned revision, checks the 100 images against `items.json`, makes thumbnails |
 | `webui/` | image picker: `prepare.py` builds `data.json` (TASTE prompts, designer rankings) from a TASTE snapshot; `server.py` serves the picker |
 | `experiment/build_inputs.py` | builds every judge request (`inputs/requests/*.jsonl`) and the resized images |
@@ -90,4 +104,4 @@ TypeSafe's hosted Jev is not deterministic: its repeated runs differ slightly (p
 
 ## Licences
 
-Code and results: MIT ([LICENSE](LICENSE)). `experiment/vendor/` keeps the upstream licences: Apache-2.0 (Qwen-Image-Bench) and CC BY 4.0 (UniGenBench, © 2025 Tencent). Prompts, designer rankings and image IDs come from TASTE (MIT, © 2026 Lica); the images themselves are not in this repository.
+Code and results: MIT ([LICENSE](LICENSE)). The thesis PDF in `paper/` is not covered by the MIT licence. `experiment/vendor/` keeps the upstream licences: Apache-2.0 (Qwen-Image-Bench) and CC BY 4.0 (UniGenBench, © 2025 Tencent). Prompts, designer rankings and image IDs come from TASTE (MIT, © 2026 Lica); the images themselves are not in this repository.
