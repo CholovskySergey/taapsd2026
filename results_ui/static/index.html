@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Judge Results</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="row">
+    <h1>Judge Results</h1>
+    <nav class="tabs" id="tabs">
+      <button data-tab="summary" class="on">Summary</button>
+      <button data-tab="matrix">Judge vs judge</button>
+      <button data-tab="images">Images</button>
+      <button data-tab="timing">Timing</button>
+    </nav>
+    <div class="spacer"></div>
+    <span id="status" class="muted"></span>
+    <button id="reload" class="btn" title="Re-read results files from disk">Reload</button>
+  </div>
+  <div class="row filters">
+    <label>Criterion
+      <select id="crit">
+        <option value="typography">Typography</option>
+        <option value="color">Color accuracy</option>
+        <option value="spatial">Spatial accuracy</option>
+      </select>
+    </label>
+    <label>Marks from
+      <select id="runs">
+        <option value="all">All 10 runs (mean)</option>
+        <option value="run0">Run 0 only (benchmark default)</option>
+      </select>
+    </label>
+    <label>Judges
+      <select id="judge">
+        <option value="">All</option>
+        <option value="jev">JEV-27B-VL</option>
+        <option value="typesafe">TypeSafe Jev</option>
+        <option value="qjudger">Q-Judger</option>
+        <option value="unigen">UniGen offline</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<main>
+  <section id="tab-summary"></section>
+  <section id="tab-matrix" hidden></section>
+  <section id="tab-images" hidden></section>
+  <section id="tab-timing" hidden></section>
+</main>
+
+<aside id="drawer" class="drawer" hidden>
+  <button id="drawer-close" class="btn drawer-close" aria-label="Close">✕</button>
+  <div id="drawer-body"></div>
+</aside>
+<div id="tip" class="tip" hidden></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
